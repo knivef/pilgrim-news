@@ -1,0 +1,18 @@
+{
+  "id": "f1-te",
+  "format": "F1",
+  "lang": "te",
+  "greeting": "హర హర గంగే",
+  "headline": "హరిద్వార్ అర్ధ కుంభమేళా 2027: అమృత స్నానం 3 తేదీలు నోట్ చేసుకోండి",
+  "fact": "మార్చి 6, 8 · ఏప్రిల్ 14",
+  "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: మేళా యంత్రాంగం, PTI ప్రకారం",
+  "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

@@ -1,0 +1,18 @@
+{
+  "id": "f1-hi",
+  "format": "F1",
+  "lang": "hi",
+  "greeting": "हर हर गंगे",
+  "headline": "हरिद्वार अर्धकुंभ 2027: 3 अमृत स्नान नोट कर लें",
+  "fact": "6, 8 मार्च · 14 अप्रैल",
+  "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: मेला प्रशासन, PTI के अनुसार",
+  "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

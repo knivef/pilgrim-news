@@ -1,0 +1,18 @@
+{
+  "id": "f1-hr",
+  "format": "F1",
+  "lang": "hr",
+  "greeting": "Har Har Gange",
+  "headline": "Haridwar Ardh Kumbh 2027: 3 Amrit Snan note kar lein",
+  "fact": "6, 8 March · 14 April",
+  "source": "[din] [maheena] [varsh] tak ki jankari · Srot: mela prashasan, PTI ke anusar",
+  "share": "Jo snan ko ja rahe hain, un tak pahunchayein",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

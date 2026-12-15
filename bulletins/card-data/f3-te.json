@@ -1,0 +1,18 @@
+{
+  "id": "f3-te",
+  "format": "F3",
+  "lang": "te",
+  "greeting": "హర హర గంగే",
+  "headline": "రేపు మార్చి 6: 3 విషయాలు తెలుసుకోండి",
+  "fact": "స్నానం: [ఘాట్ పేరు] · దారి: [మార్గం పేరు] · పార్కింగ్: [స్థలం పేరు]",
+  "source": "మార్చి 5, సాయంత్రం [6] గంటల నాటికి · మూలం: [మేళా యంత్రాంగం], [పోలీసులు]",
+  "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+  "fact_rows": true,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

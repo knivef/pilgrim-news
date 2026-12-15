@@ -1,0 +1,54 @@
+# Pilgrim news: sources and bulletin examples
+
+Reference pack for the pilgrim WhatsApp channels: who to watch for news about each pilgrim site,
+and worked examples of the posts (bulletins) in four editions. Every file is plain Markdown, CSV
+or Excel, so you can paste or attach it in an LLM chat. Snapshot: 14 Dec 2026.
+
+## Start here (for an LLM chat)
+- **Need sources for a site?** Attach `sources/md/<channel>.md` (readable tables), or
+  `sources/pilgrim-sources-master.csv` for all 422 sources at once.
+- **Writing a post?** Attach `bulletins/examples.md` (12 finished samples) and
+  `bulletins/formats-guide-four-languages.md` (the rules: names, greetings, share lines,
+  transliteration, word budgets).
+- **Fixing a mistake?** Attach `bulletins/correction-cards-guide.md`.
+- **Checking a link?** `sources/do-not-use.md` lists fake and look-alike sites. Never link them.
+
+## The five channels
+| # | Channel | Sites |
+|---|---|---|
+| 1 | Kumbh 2027–28 | Haridwar, Nashik, Ujjain |
+| 2 | Kashi–Ayodhya–Prayagraj | Varanasi, Ayodhya, Prayagraj (incl. Magh Mela) |
+| 3 | Braj and Khatu Shyam | Mathura, Vrindavan, Govardhan, Barsana, Khatu Shyam |
+| 4 | Mahakal and the Jyotirlingas | Ujjain, Omkareshwar, Somnath |
+| 5 | Shirdi–Nashik circuit | Shirdi, Nashik, Trimbakeshwar, Shani Shingnapur |
+
+Each channel runs in four editions, each its own WhatsApp channel: English, Hindi (Devanagari),
+Hindi (Roman script: the same Hindi in Latin letters, not Hinglish) and Telugu.
+
+## Files
+| Path | What |
+|---|---|
+| `sources/pilgrim-sources-master.xlsx` | Master sheet: every source once, a tab per channel, Shared, teammate comparison, merged duplicates |
+| `sources/pilgrim-sources-master.csv` | The master tab as CSV (422 rows) |
+| `sources/by-channel/*.csv` | One CSV per channel + `shared.csv` |
+| `sources/md/*.md` | The same per-channel lists as Markdown tables, grouped by tier |
+| `sources/pilgrim-feeds.opml` | The 273 working RSS/Atom and Google News feeds, for any feed reader |
+| `sources/do-not-use.md` | Scam, look-alike and unofficial domains, by region |
+| `sources/README.md` | What the labels mean (tier, category, access, status) |
+| `bulletins/examples.md` / `.csv` / `.xlsx` | 12 sample posts: alert card (F1), numbered checklist (F3), correction (FC) × 4 editions: card text, caption, voice note |
+| `bulletins/cards/*.png` | The 12 rendered 1080 px cards (watermarked SAMPLE) |
+| `bulletins/card-data/*.json` | The text behind each card image |
+| `bulletins/formats-guide-four-languages.md` | The format rules for all four editions and 20 channels |
+| `bulletins/correction-cards-guide.md` | How to post a correction, in all four editions |
+| `bulletins/background-E3-format-proposal.md` | The original English/Hindi format proposal (background; superseded where the guides differ) |
+
+## Rules that come with these files
+- **Tiers:** 1 Official is the truth; 2 Regional press is fast; 3 Signal is an early warning only.
+  A date or time is posted only when a tier-1 source confirms it.
+- **A person checks every date and presses publish.** AI drafts only.
+- **Telugu and Roman Hindi** samples are AI drafts and need a native reader before anything posts.
+- **Samples are not for publication.** Dates in square brackets are placeholders. The correction
+  sample's error is invented.
+- **Photo:** the F1 cards use a CC BY-SA 4.0 photo (credited on the card), for samples only.
+- **Sources age.** Rows marked `unverified`, `url to confirm` or `stale` need a check before use.
+  Government sites often block servers outside India.

@@ -1,0 +1,18 @@
+{
+  "id": "fc-hi",
+  "format": "FC",
+  "lang": "hi",
+  "greeting": "सुधार",
+  "headline": "हरिद्वार: तीसरा अमृत स्नान 14 अप्रैल को, 14 मार्च को नहीं",
+  "fact": "14 अप्रैल 2027",
+  "source": "1 मार्च, सुबह 6:40 बजे तक की जानकारी · स्रोत: मेला प्रशासन, PTI के अनुसार",
+  "share": "जिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "",
+  "image_position": "50% 50%",
+  "image_credit": "",
+  "highlight_slots": true
+}

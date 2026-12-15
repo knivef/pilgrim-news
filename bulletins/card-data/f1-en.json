@@ -1,0 +1,18 @@
+{
+  "id": "f1-en",
+  "format": "F1",
+  "lang": "en",
+  "greeting": "Har Har Gange",
+  "headline": "Haridwar Ardh Kumbh 2027: note the 3 Amrit Snan days",
+  "fact": "6, 8 Mar · 14 Apr",
+  "source": "As of [d] [Mon] [yyyy] · Source: mela administration, as reported by PTI",
+  "share": "Send this to anyone going for the holy dip.",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

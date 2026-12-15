@@ -1,0 +1,18 @@
+{
+  "id": "f3-en",
+  "format": "F3",
+  "lang": "en",
+  "greeting": "Har Har Gange",
+  "headline": "Tomorrow, 6 Mar: 3 things to know",
+  "fact": "Bathing: [ghat name] · Roads: [route name] · Parking: [lot name]",
+  "source": "As of 5 Mar, [6] pm IST · Sources: [mela administration], [police]",
+  "share": "Send this to anyone going for the holy dip.",
+  "fact_rows": true,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

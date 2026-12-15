@@ -1,0 +1,18 @@
+{
+  "id": "f3-hi",
+  "format": "F3",
+  "lang": "hi",
+  "greeting": "हर हर गंगे",
+  "headline": "कल 6 मार्च: 3 बातें जान लें",
+  "fact": "स्नान: [घाट नाम] · रास्ता: [मार्ग नाम] · पार्किंग: [स्थल नाम]",
+  "source": "5 मार्च, शाम [6] बजे तक की जानकारी · स्रोत: [मेला प्रशासन], [पुलिस]",
+  "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+  "fact_rows": true,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "photo/har-ki-pauri-1600.jpg",
+  "image_position": "50% 55%",
+  "image_credit": "Photo: Whispyhistory, CC BY-SA 4.0",
+  "highlight_slots": true
+}

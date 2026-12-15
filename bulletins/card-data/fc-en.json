@@ -1,0 +1,18 @@
+{
+  "id": "fc-en",
+  "format": "FC",
+  "lang": "en",
+  "greeting": "Correction",
+  "headline": "Haridwar: third Amrit Snan is 14 Apr, not 14 Mar",
+  "fact": "14 Apr 2027",
+  "source": "As of 1 Mar, 6:40 am IST · Source: mela administration, as reported by PTI",
+  "share": "If you forwarded the earlier post, please forward this too.",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "",
+  "image_position": "50% 50%",
+  "image_credit": "",
+  "highlight_slots": true
+}

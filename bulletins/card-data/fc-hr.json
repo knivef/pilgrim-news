@@ -1,0 +1,18 @@
+{
+  "id": "fc-hr",
+  "format": "FC",
+  "lang": "hr",
+  "greeting": "Sudhar",
+  "headline": "Haridwar: teesra Amrit Snan 14 April ko, 14 March ko nahin",
+  "fact": "14 April 2027",
+  "source": "1 March, subah 6:40 baje tak ki jankari · Srot: mela prashasan, PTI ke anusar",
+  "share": "Jinhein pichhli post bheji thi, unhein yeh bhi bhejein",
+  "fact_rows": false,
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr": "qr/sample-qr.svg",
+  "qr_stamp": "SAMPLE",
+  "image": "",
+  "image_position": "50% 50%",
+  "image_credit": "",
+  "highlight_slots": true
+}
