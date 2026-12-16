@@ -8,17 +8,17 @@ Fact sheet: `fact-sheet.N1.yaml`
 ## Card
 ```
 హర హర మహాదేవ
-మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి
+మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్
 జనవరి 13 – మార్చి 8
 [నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా ప్రకారం
 యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి
 [QR]
 ```
-Count: **29 words**, 177 code points. Cap 33 / 200. ✓
+Count: **31 words**, 187 code points. Cap 33 / 200. ✓
 
 ## Caption, as typed (paste this)
 ```
-🚆 *సూబేదార్‌గంజ్ నుంచి ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్, జనవరి 13–మార్చి 8*
+🚆 *మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్*
 - 12417 ప్రయాగ్‌రాజ్–న్యూఢిల్లీ: జనవరి 14–మార్చి 8, 2027, సూబేదార్‌గంజ్ నుంచి రాత్రి 10:15కు
 - 12418 న్యూఢిల్లీ–ప్రయాగ్‌రాజ్: జనవరి 13–మార్చి 7, 2027, సూబేదార్‌గంజ్‌కు ఉదయం 6:55కు
 సూబేదార్‌గంజ్ ప్రయాగ్‌రాజ్ నగరంలోనే ఉంది. 72 మేళా స్పెషల్ రైళ్లు కూడా నడుస్తాయి; నంబర్లు, సమయాలు ఇంకా ప్రకటించలేదు.
@@ -32,7 +32,7 @@ Count: **29 words**, 177 code points. Cap 33 / 200. ✓
 ❤️ పెద్దవాళ్లను వెంట తీసుకెళ్తాం
 😢 ఈసారి వెళ్లలేం
 ```
-706 characters as typed, line breaks counted: body 545 / 550, reaction block 159 / 160, whole 706 / 710. Line 1: 64.
+709 characters as typed, line breaks counted: body 548 / 550, reaction block 159 / 160, whole 709 / 710. Line 1: 67.
 
 ## Voice note
 Script (posted first (D9); about 20 words):
@@ -48,10 +48,10 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 
 - WARN warn `card_source_chars`: 77 of 75 (N1 may wrap, E7 5.6)
 - WARN warn `licensed_photo`: needs: a licensed photo (never AI); renders without one
-- WARN warn `line1_length`: 64 (target ≈45; place and date lead if it wraps)
-- 42 checks pass
+- WARN warn `line1_length`: 67 (target ≈45; place and date lead if it wraps)
+- 43 checks pass
 
 ## Notes
 - HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).
-- Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.
 - Photo: needs a licensed photo from the I1 library (never AI); the example renders without one.
+- E8: the card headline and caption line 1 carry the start date (13 Jan); text as in E7/E8 §7.2.

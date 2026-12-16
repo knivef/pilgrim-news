@@ -41,7 +41,7 @@ caption, voice script, reaction block (P1/N1 only), channel mark and render comm
    headlines name the place, caption source in the long form).
 5. **Card** within caps (`references/caps.md`); trim in the stated order, never shrink type.
    **Caption** in fixed order: bold line 1 (place + date + key fact) → facts → `>` source line →
-   link → share line → blank line → reaction block (P1/N1 only, `references/reaction-block.md`).
+   link → share line → blank line → reaction block (P1/N1 only; lines **only** from E7 §8.2-8.3, `references/reaction-block.md`).
    **Voice** (`references/voice.md`): P1 only on festival or snan days (D53-PIL); others voice first;
    FC card first.
 6. **Write `bundle.json`** (`references/bundle.md`) and build:
@@ -70,7 +70,8 @@ caption, voice script, reaction block (P1/N1 only), channel mark and render comm
 | `references/corrections.md` | FC: lines, phrases, operator order (SAMPLE only) |
 | `references/bundle.md` | bundle.json input and the output folder |
 | `references/beatpack-mode.md` | using beatpack's post-composer when it is installed |
-| `examples/haridwar-2027-03-06/` | worked example: Haridwar P1 + one N1, four editions, built and checked |
+| `examples/haridwar-2027-03-06/` | worked example: Haridwar Mahashivratri P1 (festival day, voice) + the Subedarganj N1, four editions, matches E7/E8 §7 counts |
+| `examples/kumbh-haridwar-2026-12-17/` | run on PS1's real day index: weekday P1 (no voice, D53) + the Haridwar station holding-area N1 |
 
 Source documents (pilgrim-news repo): `bulletins/formats-guide-four-languages.md` (E4),
 `bulletins/correction-cards-guide.md` (E5), `bulletins/rulings-E6-sample-fixes.md` (E6),

@@ -8,13 +8,13 @@ Fact sheet: `input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml`
 ## Card
 ```
 హర హర గంగే
-కుంభమేళా 2027: హరిద్వార్ స్టేషన్‌లో హోల్డింగ్ ఏరియా సిద్ధం
+హరిద్వార్ స్టేషన్, డిసెంబర్ 16: హోల్డింగ్ ఏరియా సిద్ధం
 10,000 మంది ప్రయాణికుల సామర్థ్యం
 [నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం
 స్నానానికి వెళ్తున్న వారికి ఇది అందించండి
 [QR]
 ```
-Count: **27 words**, 189 code points. Cap 33 / 200. ✓
+Count: **27 words**, 185 code points. Cap 33 / 200. ✓
 
 ## Caption, as typed (paste this)
 ```
@@ -28,12 +28,12 @@ Count: **27 words**, 189 code points. Cap 33 / 200. ✓
 స్నానానికి వెళ్తున్న వారికి ఇది అందించండి
 
 *కుంభమేళా యాత్రలో మీరు ఏం చేస్తారు?* రియాక్ట్ చేయండి 👇
-👍 రైలులో హరిద్వార్ చేరుకుంటాం
-🙏 గంగలో స్నానం చేస్తాం
+👍 స్నానానికి ఉదయాన్నే బయలుదేరుతాం
+🙏 గంగాలో స్నానం చేస్తాం
 ❤️ పెద్దవాళ్లను వెంట తీసుకెళ్తాం
 😢 ఈసారి వెళ్లలేం
 ```
-667 characters as typed, line breaks counted: body 508 / 550, reaction block 157 / 160, whole 667 / 710. Line 1: 56.
+672 characters as typed, line breaks counted: body 508 / 550, reaction block 162 / 160, whole 672 / 710. Line 1: 56.
 
 ## Voice note
 Script (posted first (D9); about 23 words):
@@ -48,6 +48,7 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 ## Self-check (pilgrim-compose; pilgrim-check is the gate)
 
 - WARN warn `licensed_photo`: needs: a licensed photo (never AI); renders without one
+- WARN warn `reaction_chars`: 162 of 160
 - 44 checks pass
 
 ## Notes
@@ -55,3 +56,4 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 - Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.
 - New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).
 - Photo: needs a licensed photo of Haridwar station (I1 library); renders without one.
+- E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3; a train-travel 👍 row ('ट्रेन से जाएँगे') would fit better: asked the editor to add it. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'.

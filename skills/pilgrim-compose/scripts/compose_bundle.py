@@ -101,6 +101,33 @@ def has_latin_diacritics(s):
     return any(ch.isalpha() and ord(ch) > 0x7F and unicodedata.name(ch, "").startswith("LATIN") for ch in s)
 
 
+def load_reaction_sets():
+    """Parse references/reaction-block.md (E7 8.2-8.3, E8): the only source of reaction lines."""
+    path = os.path.join(SKILL, "references", "reaction-block.md")
+    sets, cant, group = {}, {}, None
+    cols = {"EN": 1, "HI": 2, "HR": 3, "TE": 4}
+    for line in open(path, encoding="utf-8"):
+        m = re.match(r"^### ([a-z-]+)[: ]", line)
+        if m and m.group(1) in DATA["groups"]:
+            group = m.group(1)
+            continue
+        if not line.startswith("|"):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cells) < 5:
+            continue
+        if cells[0].startswith("P1") or cells[0].startswith("N1"):
+            cant[cells[0][:2]] = {e: cells[i] for e, i in cols.items()}
+        elif group and cells[0] in ROLE_EMOJI:
+            sets.setdefault(group, []).append((cells[0], {e: cells[i] for e, i in cols.items()}))
+    return sets, cant
+
+
+def line_matches(template, text):
+    pat = "".join(".+?" if part.startswith("[") else re.escape(part) for part in re.split(r"(\[[^\]]+\])", template))
+    return re.fullmatch(pat, text) is not None
+
+
 class Checks:
     def __init__(self):
         self.rows = []
@@ -201,6 +228,16 @@ def check_post(p, bundle_sample):
         q = re.search(RELATIVE_DAY[ed], r["question"], re.I)
         c.add("error", not q, "reaction_question_no_today", q.group(0) if q else "")
         c.add("error", not any(x in react for x in ("😂", "😮")), "reaction_no_laugh_or_surprise", "")
+        sets, cant = load_reaction_sets()
+        bad = []
+        for e, t in r["lines"]:
+            if e == "😢":
+                want = cant.get(fmt, {}).get(ed)
+                if want and t != want:
+                    bad.append(f"😢 '{t}' (want '{want}', E8 8.3)")
+            elif not any(se == e and line_matches(tx[ed], t) for se, tx in sets.get(grp, [])):
+                bad.append(f"{e} '{t}'")
+        c.add("error", not bad, "reaction_line_from_set", "; ".join(bad) or "E7 8.2-8.3 only")
     # wording rules
     alltext = card_text + "\n" + whole + "\n" + (p.get("voice") or "")
     claims = [x for x in OUTCOME_CLAIMS if x.lower() in alltext.lower()]

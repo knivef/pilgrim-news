@@ -49,7 +49,7 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 ## Self-check (pilgrim-compose; pilgrim-check is the gate)
 
 - all checks pass
-- 39 checks pass
+- 40 checks pass
 
 ## Notes
 - observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).

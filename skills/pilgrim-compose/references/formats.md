@@ -54,18 +54,27 @@ Mela snan day with no temple festival: `व्रत:` → `पर्व: मे
 `Event: mela administration` / `పర్వం: మేళా యంత్రాంగం`, with the press marker while press-only.
 **Never cite shrigangasabha.org** (hijacked). bihariji.org is a signal only (D6(d), D53-PIL).
 
-### 2.1 No-festival days (about 4 in 5)
+### 2.1 No-festival days (about 4 in 5): the weekday lines (E7 §4.5, E8)
 
-| Ed | Occasion line (Monday) | Source line |
-|---|---|---|
-| HI | `सोमवार · भगवान शिव का दिन` | `समय: गणना (हरिद्वार)` |
-| HR | `Somvar · Bhagwan Shiv ka din` | `Samay: ganana (Haridwar)` |
-| EN | `Monday · Lord Shiva's day` | `Times: computed, Haridwar` |
-| TE | `సోమవారం · శివుడికి ప్రీతికరమైన రోజు` | `సమయాలు: గణన (హరిద్వార్)` |
+Occasion line = the weekday and its deity, so it can't be read as a claimed vrat. Source line = the computed
+half only (`समय: गणना (<शहर>)` · `Samay: ganana (<shahar>)` · `Times: computed, <city>` · `సమయాలు: గణన (<నగరం>)`).
+No voice note on these days (D53-PIL). HI, HR, TE need native check; the deity column an expert check.
 
-Weekday deities: Sun Surya · Mon Shiva · Tue Hanuman · Wed Ganesha · Thu Vishnu (Brihaspati;
-**Sai Baba on the Shirdi–Nashik channel**) · Fri Devi (Lakshmi) · Sat Shani Dev. No computed
-monthly vrat on the occasion line (D53-PIL Q2). No voice note on these days (D53-PIL).
+| Day | EN | HI | HR | TE |
+|---|---|---|---|---|
+| Sun | `Sunday · Surya Dev's day` | `रविवार · सूर्य देव का दिन` | `Ravivar · Surya Dev ka din` | `ఆదివారం · సూర్యభగవానుడికి ప్రీతికరమైన రోజు` |
+| Mon | `Monday · Lord Shiva's day` | `सोमवार · भगवान शिव का दिन` | `Somvar · Bhagwan Shiv ka din` | `సోమవారం · శివుడికి ప్రీతికరమైన రోజు` |
+| Tue | `Tuesday · Lord Hanuman's day` | `मंगलवार · हनुमान जी का दिन` | `Mangalvar · Hanuman ji ka din` | `మంగళవారం · హనుమంతుడికి ప్రీతికరమైన రోజు` |
+| Wed | `Wednesday · Lord Ganesha's day` | `बुधवार · भगवान गणेश का दिन` | `Budhvar · Bhagwan Ganesh ka din` | `బుధవారం · వినాయకుడికి ప్రీతికరమైన రోజు` |
+| Thu | `Thursday · Lord Vishnu's day` | `गुरुवार · भगवान विष्णु का दिन` | `Guruvar · Bhagwan Vishnu ka din` | `గురువారం · విష్ణువుకు ప్రీతికరమైన రోజు` |
+| Thu, **shirdi-nashik only** | `Thursday · Sai Baba's day` | `गुरुवार · साईं बाबा का दिन` | `Guruvar · Sai Baba ka din` | `గురువారం · సాయిబాబాకు ప్రీతికరమైన రోజు` |
+| Fri | `Friday · Devi Lakshmi's day` | `शुक्रवार · देवी लक्ष्मी का दिन` | `Shukravar · Devi Lakshmi ka din` | `శుక్రవారం · లక్ష్మీదేవికి ప్రీతికరమైన రోజు` |
+| Sat | `Saturday · Shani Dev's day` | `शनिवार · शनि देव का दिन` | `Shanivar · Shani Dev ka din` | `శనివారం · శనిదేవుడికి ప్రీతికరమైన రోజు` |
+
+**Art:** the weekday's deity as AI devotional art with the on-card AI label (E7 §9.3 cues), except the
+Shirdi–Nashik Thursday: **never AI** for Sai Baba (a licensed photo, or a lamp-and-flowers band with no label).
+On a festival day the art follows the festival's deity. Never a named temple's murti.
+No computed monthly vrat on the occasion line (D53-PIL Q2).
 
 **Caption:** `🪔 *<place>, <date>: <occasion> [and the day's hook]*` → 2-3 sentences of hard facts
 (month + tithi, Rahukaal, muhurat, one news hook from a tier-1 or press-marked source; EN glosses
@@ -81,13 +90,15 @@ third-party panchang (that is the fact sheet's cross-check, not our receipt). No
 ## 3. N1 Informative news (E7 §5)
 
 **Card** (D12/D14 five lines): greeting · headline `<event>: <what changes>` naming the place or
-train, ≤ 2 accent runs on fact words · fact line = the number a reader plans by (`13 जनवरी – 8 मार्च`,
+train **and carrying the start or effective date** (E8: `माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर`;
+no effective date announced → the announcement date, `हरिद्वार स्टेशन, 16 दिसंबर: होल्डिंग एरिया तैयार`), ≤ 2 accent
+runs on fact words · fact line = the number a reader plans by (`13 जनवरी – 8 मार्च`,
 `14 घंटे → 6 घंटे`, `72 स्पेशल ट्रेनें`) · as-of + source (owner + evidence; press marker while
 press-only) · share + QR. **Licensed photo only, never AI**; credit on the card.
 
 **Caption:**
-1. marker (🚆 🚌 🚧 👥 🌧️ 🛕) + bold line 1: **place + date + key fact** (`सूबेदारगंज से प्रयागराज
-   एक्सप्रेस, 13 जनवरी–8 मार्च`).
+1. marker (🚆 🚌 🚧 👥 🌧️ 🛕) + bold line 1: **place + date + key fact**, the same date as the card headline
+   (`माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर`). It may run past one phone line if place and date lead.
 2. Labelled list, one line per thing a pilgrim needs: number and direction, days, times, dates,
    stops; arrangements: facility + number + where; roads: section + status + deadline with its
    owner. Where the owner's dates differ, state the range, not the rosiest date.

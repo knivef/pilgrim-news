@@ -1,4 +1,8 @@
-# The reaction block (E7 §3, §8; D41-PIL, D53-PIL)
+# The reaction block (E7 §3, §8 as revised by E8; D41-PIL, D53-PIL)
+
+**E7 §8.2-8.3 (E8) are the only source for reaction lines.** A post uses a line below with its `[...]` slots filled
+from the glossary, or the editor adds a row to E7 §8.2 first (then here). The build checks every line against
+these tables (`reaction_line_from_set`).
 
 Followers can't reply; they react once per update. The block is the channel's one feedback loop.
 Channels are set to **"Default only"** reactions (D53-PIL), so the four roles are one tap away.
@@ -50,7 +54,18 @@ Channels are set to **"Default only"** reactions (D53-PIL), so the four roles ar
 
 ## Phrase sets per channel group (E7 §8.2; HR and TE need native check)
 
-`[...]` fills from the glossary. Rivers for `[नदी]`: Ganga (Haridwar), Godavari (Nashik), Shipra (Ujjain).
+`[...]` fills from the glossary. Rivers for `[नदी]`: Ganga (Haridwar), Godavari (Nashik), Shipra (Ujjain). Deity
+slot (E8) `[देवता]` / `[devta]` / `[deity]` / `[దేవత]`: शिव / Shiv / Shiva / శివ on Mahashivratri. The group-1
+"[river] dip, [deity] puja" line is for festival days.
+
+### The 😢 line: P1 vs N1 (E8 §8.3, all groups)
+
+| Use | EN | HI | HR | TE |
+|---|---|---|---|---|
+| P1 (the act may be at home) | Can't this time | इस बार नहीं कर पाएँगे | Is baar nahin kar payenge | ఈసారి కుదరదు |
+| N1 and trip posts | Can't go this time | इस बार नहीं जा पाएँगे | Is baar nahin ja payenge | ఈసారి వెళ్లలేం |
+
+The 😢 rows in the group tables are the N1 form; P1 always uses the first row above.
 
 ### kumbh (Haridwar, Nashik, Ujjain): calm
 
@@ -60,6 +75,7 @@ Channels are set to **"Default only"** reactions (D53-PIL), so the four roles ar
 | 🙏 | Attend the [river] aarti | [नदी] आरती में शामिल होंगे | [nadi] aarti mein shamil honge | [నది] హారతికి హాజరవుతాం |
 | 🙏 | Do puja at home | घर पर पूजा करेंगे | Ghar par pooja karenge | ఇంట్లోనే పూజ చేస్తాం |
 | 🙏 | Keep the fast | व्रत रखेंगे | Vrat rakhenge | ఉపవాసం ఉంటాం |
+| 🙏 | Take the [river] dip, do [deity] puja | [नदी] स्नान और [देवता] पूजा करेंगे | [nadi] snan aur [devta] pooja karenge | [నది] స్నానం, [దేవత]పూజ చేస్తాం |
 | 👍 | Leave early for the dip | स्नान के लिए सुबह जल्दी निकलेंगे | Snan ke liye subah jaldi niklenge | స్నానానికి ఉదయాన్నే బయలుదేరుతాం |
 | 👍 | Park only at the marked lots | तय पार्किंग में ही गाड़ी खड़ी करेंगे | Tay parking mein hi gadi khadi karenge | నిర్ణయించిన పార్కింగ్‌లోనే వాహనం నిలుపుతాం |
 | 👍 | Keep Rahu Kaal free of new work | राहुकाल में नया शुभ काम शुरू नहीं करेंगे | Rahukaal mein naya shubh kaam shuru nahin karenge | రాహుకాలంలో కొత్త శుభకార్యం మొదలుపెట్టం |
@@ -127,5 +143,5 @@ Channels are set to **"Default only"** reactions (D53-PIL), so the four roles ar
 | ❤️ | Take your parents along | माता-पिता को साथ ले जाएँगे | Mata-pita ko saath le jayenge | అమ్మానాన్నలను వెంట తీసుకెళ్తాం |
 | 😢 | Can't go this time | इस बार नहीं जा पाएँगे | Is baar nahin ja payenge | ఈసారి వెళ్లలేం |
 
-A line written for one post (as in the worked example's `गंगा स्नान और शिव पूजा करेंगे`) is fine if it
-keeps the role and the rules; note it in the bundle so the reader sees it is new.
+Need a line that isn't here? Don't improvise it in a post: ask the editor (button MCQ to the PM) to add a row to
+E7 §8.2, then add it here.
