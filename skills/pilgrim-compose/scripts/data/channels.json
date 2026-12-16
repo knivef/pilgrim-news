@@ -69,5 +69,23 @@
     "timing-change": "🕐", "daily-programme": "🕐", "booking-window": "🎫", "bus": "🚌", "crowd-status": "👥",
     "weather": "🌧️", "closure": "🚧", "correction": "↩"
   },
+  "masa_system": {"_note": "E7 4.x: EN/HI/HR print the purnimanta month, TE the amanta month (pilgrim-research fields.masa)", "EN": "purnimanta", "HI": "purnimanta", "HR": "purnimanta", "TE": "amanta"},
+  "masa": {
+    "_note": "Hindu month names by glossary id (PS4). HI, HR and TE need a native check.",
+    "chaitra": {"EN": "Chaitra", "HI": "चैत्र", "HR": "Chaitra", "TE": "చైత్ర"},
+    "vaishakha": {"EN": "Vaishakha", "HI": "वैशाख", "HR": "Vaishakh", "TE": "వైశాఖ"},
+    "jyeshtha": {"EN": "Jyeshtha", "HI": "ज्येष्ठ", "HR": "Jyeshtha", "TE": "జ్యేష్ఠ"},
+    "ashadha": {"EN": "Ashadha", "HI": "आषाढ़", "HR": "Ashadh", "TE": "ఆషాఢ"},
+    "shravana": {"EN": "Shravana", "HI": "श्रावण", "HR": "Shravan", "TE": "శ్రావణ"},
+    "bhadrapada": {"EN": "Bhadrapada", "HI": "भाद्रपद", "HR": "Bhadrapad", "TE": "భాద్రపద"},
+    "ashwin": {"EN": "Ashwin", "HI": "आश्विन", "HR": "Ashwin", "TE": "ఆశ్వయుజ"},
+    "kartika": {"EN": "Kartika", "HI": "कार्तिक", "HR": "Kartik", "TE": "కార్తీక"},
+    "margashirsha": {"EN": "Margashirsha", "HI": "मार्गशीर्ष", "HR": "Margashirsh", "TE": "మార్గశిర"},
+    "pausha": {"EN": "Pausha", "HI": "पौष", "HR": "Paush", "TE": "పుష్య"},
+    "magha": {"EN": "Magha", "HI": "माघ", "HR": "Magh", "TE": "మాఘ"},
+    "phalguna": {"EN": "Phalguna", "HI": "फाल्गुन", "HR": "Phalgun", "TE": "ఫాల్గుణ"}
+  },
+  "paksha": {"shukla": {"EN": "Shukla", "HI": "शुक्ल", "HR": "Shukla", "TE": "శుద్ధ"}, "krishna": {"EN": "Krishna", "HI": "कृष्ण", "HR": "Krishna", "TE": "బహుళ"}},
+  "adhika": {"EN": "Adhik", "HI": "अधिक", "HR": "Adhik", "TE": "అధిక"},
   "banned_emoji": ["🚨", "⚠️", "‼️", "🔥", "✅", "❌", "👇", "➡️", "💯", "😱", "📅", "1️⃣", "😂", "😮"]
 }

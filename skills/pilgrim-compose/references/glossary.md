@@ -25,7 +25,7 @@ Copied from E4 §7, plus the E7 rows. Add a row **before** using a new name; nev
 | Simhastha | Simhastha | सिंहस्थ | Simhastha | సింహస్థ |
 | Amrit Snan | Amrit Snan | अमृत स्नान | Amrit Snan | అమృత స్నానం |
 | Mahashivratri | Mahashivratri | महाशिवरात्रि | Mahashivratri | మహాశివరాత్రి |
-| Phalgun Amavasya | Phalgun Amavasya | फाल्गुन अमावस्या | Phalgun Amavasya | ఫాల్గుణ అమావాస్య |
+| Phalgun Amavasya (8 Mar 2027) | Phalgun Amavasya | फाल्गुन अमावस्या | Phalgun Amavasya | మాఘ అమావాస్య (amanta, E7 §4.x; E4 printed ఫాల్గుణ అమావాస్య: PS4, editor to confirm) |
 | Mesh Sankranti | Mesh Sankranti | मेष संक्रांति | Mesh Sankranti | మేష సంక్రాంతి |
 | Ekadashi | Ekadashi | एकादशी | Ekadashi | ఏకాదశి |
 | Ganga | Ganga | गंगा | Ganga | గంగా |
@@ -61,3 +61,27 @@ another (Kashi, not Kashee; Ram, not Raam).
 | North Central Railway | North Central Railway | उत्तर मध्य रेलवे | Uttar Madhya Railway | ఉత్తర మధ్య రైల్వే |
 | rivers for [नदी] | Ganga / Godavari / Shipra | गंगा / गोदावरी / शिप्रा | Ganga / Godavari / Shipra | గంగా / గోదావరి / శిప్రా |
 | not announced yet | … not out yet | … अभी घोषित नहीं | … abhi ghoshit nahin | … ఇంకా ప్రకటించలేదు |
+
+## Hindu months and paksha (PS4)
+
+The machine copy is `scripts/data/channels.json` → `masa`, `paksha`, `adhika`. EN/HI/HR print the
+**purnimanta** month, TE the **amanta** month (E7 §4.x); a named amavasya or krishna-paksha day therefore
+carries a different month name in TE (8 Mar 2027: फाल्गुन अमावस्या / మాఘ అమావాస్య).
+
+| Id | EN | HI | HR | TE |
+|---|---|---|---|---|
+| chaitra | Chaitra | चैत्र | Chaitra | చైత్ర |
+| vaishakha | Vaishakha | वैशाख | Vaishakh | వైశాఖ |
+| jyeshtha | Jyeshtha | ज्येष्ठ | Jyeshtha | జ్యేష్ఠ |
+| ashadha | Ashadha | आषाढ़ | Ashadh | ఆషాఢ |
+| shravana | Shravana | श्रावण | Shravan | శ్రావణ |
+| bhadrapada | Bhadrapada | भाद्रपद | Bhadrapad | భాద్రపద |
+| ashwin | Ashwin | आश्विन | Ashwin | ఆశ్వయుజ |
+| kartika | Kartika | कार्तिक | Kartik | కార్తీక |
+| margashirsha | Margashirsha | मार्गशीर्ष | Margashirsh | మార్గశిర |
+| pausha | Pausha | पौष | Paush | పుష్య |
+| magha | Magha | माघ | Magh | మాఘ |
+| phalguna | Phalguna | फाल्गुन | Phalgun | ఫాల్గుణ |
+| shukla (paksha) | Shukla | शुक्ल | Shukla | శుద్ధ |
+| krishna (paksha) | Krishna | कृष्ण | Krishna | బహుళ |
+| adhika (month) | Adhik | अधिक | Adhik | అధిక |

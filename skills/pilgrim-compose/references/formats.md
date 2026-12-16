@@ -81,6 +81,15 @@ No computed monthly vrat on the occasion line (D53-PIL Q2).
 Rahu Kaal "no new auspicious work, by custom") → `> ` source long form → read-more link (§2.2) →
 share line → blank → reaction block. HI/HR/EN use purnimanta month names; **TE uses amanta**.
 
+**Month + paksha** (E7 §4.x, §7.1; PS4): the first body sentence opens `<month> <paksha> <tithi>`:
+`फाल्गुन कृष्ण त्रयोदशी` · `Phalgun Krishna Trayodashi` · `మాఘ బహుళ త్రయోదశి` (6 Mar 2027). Take the
+names from the sheet's `almanac.fields.masa` and `scripts/data/channels.json` → `masa`, `paksha`,
+`adhika` (an adhika month prints `अधिक` / `Adhik` / `అధిక` first). EN/HI/HR read `masa.purnimanta`, TE reads
+`masa.amanta`; in krishna paksha they differ by one month. HI, HR, TE must print it; EN may (E7 7.1 leaves
+it out of the tight EN caption; 17 Dec prints `Margashirsha Shukla Ashtami`). The build checks it:
+`p1_month_paksha` (present, right system) and `p1_month_system` (never the other system's month). Not on
+the card (E7's card has no month row).
+
 ### 2.2 P1 read-more link
 
 The official page behind the day's hook: the temple's calendar page when its list set the vrat

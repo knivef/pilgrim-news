@@ -1,0 +1,64 @@
+# Copied from beatpack tools/fixtures/pilgrim/posts/KUMBH-2027-AMRIT-01/fact-sheet.yaml (beatpack 3a2c2ea) for the pilgrim-check examples.
+# Example fact sheet: the three Amrit Snan dates of the Haridwar Ardh Kumbh 2027.
+# This is the E4 section 10.2 record written to fact-sheet/1. SAMPLE - NOT FOR PUBLICATION.
+# The official snan page has NOT been read by a person (E3 escalation 1), so check.status is
+# "unchecked", as_of is null and the evidence is press reporting an official announcement.
+schema: "fact-sheet/1"
+schema_version: "1.0"
+id: KUMBH-2027-AMRIT-01
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kumbh
+entities: [haridwar]
+kind: bathing-date
+format: alert-card
+slot: any-time
+greeting_id: har-har-gange
+
+brief:
+  action: "Note the 3 Amrit Snan dates of the Haridwar Ardh Kumbh 2027."
+  terms: [haridwar, kumbh, amrit_snan, mahashivratri, phalgun_amavasya, mesh_sankranti, mela_administration, pti]
+  context: "These are the main bathing days of the Ardh Kumbh at Haridwar, Uttarakhand."
+  not_known: null
+
+facts:
+  - {id: snan-1, type: date, value: "2027-03-06", weekday: Saturday, label: mahashivratri, source: s1, confirmed: false}
+  - {id: snan-2, type: date, value: "2027-03-08", weekday: Monday, label: phalgun_amavasya, source: s1, confirmed: false}
+  - {id: snan-3, type: date, value: "2027-04-14", weekday: Wednesday, label: mesh_sankranti, source: s1, confirmed: false}
+
+sources:
+  - id: s1
+    owner: mela_administration
+    registry_id: PS-016
+    tier: 1
+    url: "https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/"
+    document: "PTI report of the mela administration's announcement, 15 Apr 2026"
+    evidence: press-reporting-official
+    via: PTI
+    read_on: null
+
+attribution:
+  owners: [mela_administration]
+  via: pti
+
+link:
+  url: "https://haridwarkumbh.uk.gov.in"
+  kind: home-page
+  owner_named_beside: false
+  registry_id: PS-016
+
+as_of: null
+valid_until: null
+disputes: []
+
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  gate_points: [false, false, false, false, false, false]
+  note: "A person reads haridwarkumbh.uk.gov.in before any real post; the source line then names the mela administration alone and as_of gets a real date."
+
+origin: person
+correction_of: null
+sample: true
+notes: "Weekdays are computed from the calendar, not taken from the source."

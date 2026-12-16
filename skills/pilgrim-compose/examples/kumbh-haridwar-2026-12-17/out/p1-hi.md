@@ -26,7 +26,7 @@ Art label on the card: `AI चित्र`
 ## Caption, as typed (paste this)
 ```
 🪔 *हरिद्वार पंचांग, 17 दिसंबर: शुक्ल अष्टमी*
-शुक्ल अष्टमी रात 11:26 तक। नक्षत्र पूर्व भाद्रपद दोपहर 3:31 तक। राहुकाल दोपहर 1:30–2:47। अभिजित मुहूर्त सुबह 11:53 से दोपहर 12:34 तक।
+मार्गशीर्ष शुक्ल अष्टमी रात 11:26 तक। नक्षत्र पूर्व भाद्रपद दोपहर 3:31 तक। राहुकाल दोपहर 1:30–2:47। अभिजित मुहूर्त सुबह 11:53 से दोपहर 12:34 तक।
 > समय: हरिद्वार के लिए गणना
 जो स्नान को जा रहे हैं, उन तक पहुँचाएँ
 
@@ -36,7 +36,7 @@ Art label on the card: `AI चित्र`
 ❤️ दान करेंगे
 😢 इस बार नहीं कर पाएँगे
 ```
-390 characters as typed, line breaks counted: body 245 / 480, reaction block 143 / 160, whole 390 / 640. Line 1: 40.
+401 characters as typed, line breaks counted: body 256 / 480, reaction block 143 / 160, whole 401 / 640. Line 1: 40.
 
 ## Voice note
 None: P1 gets a voice note only on festival and snan days (D53-PIL).
@@ -49,10 +49,10 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 ## Self-check (pilgrim-compose; pilgrim-check is the gate)
 
 - all checks pass
-- 40 checks pass
+- 41 checks pass
 
 ## Notes
 - observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).
 - Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).
-- No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).
+- No hook from a tier-1 source -> no read-more link line (E7 4.10). Hindu month from the sheet's masa (PS4): Margashirsha shukla in both systems on 17 Dec (amanta = purnimanta in shukla paksha), printed at the start of the body as E7 7.1 does; TE would print the amanta name.
 - Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it.

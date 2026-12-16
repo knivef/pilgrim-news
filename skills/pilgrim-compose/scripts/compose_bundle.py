@@ -13,6 +13,8 @@ E6 (captions counted as typed, line breaks included), the same as Prismcast's ch
 import argparse, json, os, re, shutil, sys, unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import miniyaml  # noqa: E402
 DATA = json.load(open(os.path.join(HERE, "data", "channels.json"), encoding="utf-8"))
 SKILL = os.path.dirname(HERE)
 
@@ -144,7 +146,51 @@ class Checks:
         return [r for r in self.rows if r[0] == "WARN"]
 
 
-def check_post(p, bundle_sample):
+def load_sheet(p, bdir):
+    """The post's fact sheet (dict) or None when it is missing or unreadable."""
+    path = p.get("fact_sheet")
+    if not path or bdir is None:
+        return None
+    path = os.path.normpath(os.path.join(bdir, path))
+    try:
+        return miniyaml.load(open(path, encoding="utf-8").read())
+    except Exception:
+        return None
+
+
+def masa_phrase(m, ed):
+    """'<month> <paksha>' in the edition's form and system (E7 4.x: TE amanta, others purnimanta), or None."""
+    sysname = DATA["masa_system"][ed]
+    entry = (m or {}).get(sysname) or {}
+    name, paksha = entry.get("name"), (m or {}).get("paksha")
+    if not name or not paksha or name not in DATA["masa"] or paksha not in DATA["paksha"]:
+        return None
+    pre = DATA["adhika"][ed] + " " if entry.get("adhika") else ""
+    return pre + DATA["masa"][name][ed] + " " + DATA["paksha"][paksha][ed]
+
+
+def check_masa(c, p, sheet, body):
+    """P1: the caption prints the Hindu month + paksha where E7 7.1 does (sentence 1 of the body; HI/HR/TE must,
+    EN may), in the right system, and never the other system's month when the two differ (krishna paksha)."""
+    ed = p["edition"]
+    m = (((sheet or {}).get("almanac") or {}).get("fields") or {}).get("masa")
+    want = masa_phrase(m, ed)
+    if not want:
+        c.add("warn", False, "p1_month_paksha", "fact sheet has no masa (pilgrim-research PS4+): month not checked")
+        return
+    first = (p["caption"].get("body") or [""])[0]
+    if ed == "EN":
+        c.add("warn", True, "p1_month_paksha", f"EN may print '{want}' (E7 7.1 leaves it out)")
+    else:
+        c.add("error", want in first, "p1_month_paksha", f"want '{want}' in the first body line ({DATA['masa_system'][ed]}, E7 4.x)")
+    other = "amanta" if DATA["masa_system"][ed] == "purnimanta" else "purnimanta"
+    o = (m or {}).get(other) or {}
+    if o.get("name") and o.get("name") != (m.get(DATA["masa_system"][ed]) or {}).get("name"):
+        wrong = DATA["masa"][o["name"]][ed] + " " + DATA["paksha"][m["paksha"]][ed]
+        c.add("error", wrong not in body, "p1_month_system", f"'{wrong}' is the {other} month; {ed} prints {DATA['masa_system'][ed]}")
+
+
+def check_post(p, bundle_sample, bdir=None):
     fmt, ed, grp = p["format"], p["edition"], p["group"]
     g = DATA["groups"][grp]
     card, cap = p["card"], p["caption"]
@@ -188,6 +234,8 @@ def check_post(p, bundle_sample):
     body, react, whole = assemble_caption(cap)
     bcap, rcap, wcap2 = CAPTION_CAPS[fmt][ed]
     c.add("warn", len(body) <= bcap, "caption_body_chars", f"{len(body)} of {bcap}")
+    if fmt == "P1":
+        check_masa(c, p, load_sheet(p, bdir), body)
     if fmt in REACTION_FORMATS:
         c.add("error", bool(react), "reaction_block_required", "P1/N1 carry the reaction block (E7 3.3)")
         c.add("warn", len(react) <= rcap, "reaction_chars", f"{len(react)} of {rcap}")
@@ -395,7 +443,7 @@ def cmd_build(a):
     cards_json = os.path.join(out, "cards", "content.json")
     for p in bundle["posts"]:
         resolve_post(p, bdir)
-        c, counts = check_post(p, sample)
+        c, counts = check_post(p, sample, bdir)
         slide = dict(p["card"])
         slide.update({"id": p["id"], "format": p["format"], "lang": DATA["editions"][p["edition"]]["lang"]})
         if slide.get("background") and not os.path.isabs(slide["background"]):

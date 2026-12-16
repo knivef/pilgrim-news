@@ -1,0 +1,63 @@
+# Copied from beatpack tools/fixtures/pilgrim/posts/KUMBH-2027-AMRIT-01-FIX/fact-sheet.yaml (beatpack 3a2c2ea) for the pilgrim-check examples.
+# Correction fact sheet for the E5 sample (section 1, an INVENTED case): a week-ahead reminder posted on
+# Mon 1 Mar 2027 at 6:00 am gave the third Amrit Snan as 14 March; the right date is Wed 14 Apr 2027.
+# Re-checked at 6:40 am against the PTI report. SAMPLE - NOT FOR PUBLICATION.
+schema: "fact-sheet/1"
+schema_version: "1.0"
+id: KUMBH-2027-AMRIT-01-FIX
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kumbh
+entities: [haridwar]
+kind: bathing-date
+format: correction
+slot: any-time
+greeting_id: har-har-gange
+
+brief:
+  action: "Correct the third Amrit Snan date: 14 April 2027, not 14 March."
+  terms: [haridwar, amrit_snan, mesh_sankranti, mela_administration, pti]
+  context: "The other two dates, 6 and 8 March, were right."
+  not_known: null
+
+facts:
+  - {id: snan-3, type: date, value: "2027-04-14", weekday: Wednesday, label: mesh_sankranti, source: s1, confirmed: false}
+
+sources:
+  - id: s1
+    owner: mela_administration
+    registry_id: PS-016
+    tier: 1
+    url: "https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/"
+    document: "PTI report of the mela administration's announcement, 15 Apr 2026"
+    evidence: press-reporting-official
+    via: PTI
+    read_on: "2027-03-01"
+
+attribution:
+  owners: [mela_administration]
+  via: pti
+
+link:
+  url: "https://haridwarkumbh.uk.gov.in"
+  kind: home-page
+  owner_named_beside: false
+  registry_id: PS-016
+
+as_of: "2027-03-01T06:40+05:30"
+valid_until: null
+disputes: []
+
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  gate_points: [false, false, false, false, false, false]
+  note: "E5 sample: the case is invented."
+
+origin: person
+correction_of: KUMBH-2027-AMRIT-01
+wrong: "2027-03-14"
+right: "2027-04-14"
+sample: true
+notes: "E5 section 1. The wrong post went up at 6:00 am IST; weekdays are computed."

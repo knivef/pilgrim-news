@@ -45,7 +45,7 @@
     "marker": "🪔",
     "line1": "हरिद्वार पंचांग, 17 दिसंबर: शुक्ल अष्टमी",
     "body": [
-     "शुक्ल अष्टमी रात 11:26 तक। नक्षत्र पूर्व भाद्रपद दोपहर 3:31 तक। राहुकाल दोपहर 1:30–2:47। अभिजित मुहूर्त सुबह 11:53 से दोपहर 12:34 तक।"
+     "मार्गशीर्ष शुक्ल अष्टमी रात 11:26 तक। नक्षत्र पूर्व भाद्रपद दोपहर 3:31 तक। राहुकाल दोपहर 1:30–2:47। अभिजित मुहूर्त सुबह 11:53 से दोपहर 12:34 तक।"
     ],
     "source": "समय: हरिद्वार के लिए गणना",
     "link": null,
@@ -75,7 +75,7 @@
    "notes": [
     "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
     "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
-    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). Hindu month from the sheet's masa (PS4): Margashirsha shukla in both systems on 17 Dec (amanta = purnimanta in shukla paksha), printed at the start of the body as E7 7.1 does; TE would print the amanta name.",
     "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
    ]
   },
@@ -120,7 +120,7 @@
     "marker": "🪔",
     "line1": "Haridwar panchang, 17 December: Shukla Ashtami",
     "body": [
-     "Shukla Ashtami raat 11:26 tak. Nakshatra Purva Bhadrapada dopahar 3:31 tak. Rahukaal dopahar 1:30–2:47. Abhijit muhurat subah 11:53 se dopahar 12:34 tak."
+     "Margashirsh Shukla Ashtami raat 11:26 tak. Nakshatra Purva Bhadrapada dopahar 3:31 tak. Rahukaal dopahar 1:30–2:47. Abhijit muhurat subah 11:53 se dopahar 12:34 tak."
     ],
     "source": "Samay: Haridwar ke liye ganana",
     "link": null,
@@ -150,7 +150,7 @@
    "notes": [
     "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
     "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
-    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). Hindu month from the sheet's masa (PS4): Margashirsha shukla in both systems on 17 Dec (amanta = purnimanta in shukla paksha), printed at the start of the body as E7 7.1 does; TE would print the amanta name.",
     "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
    ]
   },
@@ -195,7 +195,7 @@
     "marker": "🪔",
     "line1": "Haridwar panchang, Thu 17 Dec: Shukla Ashtami",
     "body": [
-     "Shukla Ashtami till 11:26 pm IST; Nakshatra Purva Bhadrapada till 3:31 pm. Rahu Kaal (no new auspicious work, by custom): 1:30–2:47 pm. Abhijit Muhurta, the day's auspicious window: 11:53 am–12:34 pm. Thursday is Lord Vishnu's day."
+     "Margashirsha Shukla Ashtami till 11:26 pm IST; Nakshatra Purva Bhadrapada till 3:31 pm. Rahu Kaal (no new auspicious work, by custom): 1:30–2:47 pm. Abhijit Muhurta, the day's auspicious window: 11:53 am–12:34 pm. Thursday is Lord Vishnu's day."
     ],
     "source": "Times: computed for Haridwar, IST",
     "link": null,
@@ -225,7 +225,7 @@
    "notes": [
     "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
     "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
-    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). Hindu month from the sheet's masa (PS4): Margashirsha shukla in both systems on 17 Dec (amanta = purnimanta in shukla paksha), printed at the start of the body as E7 7.1 does; TE would print the amanta name.",
     "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
    ]
   },
@@ -270,7 +270,7 @@
     "marker": "🪔",
     "line1": "హరిద్వార్ పంచాంగం, డిసెంబర్ 17: శుద్ధ అష్టమి",
     "body": [
-     "శుద్ధ అష్టమి రాత్రి 11:26 వరకు. పూర్వాభాద్ర నక్షత్రం మధ్యాహ్నం 3:31 వరకు. రాహుకాలం మధ్యాహ్నం 1:30–2:47. అభిజిత్ ముహూర్తం ఉదయం 11:53 నుంచి మధ్యాహ్నం 12:34 వరకు."
+     "మార్గశిర శుద్ధ అష్టమి రాత్రి 11:26 వరకు. పూర్వాభాద్ర నక్షత్రం మధ్యాహ్నం 3:31 వరకు. రాహుకాలం మధ్యాహ్నం 1:30–2:47. అభిజిత్ ముహూర్తం ఉదయం 11:53 నుంచి మధ్యాహ్నం 12:34 వరకు."
     ],
     "source": "సమయాలు: హరిద్వార్‌కు గణన",
     "link": null,
@@ -300,7 +300,7 @@
    "notes": [
     "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
     "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
-    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). Hindu month from the sheet's masa (PS4): Margashirsha shukla in both systems on 17 Dec (amanta = purnimanta in shukla paksha), printed at the start of the body as E7 7.1 does; TE would print the amanta name.",
     "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
    ]
   },

@@ -1,0 +1,141 @@
+{
+ "shared": {
+  "style": "whatsapp-pilgrim",
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr_stamp": "SAMPLE"
+ },
+ "slides": [
+  {
+   "greeting": "हर हर गंगे",
+   "headline": "हरिद्वार अर्धकुंभ 2027: 3 अमृत स्नान नोट कर लें",
+   "fact": "6, 8 मार्च · 14 अप्रैल",
+   "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: मेला प्रशासन, PTI के अनुसार",
+   "channel": "कुंभ 2027–28 · हिंदी",
+   "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "id": "f1-hi",
+   "format": "F1",
+   "lang": "hi"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Haridwar Ardh Kumbh 2027: 3 Amrit Snan note kar lein",
+   "fact": "6, 8 March · 14 April",
+   "source": "[din] [maheena] [varsh] tak ki jankari · Srot: mela prashasan, PTI ke anusar",
+   "channel": "Kumbh 2027–28 · Hindi (Roman)",
+   "share": "Jo snan ko ja rahe hain, un tak pahunchayein",
+   "id": "f1-hr",
+   "format": "F1",
+   "lang": "hr"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Haridwar Ardh Kumbh 2027: note the 3 Amrit Snan days",
+   "fact": "6, 8 Mar · 14 Apr",
+   "source": "As of [d] [Mon] [yyyy] · Source: mela administration, as reported by PTI",
+   "channel": "Kumbh 2027–28 · English",
+   "share": "Send this to anyone going for the holy dip.",
+   "id": "f1-en",
+   "format": "F1",
+   "lang": "en"
+  },
+  {
+   "greeting": "హర హర గంగే",
+   "headline": "హరిద్వార్ అర్ధ కుంభమేళా 2027: అమృత స్నానం 3 తేదీలు నోట్ చేసుకోండి",
+   "fact": "మార్చి 6, 8 · ఏప్రిల్ 14",
+   "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: మేళా యంత్రాంగం, PTI ప్రకారం",
+   "channel": "కుంభమేళా 2027–28 · తెలుగు",
+   "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "id": "f1-te",
+   "format": "F1",
+   "lang": "te"
+  },
+  {
+   "greeting": "हर हर गंगे",
+   "headline": "हरिद्वार, 6 मार्च: 3 बातें जान लें",
+   "fact": "स्नान: [घाट नाम] · रास्ता: [मार्ग नाम] · पार्किंग: [स्थल नाम]",
+   "source": "5 मार्च, शाम [6] बजे तक की जानकारी · स्रोत: [मेला प्रशासन], [पुलिस]",
+   "channel": "कुंभ 2027–28 · हिंदी",
+   "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "id": "f3-hi",
+   "format": "F3",
+   "lang": "hi"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Haridwar, 6 March: 3 batein jaan lein",
+   "fact": "Snan: [ghat naam] · Rasta: [marg naam] · Parking: [sthal naam]",
+   "source": "5 March, shaam [6] baje tak ki jankari · Srot: [mela prashasan], [police]",
+   "channel": "Kumbh 2027–28 · Hindi (Roman)",
+   "share": "Jo snan ko ja rahe hain, un tak pahunchayein",
+   "id": "f3-hr",
+   "format": "F3",
+   "lang": "hr"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Haridwar, 6 Mar: 3 things to know",
+   "fact": "Bathing: [ghat name] · Roads: [route name] · Parking: [lot name]",
+   "source": "As of 5 Mar, [6] pm IST · Sources: [mela administration], [police]",
+   "channel": "Kumbh 2027–28 · English",
+   "share": "Send this to anyone going for the holy dip.",
+   "id": "f3-en",
+   "format": "F3",
+   "lang": "en"
+  },
+  {
+   "greeting": "హర హర గంగే",
+   "headline": "హరిద్వార్, మార్చి 6: 3 విషయాలు తెలుసుకోండి",
+   "fact": "స్నానం: [ఘాట్ పేరు] · దారి: [మార్గం పేరు] · పార్కింగ్: [స్థలం పేరు]",
+   "source": "మార్చి 5, సాయంత్రం [6] గంటల నాటికి · మూలం: [మేళా యంత్రాంగం], [పోలీసులు]",
+   "channel": "కుంభమేళా 2027–28 · తెలుగు",
+   "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "id": "f3-te",
+   "format": "F3",
+   "lang": "te"
+  },
+  {
+   "greeting": "सुधार",
+   "headline": "हरिद्वार: तीसरा अमृत स्नान 14 अप्रैल को, 14 मार्च को नहीं",
+   "fact": "14 अप्रैल 2027",
+   "source": "1 मार्च, सुबह 6:40 बजे तक की जानकारी · स्रोत: मेला प्रशासन, PTI के अनुसार",
+   "channel": "कुंभ 2027–28 · हिंदी",
+   "share": "जिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें",
+   "id": "fc-hi",
+   "format": "FC",
+   "lang": "hi"
+  },
+  {
+   "greeting": "Sudhar",
+   "headline": "Haridwar: teesra Amrit Snan 14 April ko, 14 March ko nahin",
+   "fact": "14 April 2027",
+   "source": "1 March, subah 6:40 baje tak ki jankari · Srot: mela prashasan, PTI ke anusar",
+   "channel": "Kumbh 2027–28 · Hindi (Roman)",
+   "share": "Jinhein pichhli post bheji thi, unhein yeh bhi bhejein",
+   "id": "fc-hr",
+   "format": "FC",
+   "lang": "hr"
+  },
+  {
+   "greeting": "Correction",
+   "headline": "Haridwar: third Amrit Snan is 14 Apr, not 14 Mar",
+   "fact": "14 Apr 2027",
+   "source": "As of 1 Mar, 6:40 am IST · Source: mela administration, as reported by PTI",
+   "channel": "Kumbh 2027–28 · English",
+   "share": "If you forwarded the earlier post, please forward this too.",
+   "id": "fc-en",
+   "format": "FC",
+   "lang": "en"
+  },
+  {
+   "greeting": "సవరణ",
+   "headline": "హరిద్వార్: మూడో అమృత స్నానం ఏప్రిల్ 14న, మార్చి 14న కాదు",
+   "fact": "ఏప్రిల్ 14, 2027",
+   "source": "మార్చి 1, ఉదయం 6:40 గంటల నాటికి · మూలం: మేళా యంత్రాంగం, PTI ప్రకారం",
+   "channel": "కుంభమేళా 2027–28 · తెలుగు",
+   "share": "గత పోస్ట్ అందిన వారికి ఇది కూడా పంపండి",
+   "id": "fc-te",
+   "format": "FC",
+   "lang": "te"
+  }
+ ]
+}

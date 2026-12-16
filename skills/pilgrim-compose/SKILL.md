@@ -40,7 +40,8 @@ caption, voice script, reaction block (P1/N1 only), channel mark and render comm
    them. Apply `references/rulings.md` (no "today" anywhere a forward can go stale, checklist
    headlines name the place, caption source in the long form).
 5. **Card** within caps (`references/caps.md`); trim in the stated order, never shrink type.
-   **Caption** in fixed order: bold line 1 (place + date + key fact) → facts → `>` source line →
+   **Caption** in fixed order: bold line 1 (place + date + key fact) → facts (P1: opens with the Hindu
+   month + paksha from the sheet's `masa`, purnimanta for EN/HI/HR, amanta for TE) → `>` source line →
    link → share line → blank line → reaction block (P1/N1 only; lines **only** from E7 §8.2-8.3, `references/reaction-block.md`).
    **Voice** (`references/voice.md`): P1 only on festival or snan days (D53-PIL); others voice first;
    FC card first.
@@ -72,6 +73,8 @@ caption, voice script, reaction block (P1/N1 only), channel mark and render comm
 | `references/beatpack-mode.md` | using beatpack's post-composer when it is installed |
 | `examples/haridwar-2027-03-06/` | worked example: Haridwar Mahashivratri P1 (festival day, voice) + the Subedarganj N1, four editions, matches E7/E8 §7 counts |
 | `examples/kumbh-haridwar-2026-12-17/` | run on PS1's real day index: weekday P1 (no voice, D53) + the Haridwar station holding-area N1 |
+| `examples/kumbh-haridwar-2027-03-alerts/` | F1 Amrit Snan dates, F3 evening checklist, FC correction (SAMPLE only), Kumbh channel, four editions, from the E4/E5/E6 sample text |
+| `scripts/selftest.py` | builds every example (0 errors) and checks that broken drafts fail (month system, reaction set, FC rules, caps) |
 
 Source documents (pilgrim-news repo): `bulletins/formats-guide-four-languages.md` (E4),
 `bulletins/correction-cards-guide.md` (E5), `bulletins/rulings-E6-sample-fixes.md` (E6),

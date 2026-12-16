@@ -61,6 +61,18 @@ almanac:
     tithi:
       name: trayodashi
       end: "12:03"
+    paksha: krishna
+    masa:    # added in PS4 from pilgrim-research panchang_day.py (Drik Haridwar: Purnimanta Phalguna / Amanta Magha)
+      amanta:
+        name: magha
+        adhika: false
+      purnimanta:
+        name: phalguna
+        adhika: false
+      paksha: krishna
+      editions:
+        amanta: [te]
+        purnimanta: [en, hi, hr]
     nakshatra:
       name: dhanishtha
       end: null
