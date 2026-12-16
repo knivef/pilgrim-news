@@ -94,7 +94,19 @@ p, bdir = post(E3, "fc-hi")
 e, _ = run(p, bdir, sample=False)
 check("FC composed with sample=false fails fc_sample_only (D52-BP)", "fc_sample_only" in e, str(e))
 
-# 3. the masa phrase helper
+# 3. D65-PIL: the Kumbh train/bus 👍 line is in the set (4 editions), group 1 only, and the 17 Dec N1 uses it
+sets, _ = C.load_reaction_sets()
+want = {"EN": "Travel by train or bus", "HI": "ट्रेन या बस से जाएँगे", "HR": "Train ya bus se jayenge",
+        "TE": "రైలు లేదా బస్సులో వెళ్తాం"}
+check("D65-PIL train/bus 👍 row in the kumbh set, all 4 editions",
+      any(e == "👍" and tx == want for e, tx in sets["kumbh"]))
+check("train/bus row is group 1 only", not any(tx.get("EN") == want["EN"] for g, rows in sets.items() if g != "kumbh"
+                                               for _e, tx in rows))
+b, _ = B[E2]
+check("17 Dec N1 uses the train/bus 👍 line in every edition",
+      all(["👍", want[p["edition"]]] in p["caption"]["reaction"]["lines"] for p in b["posts"] if p["format"] == "N1"))
+
+# 4. the masa phrase helper
 m = {"amanta": {"name": "magha", "adhika": False}, "purnimanta": {"name": "phalguna", "adhika": False}, "paksha": "krishna"}
 check("masa phrase: HI फाल्गुन कृष्ण, TE మాఘ బహుళ, HR Phalgun Krishna",
       (C.masa_phrase(m, "HI"), C.masa_phrase(m, "TE"), C.masa_phrase(m, "HR")) == ("फाल्गुन कृष्ण", "మాఘ బహుళ", "Phalgun Krishna"))

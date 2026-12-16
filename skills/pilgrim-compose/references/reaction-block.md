@@ -79,9 +79,14 @@ The 😢 rows in the group tables are the N1 form; P1 always uses the first row 
 | 👍 | Leave early for the dip | स्नान के लिए सुबह जल्दी निकलेंगे | Snan ke liye subah jaldi niklenge | స్నానానికి ఉదయాన్నే బయలుదేరుతాం |
 | 👍 | Park only at the marked lots | तय पार्किंग में ही गाड़ी खड़ी करेंगे | Tay parking mein hi gadi khadi karenge | నిర్ణయించిన పార్కింగ్‌లోనే వాహనం నిలుపుతాం |
 | 👍 | Keep Rahu Kaal free of new work | राहुकाल में नया शुभ काम शुरू नहीं करेंगे | Rahukaal mein naya shubh kaam shuru nahin karenge | రాహుకాలంలో కొత్త శుభకార్యం మొదలుపెట్టం |
+| 👍 | Travel by train or bus | ट्रेन या बस से जाएँगे | Train ya bus se jayenge | రైలు లేదా బస్సులో వెళ్తాం |
 | ❤️ | Give daan (charity) | दान करेंगे | Daan karenge | దానం చేస్తాం |
 | ❤️ | Take elders along | बुज़ुर्गों को साथ ले जाएँगे | Buzurgon ko saath le jayenge | పెద్దవాళ్లను వెంట తీసుకెళ్తాం |
 | 😢 | Can't go this time | इस बार नहीं जा पाएँगे | Is baar nahin ja payenge | ఈసారి వెళ్లలేం |
+
+The **"Travel by train or bus"** 👍 row is a PM ruling (**D65-PIL**, PS4), not yet in E7 §8.2: for station, train
+and bus news (the Haridwar holding-area N1). Same neutral plural as the other rows (`जाएँगे`, no
+जाऊँगा/जाऊँगी). **HR and TE need native check** (`Train ya bus se jayenge`, `రైలు లేదా బస్సులో వెళ్తాం`).
 
 ### kashi-ayodhya-prayagraj: proud, practical
 

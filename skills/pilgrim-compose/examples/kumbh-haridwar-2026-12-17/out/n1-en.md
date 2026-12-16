@@ -28,12 +28,12 @@ Read more: https://x.com/ukcmo/status/2133104344321102316
 Send this to anyone going for the holy dip.
 
 *Travelling for the Kumbh?* React 👇
-👍 Leave early for the dip
+👍 Travel by train or bus
 🙏 Take a dip in the Ganga
 ❤️ Take elders along
 😢 Can't go this time
 ```
-609 characters as typed, line breaks counted: body 478 / 480, reaction block 129 / 160, whole 609 / 640. Line 1: 43.
+608 characters as typed, line breaks counted: body 478 / 480, reaction block 128 / 160, whole 608 / 640. Line 1: 43.
 
 ## Voice note
 Script (posted first (D9); about 29 words):
@@ -55,4 +55,4 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 - Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.
 - New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).
 - Photo: needs a licensed photo of Haridwar station (I1 library); renders without one.
-- E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3; a train-travel 👍 row ('ट्रेन से जाएँगे') would fit better: asked the editor to add it. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'.
+- E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3, plus the train/bus 👍 row added by PM ruling D65-PIL (PS4), which fits a station item better than 'leave early for the dip'; HR and TE need native check. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'.
