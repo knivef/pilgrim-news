@@ -1,0 +1,71 @@
+# N1 Informative news, Kumbh channel. Written by a person-led pilgrim-research run (references/workflow.md step 4).
+# SAMPLE - NOT FOR PUBLICATION. The tier-1 post was read through a mirror of the X post (fxtwitter JSON), not on
+# x.com itself, so read_on and as_of stay null until a person opens the post.
+schema: fact-sheet/1
+schema_version: "1.1"
+id: KUMBH-2026-N1-1217-HOLDING-AREA
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kumbh
+entities: [haridwar]
+kind: station-change
+format: news
+slot: midday
+greeting_id: har-har-gange
+
+brief:
+  action: "Plan Kumbh rail arrivals: a holding area for 10,000 passengers is ready at Haridwar railway station (CM Office Uttarakhand, 16 Dec 2026)."
+  terms: [haridwar, haridwar_railway_station, holding_area, uttarakhand_cmo]
+  context: "Haridwar Ardh Kumbh 2027 runs 14 Jan - 20 Apr 2027 (mela window as listed by the Haridwar Kumbh site; to confirm)."
+  not_known: "Where at the station the area is, when it opens, and whether it is used only on snan days."
+
+facts:
+  - {id: capacity, type: number, value: 10000, unit: passengers, source: s1, confirmed: false}
+  - {id: place, type: place, value: haridwar_railway_station, source: s1, confirmed: false}
+  - {id: status, type: status, value: ready, source: s1, confirmed: false}
+  - {id: announced, type: date, value: "2026-12-16", source: s1, confirmed: false}
+  - {id: opens, type: date, value: null, slot_hint: "Date the holding area opens to pilgrims (not announced yet)", source: s1, confirmed: false}
+
+sources:
+  - id: s1
+    owner: uttarakhand_cmo
+    registry_id: null
+    tier: 1
+    url: "https://x.com/ukcmo/status/2133104344321102316"
+    document: "CM Office Uttarakhand (@ukcmo) X post with a 59 s video, 16 Dec 2026, 13:08 IST"
+    evidence: read-at-source
+    read_on: null
+  - id: s2
+    owner: uttarakhand_cmo
+    tier: 2
+    url: "https://www.nationpress.com/national/haridwar-station-holding-area-ready-cmo"
+    document: "Nation Press, 16 Dec 2026 (reports the same CMO post; pointer only)"
+    evidence: press-only
+    read_on: null
+
+attribution:
+  owners: [uttarakhand_cmo]
+  via: null
+  via_date: null
+
+link:
+  url: "https://x.com/ukcmo/status/2133104344321102316"
+  kind: fact-page
+  owner_named_beside: true
+  registry_id: null
+
+as_of: null
+valid_until: null
+disputes: []
+
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  gate_points: [false, false, false, false, false, false]
+  note: "Open the @ukcmo post on x.com; confirm '10 हजार यात्रियों की क्षमता' and the date; then set read_on and as_of."
+
+origin: person
+correction_of: null
+sample: true
+notes: "Source text (Hindi): 'आगामी कुंभ के दृष्टिगत जनपद हरिद्वार रेलवे स्टेशन पर 10 हजार यात्रियों की क्षमता वाला होल्डिंग एरिया तैयार, भीड़ प्रबंधन और यात्री सुविधाओं को मिलेगी मजबूती।' Registry: @ukcmo is not in sources/ (add it with source-scout's one-row path). Glossary rows needed: passengers, haridwar_railway_station, holding_area, uttarakhand_cmo, ready. Kind: station-change is the nearest E7 N1 kind; a 'station-facility' kind may be wanted (editor)."

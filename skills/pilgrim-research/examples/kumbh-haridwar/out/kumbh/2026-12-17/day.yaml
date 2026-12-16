@@ -1,0 +1,45 @@
+# pilgrim-research day index (references/fact-sheet.md 6)
+schema: pilgrim-day/1
+group: kumbh
+date: "2026-12-17"
+anchor_city: haridwar
+built_at: "2026-12-16T20:14+05:30"
+items:
+  - id: KUMBH-2026-P1-1217
+    format: panchang
+    code: P1
+    slot: morning
+    path: KUMBH-2026-P1-1217/fact-sheet.yaml
+    status: unchecked
+    why: "Daily P1 (D41-PIL b)"
+  - id: KUMBH-2026-N1-1217-HOLDING-AREA
+    format: news
+    code: N1
+    slot: midday
+    path: KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml
+    status: unchecked
+    why: "Tier-1 (CM Office) planning news for rail arrivals, mela starts 14 Jan"
+skipped:
+  - title: "Masik Durgashtami (Drik Panchang lists it for 17 Dec 2026)"
+    url: "https://www.drikpanchang.com/panchang/day-panchang.html?geoname-id=1270351&date=17/12/2026"
+    why: "No temple list for the Kumbh channel names it; a computed vrat may not fill the occasion line (E7 4.5, D53 Q2). Weekday line printed."
+  - title: "Uttarakhand CMO: 'solid action plan' for Kumbh 2027 traffic (3 Dec 2026)"
+    url: "https://www.nationpress.com/national/uttarakhand-cmo-readies-kumbh-traffic-plan"
+    why: "Press-only, and no routes, parking sites or dates: nothing a pilgrim can plan by yet."
+  - title: "Kumbh 2027 special trains ('about 15 extra trains')"
+    url: null
+    why: "Blogs only; no railway notice found. Watch NR / IRCTC."
+clashes: []
+holes:
+  - sheet: KUMBH-2026-P1-1217
+    field: as_of
+  - sheet: KUMBH-2026-N1-1217-HOLDING-AREA
+    field: facts.opens.value
+  - sheet: KUMBH-2026-N1-1217-HOLDING-AREA
+    field: sources.s1.read_on
+  - sheet: KUMBH-2026-N1-1217-HOLDING-AREA
+    field: sources.s2.read_on
+  - sheet: KUMBH-2026-N1-1217-HOLDING-AREA
+    field: as_of
+person_checks: ["Open every tier-1 URL; confirm each date and value against the page; set read_on and as_of (+05:30).", "P1: open the temple list for the date and one published panchang for the anchor city; times within 2 min.", Fill or drop every hole below. A sheet with a hole stays unchecked and can only make SAMPLE drafts., "Only then set check.status checked, checked_by_role and checked_at (a person, never the skill)."]
+sample: true

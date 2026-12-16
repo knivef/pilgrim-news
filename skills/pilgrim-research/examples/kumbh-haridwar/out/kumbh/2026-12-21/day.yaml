@@ -1,0 +1,23 @@
+# pilgrim-research day index (references/fact-sheet.md 6)
+schema: pilgrim-day/1
+group: kumbh
+date: "2026-12-21"
+anchor_city: haridwar
+built_at: "2026-12-16T20:14+05:30"
+items:
+  - id: KUMBH-2026-P1-1221
+    format: panchang
+    code: P1
+    slot: morning
+    path: KUMBH-2026-P1-1221/fact-sheet.yaml
+    status: unchecked
+    why: "Daily P1 (D41-PIL b)"
+skipped: []
+clashes: []
+holes:
+  - sheet: KUMBH-2026-P1-1221
+    field: sources.observance.read_on
+  - sheet: KUMBH-2026-P1-1221
+    field: as_of
+person_checks: ["Open every tier-1 URL; confirm each date and value against the page; set read_on and as_of (+05:30).", "P1: open the temple list for the date and one published panchang for the anchor city; times within 2 min.", Fill or drop every hole below. A sheet with a hole stays unchecked and can only make SAMPLE drafts., "Only then set check.status checked, checked_by_role and checked_at (a person, never the skill)."]
+sample: true

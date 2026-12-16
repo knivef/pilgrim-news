@@ -1,0 +1,35 @@
+# Panchang anchor city per channel and date (D59-PIL: each channel follows its biggest event of the
+# season, with a default city in the gaps). pilgrim-research reads this file; no city is in code.
+# Lookup (scripts/anchors.py): the first season whose from <= date <= until (either end may be null),
+# else the channel's default.
+# Seed: the PM's D59 defaults (16 Dec 2026). TODO: reseed from E7's anchor-city calendar section
+# (hq/editorial/E7-formats-v2.md) when it lands; keep this shape, copy its YAML block's rows.
+schema: pilgrim-anchor-cities/1
+source: "D53-PIL Q1 + D59-PIL defaults (PM, 16 Dec 2026); E7 calendar section pending"
+
+cities:
+  haridwar: {glossary_id: haridwar, lat: 29.9457, lon: 78.1642, tz: 5.5, drik_geoname_id: 1270351}
+  nashik: {glossary_id: nashik, lat: 19.9975, lon: 73.7898, tz: 5.5, drik_geoname_id: 1261731}
+  ujjain: {glossary_id: ujjain, lat: 23.1765, lon: 75.7885, tz: 5.5, drik_geoname_id: 1253894}
+  varanasi: {glossary_id: kashi, lat: 25.3176, lon: 83.0062, tz: 5.5, drik_geoname_id: 1253405}
+  vrindavan: {glossary_id: vrindavan, lat: 27.565, lon: 77.6593, tz: 5.5, drik_geoname_id: 1253338}
+  shirdi: {glossary_id: shirdi, lat: 19.7645, lon: 74.4762, tz: 5.5, drik_geoname_id: 1256639}
+
+channels:
+  kumbh:
+    default: haridwar
+    seasons:
+      - {from: null, until: "2027-04-20", city: haridwar, event: "Haridwar Ardh Kumbh 2027"}
+      - {from: "2027-04-21", until: null, city: nashik, event: "Nashik-Trimbakeshwar Simhastha 2027-28", note: "D53/D59: then Nashik/Ujjain; which city when is pending E7's calendar"}
+  kashi-ayodhya-prayagraj:
+    default: varanasi
+    seasons: []
+  braj-khatu-shyam:
+    default: vrindavan
+    seasons: []
+  mahakal-jyotirlingas:
+    default: ujjain
+    seasons: []
+  shirdi-nashik:
+    default: shirdi
+    seasons: []

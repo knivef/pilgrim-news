@@ -1,0 +1,115 @@
+# P1 Daily Panchang, built by pilgrim-research scripts/panchang_day.py. SAMPLE - NOT FOR PUBLICATION
+# until a person checks the temple list and one published panchang (references/fact-sheet.md 5).
+schema: fact-sheet/1
+schema_version: "1.1"
+id: KUMBH-2026-P1-1221
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kumbh
+entities: [haridwar]
+kind: panchang
+format: panchang
+slot: morning
+greeting_id: har-har-gange
+brief:
+  action: calendar day
+facts:
+  - id: day
+    type: date
+    value: "2026-12-21"
+sources:
+  - id: observance
+    owner: mahakaleshwar_calendar
+    tier: 1
+    url: "https://www.shrimahakaleshwar.mp.gov.in"
+    document: "Shri Mahakaleshwar temple panchang list, Samvat 2083 (records created 15 May 2026; copy read 16 Dec 2026)"
+    evidence: read-at-source
+    read_on: null
+  - id: computed
+    owner: haridwar
+    tier: 1
+    url: null
+    document: "computed for haridwar 29.9457N 78.1642E, IST, by pilgrim-research panchang_day.py (Swiss Ephemeris, Lahiri)"
+    evidence: computed
+    read_on: null
+attribution:
+  owners: [mahakaleshwar_calendar]
+as_of: null
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  note: "A person opens the temple list and one published panchang (±2 min) before the fact gate."
+origin: template
+sample: true
+notes: null
+almanac:
+  date: "2026-12-21"
+  group: kumbh
+  place: haridwar
+  place_glossary: haridwar
+  season: Haridwar Ardh Kumbh 2027
+  observance:
+    date: "2026-12-21"
+    name: pradosh_vrat
+    raw: "प्रदोष व्रत"
+    deity: shiva
+    list: mahakaleshwar
+    owner: mahakaleshwar_calendar
+    owner_short: mahakaleshwar_calendar
+    link: "https://www.shrimahakaleshwar.mp.gov.in"
+  weekday_line:
+    weekday: monday
+    deity: shiva
+  fields:
+    tithi:
+      name: dwadashi
+      end: "17:37"
+    paksha: shukla
+    nakshatra:
+      name: bharani
+      end: "13:09"
+    sunrise: "07:09"
+    sunset: "17:22"
+    rahukaal:
+      start: "08:25"
+      end: "09:42"
+    muhurat:
+      name: abhijit
+      start: "11:55"
+      end: "12:36"
+  computed_by:
+    tithi: swisseph
+    paksha: swisseph
+    nakshatra: swisseph
+    sunrise: swisseph
+    sunset: swisseph
+    rahukaal: swisseph
+    muhurat: swisseph
+  second_calculator:
+    solar_minus_swisseph_minutes:
+      sunrise: -0.1
+      sunset: -0.2
+    gochar:
+      tool: "/Users/kvn/Claude/vedic-skills/tools/gochar.py"
+      result: pass
+      gochar_says: Dwadashi
+  cross_check:
+    source: "Drik Panchang, day panchang for Haridwar, Mon 21 Dec 2026 (read 16 Dec 2026 by pilgrim-research PS1 build; festivals line lists Soma Pradosh Vrat)"
+    url: "https://www.drikpanchang.com/panchang/day-panchang.html?geoname-id=1270351&date=21/12/2026"
+    within_minutes: 2
+    result: pass
+    diffs:
+      sunrise: 0
+      sunset: 0
+      tithi.end: 1
+      nakshatra.end: 1
+      rahukaal.start: 0
+      rahukaal.end: 0
+      muhurat.start: 0
+      muhurat.end: 0
+  clashes: []
+link:
+  url: "https://haridwarkumbh.uk.gov.in"
+  kind: home-page
+  registry_id: PS-016

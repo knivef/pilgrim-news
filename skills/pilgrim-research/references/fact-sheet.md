@@ -10,7 +10,7 @@ languages. pilgrim-research writes it; pilgrim-compose reads it; pilgrim-check r
 `~/Claude/beatpack/shared/schemas/fact-sheet.schema.yaml`, so beatpack's `compose.py check-sheet`,
 `almanac.py` and post-composer accept it unchanged. This file adds only the **pilgrim conventions**
 on top (ids, tiers, placeholders, the Panchang block) and one small **day index** that lists the
-day's sheets. Working examples: `examples/kumbh-haridwar-2026-12-21/`.
+day's sheets. Working example: `examples/kumbh-haridwar/` (run.sh rebuilds `out/`).
 
 ## 1. Where the files go
 
@@ -36,7 +36,7 @@ Pattern: `<GROUPCODE>-<YYYY>-<FORMAT>-<MMDD>[-<SLUG>]`, upper case, e.g. `KUMBH-
 | `entities` | place ids, e.g. `[haridwar]` (beatpack topic glossary ids where they exist) |
 | `kind` | fact kind: `panchang` for P1; news kinds `darshan-arrangement`, `travel-time`, `road-works`, `station-change`, `crowd-outlook`, `weather-outlook`, `snan-dates`; alert kinds as in the pack (`closure`, `timing-change`, …); `correction` |
 | `brief.action` | plain-English working line (≤200 chars), never printed: what the reader should do or know |
-| `facts[]` | 1-5 typed facts (`date`, `date-range`, `time`, `datetime`, `number`, `duration`, `place`, `text`, `status`) |
+| `facts[]` | 1-5 typed facts (`date`, `date-range`, `time`, `datetime`, `number`, `duration`, `place`, `text`, `status`). Leave `weekday` out (the engine computes it; if given it must be `Wednesday` form) |
 | `sources[]` | ≥1; each `id`, `owner`, `tier`, `evidence` (+ `url`, `document`, `read_on`) |
 | `check.status` | `candidate` or `unchecked` from this skill. **The skill never writes `checked`** (a person does) |
 | `origin` | `person` (a person-led run), `signal-intake` (auto from feeds: status must stay `candidate`), `template` (P1 built from the almanac) |
@@ -110,7 +110,7 @@ attribution: {owners: [mahakaleshwar_calendar]}
 almanac:
   date: "2026-12-21"
   group: kumbh
-  place: haridwar            # the season's anchor city (D53 Q1: Kumbh = Haridwar to 20 Apr 2027)
+  place: haridwar            # anchor city from references/anchor-cities.yaml (D59-PIL)
   place_glossary: haridwar
   observance:                # null on a day no temple list names -> weekday + deity line (D53 Q2)
     date: "2026-12-21"
