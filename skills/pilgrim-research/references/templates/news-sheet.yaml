@@ -1,0 +1,60 @@
+# Blank N1 / F1 fact sheet (references/fact-sheet.md). Copy to <out>/<group>/<date>/<ID>/fact-sheet.yaml.
+# Replace every <...>. Unknown = null + slot_hint, never a guess.
+schema: fact-sheet/1
+schema_version: "1.1"
+id: <GROUPCODE>-<YYYY>-N1-<MMDD>-<SLUG>
+topic: pilgrim
+network: pilgrim-whatsapp
+group: <kumbh | kashi-ayodhya-prayagraj | braj-khatu-shyam | mahakal-jyotirlingas | shirdi-nashik>
+entities: [<place id>]
+kind: <darshan-arrangement | travel-time | road-works | station-change | crowd-outlook | weather-outlook | bathing-date | closure | timing-change | special-train | booking-window>
+format: <news | alert-card | checklist>
+slot: <midday | null>
+greeting_id: <har-har-gange | har-har-mahadev | jai-shri-ram | radhe-radhe | jai-shri-shyam | jai-mahakal | ...>
+
+brief:
+  action: "<what the reader should do or know, <=200 chars, with the owner and date>"
+  terms: [<glossary ids the post needs>]
+  context: null
+  not_known: "<what the notice does not say yet, or null>"
+
+facts:
+  - {id: <dates>, type: date-range, value: "<YYYY-MM-DD>", value_to: "<YYYY-MM-DD>", source: s1, confirmed: false}
+  - {id: <unknown-thing>, type: date, value: null, slot_hint: "<what goes here>", source: s1, confirmed: false}
+
+sources:
+  - id: s1
+    owner: <owner glossary id>
+    registry_id: <PS-### or null>
+    tier: 1
+    url: "<the owner's own page, or null>"
+    document: "<named document with its date: 'press release, 14 Dec 2026'; or 'PLACEHOLDER: <owner> notice for <what>'>"
+    evidence: <read-at-source | press-reporting-official | press-only | signal-only>
+    read_on: null
+
+attribution:
+  owners: [<owner glossary id>]
+  via: null
+  via_date: null
+
+link:
+  url: "<tier-1 fact page or the owner's home page>"
+  kind: <fact-page | home-page>
+  owner_named_beside: <true when the domain is not self-evidently official>
+  registry_id: null
+
+as_of: null
+valid_until: null
+disputes: []
+
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  gate_points: [false, false, false, false, false, false]
+  note: "<what the person must open and confirm>"
+
+origin: person
+correction_of: null
+sample: true
+notes: "<original-language line from the source; registry or glossary gaps>"
