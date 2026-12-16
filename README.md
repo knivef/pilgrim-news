@@ -10,6 +10,7 @@ or Excel, so you can paste or attach it in an LLM chat. Snapshot: 14 Dec 2026, u
 - **Writing a post?** Attach `bulletins/examples.md` (12 finished samples) and
   `bulletins/formats-guide-four-languages.md` (the rules: names, greetings, share lines,
   transliteration, word budgets).
+- **Writing a daily Panchang or news post?** Attach `bulletins/formats-v2-panchang-news-reactions.md`.
 - **Fixing a mistake?** Attach `bulletins/correction-cards-guide.md`.
 - **Checking a link?** `sources/do-not-use.md` lists fake and look-alike sites. Never link them.
 
@@ -40,6 +41,7 @@ Hindi (Roman script: the same Hindi in Latin letters, not Hinglish) and Telugu.
 | `bulletins/card-data/*.json` | The text behind each card image |
 | `bulletins/formats-guide-four-languages.md` | The format rules for all four editions and 20 channels |
 | `bulletins/correction-cards-guide.md` | How to post a correction, in all four editions |
+| `bulletins/formats-v2-panchang-news-reactions.md` | NEW (16 Dec): formats v2 for WhatsApp Channels: P1 Daily Panchang, N1 Informative news, the action-based reaction block (🙏 👍 ❤️ 😢), changes to alert/checklist/correction, samples in all 4 editions, phrase sets per channel |
 | `bulletins/rulings-E6-sample-fixes.md` | Four rulings that settled where the samples disagreed (16 Dec): no "today" in corrections, place-first checklist headline |
 | `panchang/R6-temple-panchang.md` / `.csv` | Which temples publish a panchang or festival list (16 Dec). Daily Panchang posts use a hybrid: temple list for the vrat/festival line, times computed per city |
 | `images/pilgrim-image-references.xlsx` / `.csv` / `.md` | 145 photo references for the 16 sites (links, credits, licence route). Links only: no image files in this repo |
