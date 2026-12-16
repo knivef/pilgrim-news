@@ -329,18 +329,18 @@
    "card": {
     "channel": "काशी–अयोध्या–प्रयागराज · हिंदी",
     "greeting": "हर हर महादेव",
-    "headline": "माघ मेला: [[प्रयागराज एक्सप्रेस]] [[सूबेदारगंज]] से",
+    "headline": "माघ मेला: [[13 जनवरी]] से प्रयागराज एक्सप्रेस [[सूबेदारगंज]] पर",
     "fact": "13 जनवरी – 8 मार्च",
     "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला के अनुसार",
     "share": "यात्रा की योजना बना रहे अपनों को भेजें"
    },
    "caption": {
     "marker": "🚆",
-    "line1": "सूबेदारगंज से प्रयागराज एक्सप्रेस, 13 जनवरी–8 मार्च",
+    "line1": "माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर",
     "body": [
      "- 12417 प्रयागराज–नई दिल्ली: 14 जनवरी–8 मार्च 2027, सूबेदारगंज से रात 10:15 बजे",
      "- 12418 नई दिल्ली–प्रयागराज: 13 जनवरी–7 मार्च 2027, सूबेदारगंज तक सुबह 6:55 बजे",
-     "मेले के लिए 72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।"
+     "72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।"
     ],
     "source": "[तारीख] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला (4 दिसंबर 2026) के अनुसार",
     "link": {
@@ -372,8 +372,8 @@
    "voice": "हर हर महादेव। माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से। तेरह जनवरी से आठ मार्च तक। यात्रा की योजना बना रहे अपनों को भेजें।",
    "notes": [
     "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
-    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
-    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one.",
+    "E8: the card headline and caption line 1 carry the start date (13 Jan); text as in E7/E8 §7.2."
    ]
   },
   {
@@ -386,18 +386,18 @@
    "card": {
     "channel": "Kashi–Ayodhya–Prayagraj · Hindi (Roman)",
     "greeting": "Har Har Mahadev",
-    "headline": "Magh Mela: [[Prayagraj Express]] [[Subedarganj]] se",
+    "headline": "Magh Mela: [[13 January]] se Prayagraj Express [[Subedarganj]] par",
     "fact": "13 January – 8 March",
     "source": "[din] [maheena] [varsh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala ke anusar",
     "share": "Yatra ki yojna bana rahe apnon ko bhejein"
    },
    "caption": {
     "marker": "🚆",
-    "line1": "Subedarganj se Prayagraj Express, 13 January–8 March",
+    "line1": "Magh Mela: 13 January se Prayagraj Express Subedarganj par",
     "body": [
      "- 12417 Prayagraj–Nai Dilli: 14 January–8 March 2027, Subedarganj se raat 10:15 baje",
      "- 12418 Nai Dilli–Prayagraj: 13 January–7 March 2027, Subedarganj tak subah 6:55 baje",
-     "Mele ke liye 72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin."
+     "72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin."
     ],
     "source": "[tareekh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala (4 December 2026) ke anusar",
     "link": {
@@ -429,8 +429,8 @@
    "voice": null,
    "notes": [
     "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
-    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
-    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one.",
+    "E8: the card headline and caption line 1 carry the start date (13 Jan); text as in E7/E8 §7.2."
    ]
   },
   {
@@ -443,18 +443,18 @@
    "card": {
     "channel": "Kashi–Ayodhya–Prayagraj · English",
     "greeting": "Har Har Mahadev",
-    "headline": "Magh Mela: [[Prayagraj Express]] moves to [[Subedarganj]]",
+    "headline": "Magh Mela: Prayagraj Express moves to [[Subedarganj]] from [[13 Jan]]",
     "fact": "13 Jan – 8 Mar",
     "source": "As of [d] [Mon] [yyyy] · Source: North Central Railway, as reported by Amar Ujala",
     "share": "Send this to family planning the trip."
    },
    "caption": {
     "marker": "🚆",
-    "line1": "Prayagraj Express at Subedarganj, 13 Jan–8 Mar",
+    "line1": "Magh Mela: Prayagraj Express at Subedarganj from 13 Jan",
     "body": [
      "- 12417 to New Delhi: leaves Subedarganj 10:15 pm IST, 14 Jan–8 Mar 2027",
      "- 12418 from New Delhi: ends at Subedarganj 6:55 am IST, 13 Jan–7 Mar 2027",
-     "Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers and times are not out yet."
+     "Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers, times not out yet."
     ],
     "source": "As of [date] · Source: North Central Railway, as reported by Amar Ujala (4 Dec 2026)",
     "link": {
@@ -466,15 +466,15 @@
      "lines": [
       [
        "👍",
-       "I'll board at Subedarganj"
+       "Board at Subedarganj"
       ],
       [
        "🙏",
-       "Going for the Sangam dip"
+       "Bathe at the Sangam"
       ],
       [
        "❤️",
-       "Taking elders along"
+       "Take elders along"
       ],
       [
        "😢",
@@ -486,8 +486,8 @@
    "voice": "Har Har Mahadev. Magh Mela: the Prayagraj Express moves to Subedarganj, from the thirteenth of January to the eighth of March. Send this to family planning the trip.",
    "notes": [
     "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
-    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
-    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one.",
+    "E8: the card headline and caption line 1 carry the start date (13 Jan); text as in E7/E8 §7.2."
    ]
   },
   {
@@ -500,14 +500,14 @@
    "card": {
     "channel": "కాశీ–అయోధ్య–ప్రయాగ్‌రాజ్ · తెలుగు",
     "greeting": "హర హర మహాదేవ",
-    "headline": "మాఘ మేళా: [[ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్]] [[సూబేదార్‌గంజ్]] నుంచి",
+    "headline": "మాఘ మేళా: [[జనవరి 13]] నుంచి [[సూబేదార్‌గంజ్‌లో]] ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్",
     "fact": "జనవరి 13 – మార్చి 8",
     "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా ప్రకారం",
     "share": "యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి"
    },
    "caption": {
     "marker": "🚆",
-    "line1": "సూబేదార్‌గంజ్ నుంచి ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్, జనవరి 13–మార్చి 8",
+    "line1": "మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్",
     "body": [
      "- 12417 ప్రయాగ్‌రాజ్–న్యూఢిల్లీ: జనవరి 14–మార్చి 8, 2027, సూబేదార్‌గంజ్ నుంచి రాత్రి 10:15కు",
      "- 12418 న్యూఢిల్లీ–ప్రయాగ్‌రాజ్: జనవరి 13–మార్చి 7, 2027, సూబేదార్‌గంజ్‌కు ఉదయం 6:55కు",
@@ -543,8 +543,8 @@
    "voice": "హర హర మహాదేవ. మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి. జనవరి పదమూడు నుంచి మార్చి ఎనిమిది వరకు. యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి.",
    "notes": [
     "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
-    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
-    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one.",
+    "E8: the card headline and caption line 1 carry the start date (13 Jan); text as in E7/E8 §7.2."
    ]
   }
  ]

@@ -313,7 +313,7 @@
    "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
    "card": {
     "greeting": "हर हर गंगे",
-    "headline": "कुंभ 2027: हरिद्वार स्टेशन पर [[होल्डिंग एरिया]] तैयार",
+    "headline": "हरिद्वार स्टेशन, [[16 दिसंबर]]: [[होल्डिंग एरिया]] तैयार",
     "fact": "10,000 यात्रियों की क्षमता",
     "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: मुख्यमंत्री कार्यालय, उत्तराखंड"
    },
@@ -336,7 +336,7 @@
      "lines": [
       [
        "👍",
-       "ट्रेन से हरिद्वार पहुँचेंगे"
+       "स्नान के लिए सुबह जल्दी निकलेंगे"
       ],
       [
        "🙏",
@@ -358,7 +358,8 @@
     "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
     "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
     "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
-    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one.",
+    "E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3; a train-travel 👍 row ('ट्रेन से जाएँगे') would fit better: asked the editor to add it. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'."
    ]
   },
   {
@@ -370,7 +371,7 @@
    "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
    "card": {
     "greeting": "Har Har Gange",
-    "headline": "Kumbh 2027: Haridwar station par [[holding area]] taiyar",
+    "headline": "Haridwar station, [[16 December]]: [[holding area]] taiyar",
     "fact": "10,000 yatriyon ki kshamta",
     "source": "[din] [maheena] [varsh] tak ki jankari · Srot: Mukhyamantri karyalay, Uttarakhand"
    },
@@ -393,7 +394,7 @@
      "lines": [
       [
        "👍",
-       "Train se Haridwar pahunchenge"
+       "Snan ke liye subah jaldi niklenge"
       ],
       [
        "🙏",
@@ -415,7 +416,8 @@
     "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
     "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
     "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
-    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one.",
+    "E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3; a train-travel 👍 row ('ट्रेन से जाएँगे') would fit better: asked the editor to add it. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'."
    ]
   },
   {
@@ -427,7 +429,7 @@
    "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
    "card": {
     "greeting": "Har Har Gange",
-    "headline": "Kumbh 2027: [[holding area]] ready at Haridwar station",
+    "headline": "Haridwar station, [[16 Dec]]: [[holding area]] ready",
     "fact": "Room for 10,000 passengers",
     "source": "As of [d] [Mon] [yyyy] · Source: Uttarakhand Chief Minister's Office"
    },
@@ -450,15 +452,15 @@
      "lines": [
       [
        "👍",
-       "I'll travel by train"
+       "Leave early for the dip"
       ],
       [
        "🙏",
-       "Going for the Ganga dip"
+       "Take a dip in the Ganga"
       ],
       [
        "❤️",
-       "Taking elders along"
+       "Take elders along"
       ],
       [
        "😢",
@@ -472,7 +474,8 @@
     "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
     "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
     "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
-    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one.",
+    "E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3; a train-travel 👍 row ('ट्रेन से जाएँगे') would fit better: asked the editor to add it. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'."
    ]
   },
   {
@@ -484,7 +487,7 @@
    "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
    "card": {
     "greeting": "హర హర గంగే",
-    "headline": "కుంభమేళా 2027: హరిద్వార్ స్టేషన్‌లో [[హోల్డింగ్ ఏరియా]] సిద్ధం",
+    "headline": "హరిద్వార్ స్టేషన్, [[డిసెంబర్ 16]]: [[హోల్డింగ్ ఏరియా]] సిద్ధం",
     "fact": "10,000 మంది ప్రయాణికుల సామర్థ్యం",
     "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం"
    },
@@ -507,11 +510,11 @@
      "lines": [
       [
        "👍",
-       "రైలులో హరిద్వార్ చేరుకుంటాం"
+       "స్నానానికి ఉదయాన్నే బయలుదేరుతాం"
       ],
       [
        "🙏",
-       "గంగలో స్నానం చేస్తాం"
+       "గంగాలో స్నానం చేస్తాం"
       ],
       [
        "❤️",
@@ -529,7 +532,8 @@
     "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
     "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
     "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
-    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one.",
+    "E8: headline carries the date (16 Dec, the CMO's announcement: the opening date is not announced). Reaction lines only from E7 §8.2 group 1 + §8.3; a train-travel 👍 row ('ट्रेन से जाएँगे') would fit better: asked the editor to add it. TE 'గంగాలో' is the slot filled literally; the reader may prefer 'గంగలో'."
    ]
   }
  ]

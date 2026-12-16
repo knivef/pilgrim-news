@@ -52,7 +52,7 @@ cd out && python3 "${PRISMCAST_DIR:-/Users/kvn/.t3/projects/hedgehog/skills/pris
 ## Self-check (pilgrim-compose; pilgrim-check is the gate)
 
 - all checks pass
-- 45 checks pass
+- 46 checks pass
 
 ## Notes
 - Vrat line from the Shri Mahakaleshwar list (same channel, universal tithi: D53-PIL Q4); times as printed by Drik Panchang for Haridwar, to be replaced by the city-aware computation and cross-checked ±2 min (D46-PIL).

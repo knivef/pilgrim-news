@@ -16,7 +16,8 @@ recorded file, record the HI script again in the HR channel.
 ## What it reads
 
 - P1: greeting, headline (place, date, weekday), occasion, Rahukaal, the muhurat, share line.
-- N1, F1, F3: the four non-source card lines (greeting, headline, fact, share line).
+- N1, F1, F3: the four non-source card lines (greeting, headline, fact, share line). N1 reads the headline
+  **without** its date, because the fact line's date range follows straight after (E8).
 - FC: greeting (kept, so the channel still sounds like itself), "a correction", the headline as a
   sentence with the right fact first, the right date again with the year, the correction share line.
 - **Never** the source line or the as-of stamp (D9c).
