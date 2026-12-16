@@ -66,6 +66,17 @@ almanac:
       name: dwadashi
       end: "17:37"
     paksha: shukla
+    masa:
+      amanta:
+        name: margashirsha
+        adhika: false
+      purnimanta:
+        name: margashirsha
+        adhika: false
+      paksha: shukla
+      editions:
+        amanta: [te]
+        purnimanta: [en, hi, hr]
     nakshatra:
       name: bharani
       end: "13:09"
@@ -81,6 +92,7 @@ almanac:
   computed_by:
     tithi: swisseph
     paksha: swisseph
+    masa: swisseph
     nakshatra: swisseph
     sunrise: swisseph
     sunset: swisseph

@@ -3,7 +3,7 @@ schema: pilgrim-day/1
 group: kumbh
 date: "2026-12-21"
 anchor_city: haridwar
-built_at: "2026-12-16T20:18+05:30"
+built_at: "2026-12-16T20:23+05:30"
 items:
   - id: KUMBH-2026-P1-1221
     format: panchang

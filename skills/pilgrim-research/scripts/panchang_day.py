@@ -8,6 +8,10 @@ Rules
   - Vrat/festival line: from the temple lists the channel uses (data/channels.json -> data/lists/). The first
     non-signal list that names the date sets the line. signal_only lists (bihariji.org, D53 Q4) are logged only.
   - No list names the date: the weekday + deity line (E7 4.5, D53 Q2). observance = null, weekday_line set.
+  - Hindu month (masa) at sunrise, both systems: amanta (new moon to new moon; TE edition) and purnimanta
+    (purnima to purnima; EN/HI/HR). Amanta name = the Sun's sidereal rashi at the opening new moon + 1; adhika when
+    two new moons fall in one rashi. In krishna paksha the purnimanta name is the next amanta month (E7 4.x:
+    6 Mar 2027 = Purnimanta Phalguna, Amanta Magha).
   - Times: computed for the anchor city. Swiss Ephemeris (pyswisseph, Lahiri, Moshier, same conventions as the
     vedic-skills gochar.py) for tithi, nakshatra and sunrise/sunset; the built-in NOAA solar formula always runs
     too, as a second calculator for sunrise/sunset/Rahukaal (and the only one when pyswisseph is missing; then
@@ -56,6 +60,11 @@ NAKSHATRA = ["ashwini", "bharani", "krittika", "rohini", "mrigashira", "ardra", 
              "magha", "purva_phalguni", "uttara_phalguni", "hasta", "chitra", "swati", "vishakha", "anuradha",
              "jyeshtha", "mula", "purva_ashadha", "uttara_ashadha", "shravana", "dhanishtha", "shatabhisha",
              "purva_bhadrapada", "uttara_bhadrapada", "revati"]
+# Hindu lunar months, glossary ids, Chaitra first. Amanta month = the Sun's sidereal rashi at the new moon that
+# opens it, plus one (Sun in Meena -> Chaitra, Mesha -> Vaishakha, ... Kumbha -> Phalguna).
+MASA = ["chaitra", "vaishakha", "jyeshtha", "ashadha", "shravana", "bhadrapada", "ashwin", "kartika",
+        "margashirsha", "pausha", "magha", "phalguna"]
+SYNODIC = 29.530588
 GOCHAR_CANDIDATES = ["~/Claude/vedic-skills/tools/gochar.py", "~/.claude/plugins/**/gochar.py"]
 
 
@@ -161,6 +170,54 @@ def moon_sidereal(jd):
     return swe.calc_ut(jd, swe.MOON, swe.FLG_MOSEPH | swe.FLG_SIDEREAL)[0][0] % 360.0
 
 
+def sun_rashi(jd):
+    return int((swe.calc_ut(jd, swe.SUN, swe.FLG_MOSEPH | swe.FLG_SIDEREAL)[0][0] % 360.0) // 30)
+
+
+def _new_moon_near(jd):
+    """The new moon (Moon-Sun elongation 0) nearest jd, by Newton steps on the elongation (~1 s)."""
+    for _ in range(30):
+        e = elongation(jd)
+        if e > 180:
+            e -= 360
+        step = e / 12.19
+        jd -= step
+        if abs(step) < 1e-6:
+            break
+    return jd
+
+
+def prev_new_moon(jd):
+    nm = _new_moon_near(jd - elongation(jd) / 360.0 * SYNODIC)
+    return nm if nm <= jd else _new_moon_near(nm - SYNODIC)
+
+
+def amanta_masa(jd):
+    """(month index 0..11, adhika, jd of the opening new moon, jd of the closing new moon) for the amanta month
+    that holds jd. Two new moons with the Sun in the same rashi -> the first month is adhika (no sankranti).
+    Kshaya months (two sankrantis in one month; next one 2123) are not handled."""
+    nm0 = prev_new_moon(jd)
+    nm1 = _new_moon_near(nm0 + SYNODIC)
+    r0, r1 = sun_rashi(nm0), sun_rashi(nm1)
+    return (r0 + 1) % 12, r0 == r1, nm0, nm1
+
+
+def masa_fields(jd, paksha):
+    """Both month systems at the moment jd (udaya = sunrise). Shukla paksha: same name in both. Krishna paksha:
+    purnimanta runs a month ahead (its month ends on purnima), so it takes the next amanta month's name."""
+    a_idx, a_adhika, _nm0, nm1 = amanta_masa(jd)
+    if a_adhika or paksha != "krishna":
+        # An adhika month runs new moon to new moon in both systems (e.g. Adhik Jyeshtha 17 May-15 Jun 2026).
+        p_idx, p_adhika = a_idx, a_adhika
+    else:
+        # Next amanta month's name; if that one is adhika, its nija twin has the same name.
+        p_idx, p_adhika = amanta_masa(nm1 + 1.0)[0], False
+    return {"amanta": {"name": MASA[a_idx], "adhika": a_adhika},
+            "purnimanta": {"name": MASA[p_idx], "adhika": p_adhika},
+            "paksha": paksha,
+            "editions": {"amanta": ["te"], "purnimanta": ["en", "hi", "hr"]}}
+
+
 def tithi_index(jd):
     """1..30 (1-15 shukla, 16-30 krishna; 15 purnima, 30 amavasya)."""
     return int(elongation(jd) // 12) + 1
@@ -229,7 +286,7 @@ def compute_swe(date, lat, lon, tz):
                "pradosh": tithis_between(jd_set, ist_to_jd(date, sett + 144, tz))}
     day_tithis = windows["daytime"]
     return {"sunrise": rise, "sunset": sett, "next_sunrise": next_rise, "tithi": tithi, "paksha": paksha,
-            "tithi_index": t_idx, "nakshatra": nak, "tithi_at": at, "windows": windows, "day_tithis": day_tithis,
+            "tithi_index": t_idx, "nakshatra": nak, "masa": masa_fields(jd_rise, paksha), "tithi_at": at, "windows": windows, "day_tithis": day_tithis,
             "jd_rise": jd_rise}
 
 
@@ -342,17 +399,20 @@ def build(group, date, published=None, as_of=None):
         rise, sett = c["sunrise"], c["sunset"]
         fields["tithi"] = c["tithi"]
         fields["paksha"] = c["paksha"]
+        fields["masa"] = c["masa"]
         fields["nakshatra"] = c["nakshatra"]
-        for k in ("tithi", "paksha", "nakshatra", "sunrise", "sunset"):
+        for k in ("tithi", "paksha", "masa", "nakshatra", "sunrise", "sunset"):
             computed_by[k] = "swisseph"
         solar_diff = {"sunrise": round(rise - n_rise, 1), "sunset": round(sett - n_set, 1)}
     else:
         rise, sett = n_rise, n_set
         fields["tithi"] = {"name": None, "end": None}
         fields["nakshatra"] = {"name": None, "end": None}
+        fields["masa"] = {"amanta": {"name": None, "adhika": None}, "purnimanta": {"name": None, "adhika": None},
+                          "paksha": None, "editions": {"amanta": ["te"], "purnimanta": ["en", "hi", "hr"]}}
         computed_by.update({"sunrise": "solar", "sunset": "solar"})
-        holes += ["almanac.fields.tithi", "almanac.fields.nakshatra"]
-        notes.append("pyswisseph not installed: tithi and nakshatra left as placeholders (pip install pyswisseph).")
+        holes += ["almanac.fields.tithi", "almanac.fields.nakshatra", "almanac.fields.masa"]
+        notes.append("pyswisseph not installed: tithi, nakshatra and masa left as placeholders (pip install pyswisseph).")
         solar_diff = None
         c = None
     fields["sunrise"], fields["sunset"] = hm(rise), hm(sett)

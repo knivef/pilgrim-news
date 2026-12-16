@@ -28,7 +28,7 @@ pilgrim-compose turns the sheets into posts; pilgrim-check gates them.
    `python3 scripts/panchang_day.py --group kumbh --date 2026-12-21 --out OUT`
    - Temple list sets the vrat/festival line; a no-list day gets the weekday + deity line; times computed for
      the anchor city; temple date wins a clash and the clash is logged (`references/panchang.md`).
-   - Needs `pyswisseph` for tithi and nakshatra (`pip install pyswisseph`); without it they stay placeholders.
+   - Needs `pyswisseph` for tithi, nakshatra and the Hindu month (masa: purnimanta for EN/HI/HR, amanta for TE) (`pip install pyswisseph`); without it they stay placeholders.
    - Cross-check: open the Drik Panchang URL the sheet prints for the city and day, save its times as JSON
      (example in `examples/kumbh-haridwar/inputs/`) and re-run with `--published that.json`. Must be ≤2 min.
 3. **Watch the sources**: `python3 scripts/watch_list.py --group kumbh [--fetch --hours 36 --out OUT/watch]`

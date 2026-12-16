@@ -45,6 +45,12 @@ then Nashik. The city's lat/lon/tz and Drik Panchang geoname id are in the same 
 - **Tithi**: the tithi at sunrise (udaya tithi) and its end time; `paksha` beside it. End after the next sunrise
   = `end: null`; after midnight = `end_day: "+1"`.
 - **Nakshatra**: sidereal Moon at sunrise; end time as for tithi.
+- **Masa (Hindu month) and paksha** (`fields.masa`, PS4): at sunrise, in both systems. **Amanta** (new moon to new
+  moon) = the Sun's sidereal rashi at the opening new moon + 1 (Meena → Chaitra, Mesha → Vaishakha, … Kumbha →
+  Phalguna); two new moons in one rashi = `adhika`. **Purnimanta** (purnima to purnima) = the same month in shukla
+  paksha and one month ahead in krishna paksha; an adhika month runs new moon to new moon in both. EN/HI/HR print
+  purnimanta, **TE prints amanta** (E7 §4.x: 6 Mar 2027 = "फाल्गुन कृष्ण" / "మాఘ బహుళ"). Kshaya months are not
+  handled (none before 2123).
 - **Rahukaal**: day (sunrise to sunset) / 8; the weekday's segment: Mon 2, Tue 7, Wed 5, Thu 6, Fri 4, Sat 3, Sun 8.
 - **Muhurat**: Abhijit = the 8th of 15 day muhurtas (none on Wednesday); Shivratri days: Nishita = the 8th of 15
   night muhurtas.

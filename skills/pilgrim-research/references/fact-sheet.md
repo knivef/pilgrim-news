@@ -125,6 +125,12 @@ almanac:
   weekday_line: {weekday: monday, deity: shiva}   # always present; compose uses it when observance is null
   fields:                    # 24-hour IST; end null = lasts past next sunrise
     tithi: {name: dwadashi, end: "HH:MM"}
+    paksha: shukla           # shukla | krishna (tithi at sunrise)
+    masa:                    # Hindu month at sunrise (PS4, additive). null names = placeholder (no pyswisseph)
+      amanta: {name: margashirsha, adhika: false}       # TE edition
+      purnimanta: {name: margashirsha, adhika: false}   # EN / HI / HR editions
+      paksha: shukla
+      editions: {amanta: [te], purnimanta: [en, hi, hr]}
     nakshatra: {name: ..., end: "HH:MM"}
     sunrise: "HH:MM"
     sunset: "HH:MM"
@@ -141,8 +147,12 @@ almanac:
     - {list: mahakaleshwar, list_date: "...", computed_date: "...", name: ..., rule: "temple date printed (udaya tithi)"}
 ```
 
-Names (`tithi.name`, `nakshatra.name`, `muhurat.name`, `deity`) are lower-case glossary ids
-(`pratipada` … `amavasya`, `purnima`; `ashwini` … `revati`). Compose prints each edition's form.
+Names (`tithi.name`, `nakshatra.name`, `muhurat.name`, `deity`, `masa.*.name`) are lower-case glossary ids
+(`pratipada` … `amavasya`, `purnima`; `ashwini` … `revati`; `chaitra`, `vaishakha`, `jyeshtha`, `ashadha`,
+`shravana`, `bhadrapada`, `ashwin`, `kartika`, `margashirsha`, `pausha`, `magha`, `phalguna`). Compose prints
+each edition's form: the **purnimanta** month for EN/HI/HR and the **amanta** month for TE (E7 §4.x). In krishna
+paksha the two differ by one month (6 Mar 2027: Phalguna / Magha); in shukla paksha they are the same. An
+`adhika: true` month prints with "Adhik" / "अधिक" / "అధిక" before the name.
 
 ## 6. The day index (`day.yaml`, pilgrim-research's own, `pilgrim-day/1`)
 

@@ -90,6 +90,20 @@ if P.HAVE_SWE:
           a["observance"]["name"] == "mahashivratri" and near(a["fields"]["tithi"]["end"], "12:03", 2)
           and a["fields"]["muhurat"]["name"] == "nishita" and near(a["fields"]["muhurat"]["start"], "00:04", 1)
           and near(a["fields"]["muhurat"]["end"], "00:53", 1))
+    m = a["fields"]["masa"]
+    check("6 Mar 2027 masa: Purnimanta Phalguna / Amanta Magha, krishna (Drik Haridwar, E7 4.x)",
+          m["purnimanta"]["name"] == "phalguna" and m["amanta"]["name"] == "magha" and m["paksha"] == "krishna"
+          and not m["amanta"]["adhika"], str(m))
+    sh, _ = P.build("kumbh", "2026-12-17")
+    m = sh["almanac"]["fields"]["masa"]
+    check("17 Dec 2026 masa: Margashirsha shukla in both systems",
+          m["amanta"]["name"] == m["purnimanta"]["name"] == "margashirsha" and m["paksha"] == "shukla", str(m))
+    got = {d: P.build("kumbh", d)[0]["almanac"]["fields"]["masa"] for d in ("2026-05-10", "2026-06-05", "2026-07-05")}
+    check("Adhik Jyeshtha 2026 (17 May-15 Jun): 10 May = Vaishakha/Jyeshtha, 5 Jun = adhika in both, 5 Jul = Jyeshtha/Ashadha",
+          (got["2026-05-10"]["amanta"]["name"], got["2026-05-10"]["purnimanta"]["name"]) == ("vaishakha", "jyeshtha")
+          and got["2026-06-05"]["amanta"]["adhika"] and got["2026-06-05"]["purnimanta"]["adhika"]
+          and (got["2026-07-05"]["amanta"]["name"], got["2026-07-05"]["purnimanta"]["name"]) == ("jyeshtha", "ashadha")
+          and not got["2026-07-05"]["amanta"]["adhika"], json.dumps(got))
     sh, _ = P.build("shirdi-nashik", "2026-12-24")
     check("Shirdi Thursday weekday line = sai_baba", sh["almanac"]["observance"] is not None
           or sh["almanac"]["weekday_line"]["deity"] == "sai_baba")
