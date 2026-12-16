@@ -7,6 +7,20 @@ Author: Editor (hh-editor, Opus 5.5) · Written 2026-12-16 · Task E7 (D41-PIL, 
 (`~/Claude/beatpack/tools/fixtures/pilgrim/home/packs/channels/pilgrim-whatsapp/channel.yaml`) and the platform pack
 (`~/Claude/beatpack/packs/platforms/whatsapp-channel.yaml`). Nothing in `~/Claude/beatpack` was edited.
 
+> **Changes in E8 (2026-12-16, hh-editor; from F6's open items 1, 2 and 7, and D59-PIL).** E8 edits this file in
+> place; everything not listed stands.
+> 1. **N1 date.** The N1 card headline and caption line 1 now carry the start date in all four editions
+>    (`13 जनवरी से` · `13 January se` · `from 13 Jan` · `జనవరి 13 నుంచి`), so the N1 posts meet `line_must_carry`
+>    and `channel_fit` (D42-PIL). Rule in §5.2; §7.2 re-counted, all inside the caps. To make room, HI/HR drop
+>    "मेले के लिए / Mele ke liye" and EN shortens its "not out yet" line.
+> 2. **Reaction lines.** §8.2 is now the single source. The P1 samples' two lines that §8.2 lacked join it (a
+>    festival-day 🙏 line in group 1, and the P1 😢 line for all groups, §8.3); the N1 EN sample now uses §8.2's lines.
+> 3. **Weekday lines.** §4.5 gives all seven days, plus the Shirdi–Nashik Thursday, in four editions, each with its
+>    deity and the art cue. HI, HR and TE need native check. One change to F6's fixture draft: TE Sunday.
+> 4. **Anchor city by season (D59-PIL).** New §4.11: a calendar for all five channels, Jan 2027 to Mar 2028.
+> 5. **For the builder:** every changed or added string is listed, old → new, in the YAML block at the end
+>    ("E8 changes, machine-readable").
+
 **E7 is additive.** E4, E5 and E6 stand. Where E7 changes F1, F3 or FC, §6 says so; the change takes effect when
 the PM records it.
 
@@ -225,16 +239,60 @@ kind of line that must be written for the language, not translated (native check
 The occasion line shows **the weekday and the deity that weekday honours**, written so it can't be read as a
 claimed vrat. The source line then carries only the computed half.
 
-| Edition | Occasion line (example: a Monday) | Source line |
-|---|---|---|
-| HI | `सोमवार · भगवान शिव का दिन` | `समय: गणना (हरिद्वार)` |
-| HR | `Somvar · Bhagwan Shiv ka din` | `Samay: ganana (Haridwar)` |
-| EN | `Monday · Lord Shiva's day` | `Times: computed, Haridwar` |
-| TE | `సోమవారం · శివుడికి ప్రీతికరమైన రోజు` | `సమయాలు: గణన (హరిద్వార్)` |
+Source line on these days (computed half only; the city is the season's anchor, §4.11):
 
-Weekday table (pack data, expert check): Sun Surya · Mon Shiva · Tue Hanuman · Wed Ganesha · Thu Vishnu (Brihaspati);
-**on the Shirdi–Nashik channel Thursday is Sai Baba's day** (profile rhythm) · Fri Devi (Lakshmi) · Sat Shani Dev.
-The art follows the weekday deity, under §9's rules (never AI for Sai Baba).
+| Edition | Source line |
+|---|---|
+| HI | `समय: गणना (हरिद्वार)` |
+| HR | `Samay: ganana (Haridwar)` |
+| EN | `Times: computed, Haridwar` |
+| TE | `సమయాలు: గణన (హరిద్వార్)` |
+
+**The seven weekday lines (E8; pack table `weekday_lines`).** HI, HR and TE: **needs native check**; the deity
+column: **expert check** (content-expert, once). HR follows E4 §4 (weekday spellings from E4 §4.2), TE follows
+E4 §5 (weekday names from E4 §5.4; `<deity>కి ప్రీతికరమైన రోజు` = "the day dear to <deity>", Monday's E7 pattern).
+
+| Day | Deity traditionally honoured | EN | HI (needs native check) | HR (needs native check) | TE (needs native check) |
+|---|---|---|---|---|---|
+| Sun | Surya | `Sunday · Surya Dev's day` | `रविवार · सूर्य देव का दिन` | `Ravivar · Surya Dev ka din` | `ఆదివారం · సూర్యభగవానుడికి ప్రీతికరమైన రోజు` |
+| Mon | Shiva | `Monday · Lord Shiva's day` | `सोमवार · भगवान शिव का दिन` | `Somvar · Bhagwan Shiv ka din` | `సోమవారం · శివుడికి ప్రీతికరమైన రోజు` |
+| Tue | Hanuman | `Tuesday · Lord Hanuman's day` | `मंगलवार · हनुमान जी का दिन` | `Mangalvar · Hanuman ji ka din` | `మంగళవారం · హనుమంతుడికి ప్రీతికరమైన రోజు` |
+| Wed | Ganesha | `Wednesday · Lord Ganesha's day` | `बुधवार · भगवान गणेश का दिन` | `Budhvar · Bhagwan Ganesh ka din` | `బుధవారం · వినాయకుడికి ప్రీతికరమైన రోజు` |
+| Thu | Vishnu (as Brihaspati's day) | `Thursday · Lord Vishnu's day` | `गुरुवार · भगवान विष्णु का दिन` | `Guruvar · Bhagwan Vishnu ka din` | `గురువారం · విష్ణువుకు ప్రీతికరమైన రోజు` |
+| Thu, **Shirdi–Nashik channel only** | Sai Baba (profile rhythm) | `Thursday · Sai Baba's day` | `गुरुवार · साईं बाबा का दिन` | `Guruvar · Sai Baba ka din` | `గురువారం · సాయిబాబాకు ప్రీతికరమైన రోజు` |
+| Fri | Devi Lakshmi | `Friday · Devi Lakshmi's day` | `शुक्रवार · देवी लक्ष्मी का दिन` | `Shukravar · Devi Lakshmi ka din` | `శుక్రవారం · లక్ష్మీదేవికి ప్రీతికరమైన రోజు` |
+| Sat | Shani Dev | `Saturday · Shani Dev's day` | `शनिवार · शनि देव का दिन` | `Shanivar · Shani Dev ka din` | `శనివారం · శనిదేవుడికి ప్రీతికరమైన రోజు` |
+
+**Art cue per weekday (D41-PIL(d): AI devotional art allowed on P1, with the on-card AI label; §9.1-9.3 bind).**
+The art band shows the weekday's deity. Prompt cues are for the art prompt and the person who checks it.
+
+| Day | Art | Cue (must show, from §9.3) | Must not show |
+|---|---|---|---|
+| Sun | AI devotional art + AI label (§9.1) | Surya in a chariot drawn by **seven** horses, charioteer Aruna, a lotus in each of two hands, dawn sky | Four horses; a weapon |
+| Mon | AI devotional art + label | Shiva: ash-pale or blue-grey skin, blue throat, third eye, matted locks with crescent moon and the Ganga stream, serpent at the neck, rudraksha, trishul with damaru, tiger skin; Nandi optional | Sindoor on the forehead, crown jewels, raised weapons, any named temple's lingam |
+| Tue | AI devotional art + label | Hanuman: sindoor-orange body, gada, folded or blessing hands; Ram-Sita in his heart optional | A comic or fierce-cartoon look; a wrong mount |
+| Wed | AI devotional art + label | Ganesha: elephant head, **one broken tusk**, four arms with goad, noose, modak and blessing hand; mouse | Both tusks whole; a different mount |
+| Thu | AI devotional art + label | Vishnu: blue, four arms with conch, Sudarshana chakra, gada, lotus; yellow pitambar; Garuda optional | Conch and chakra hands swapped without the expert's ok |
+| Thu, Shirdi–Nashik | **Never AI** (§9.2): a licensed photograph of Sai Baba from the I1 library once licensed, else no figure (lamp and flowers band, no label) | – | Any generated or "repainted" Sai Baba face; the Samadhi Mandir murti as AI |
+| Fri | AI devotional art + label | Lakshmi on a lotus, red sari, lotuses in hand, gold coins; elephants optional | – |
+| Sat | AI devotional art + label | Shani Dev: dark skin, dark clothes, on a crow (or vulture), sword or bow | The Shani Shingnapur shila drawn as a carved idol (§9.2) |
+
+On a festival day the art follows the festival's deity, not the weekday's. Never a named temple's murti (§9.2).
+
+**Card budget on a weekday-line day.** The weekday line is 4-5 words (TE 4) where the festival line was 2-3, but
+the source line loses its vrat half (3 words), so the Haridwar sample on a weekday measures **HI 48, HR 48, EN 48,
+TE 40 words** (caps 52/52/52/43); the longest TE line (Sunday) gives 274 code points (cap 310). ✓
+
+**Notes for the expert and readers.**
+- **One deity per day across all four editions,** so the art and the pooled reaction counts match. Regional
+  practice differs: in Telugu homes Saturday is also Sri Venkateswara's day and Tuesday also Subrahmanya's; many
+  north-Indian homes keep Friday for Santoshi Mata and Tuesday/Saturday for Hanuman. The line says whose day it
+  is, not that it is the only one. If the TE reader wants a TE-only Saturday line, it becomes a per-edition override
+  like the Shirdi Thursday.
+- **Thursday** is Brihaspati's (Guru's) day, kept as Vishnu's day in the north; the line names Vishnu because the
+  art needs a figure the §9.3 sheet covers.
+- **Change from F6's fixture draft:** TE Sunday `సూర్యదేవుడికి` → `సూర్యభగవానుడికి` ("Surya Bhagavan", the usual
+  Telugu devotional name). The other 31 strings are accepted as drafted.
 
 Whether a **computed** monthly vrat (Ekadashi, Pradosh, Masik Shivratri, Purnima, Amavasya, Sankranti) may fill the
 occasion line on a channel with no temple list is the PM's call (Q2). Channels 2 and 5 have no temple list at all
@@ -324,6 +382,55 @@ the temple's own calendar page when its list set the vrat line, or the mela auth
 sample uses `haridwarkumbh.uk.gov.in`, as E4 does). The cross-check panchang (Drik) goes in the fact sheet, not the
 caption: we don't send readers to a third-party ad-supported site as our receipt. No hook, no link line.
 
+### 4.11 Anchor city by season (D59-PIL, E8)
+
+D59-PIL: every channel's Panchang anchor city follows **its biggest event of the season**. The anchor city is
+the place on the card headline (`पंचांग · <place> · …`) and in the source line (`समय: गणना (<city>)`), and the
+computed times are for it (D46, D53-PIL).
+
+**Rules.**
+1. **Default city** for the gaps: Kumbh → **Haridwar**; Kashi–Ayodhya–Prayagraj → **Varanasi**; Braj and Khatu
+   Shyam → **Vrindavan**; Mahakal and the Jyotirlingas → **Ujjain**; Shirdi–Nashik → **Shirdi**.
+2. A row below overrides the default from its first date to its last, both inclusive. Rows don't overlap; where
+   a later edit makes them overlap, **the shorter row wins** (an event day beats a season).
+3. **Every switch is confirmed 14 days ahead** against the event's owner (mela authority, temple list,
+   district order). Rows marked **S** (press) or **I** (derived from the tithi) are not to be posted as a date to
+   readers until the owner publishes; if the owner's date differs, the row moves with it. A `pending_official` row
+   does not switch at all until the owner notifies.
+4. **Why it matters.** Times change with longitude: Khatu is about 9 minutes behind Vrindavan, Prayagraj about
+   5 behind Varanasi, Nashik about 17 behind Haridwar; Somnath's Rahukaal starts 21 minutes after Ujjain's (§4.8). Inside Braj (Vrindavan, Mathura,
+   Barsana, Govardhan, all within ~50 km) the difference is a minute or two (I, NOAA formula as §4.8), so the Braj
+   rows mostly change the place name a forwarded card shows, not the times.
+
+**Calendar, 1 Jan 2027 – 31 Mar 2028.** Marks: V official page, S press or calendar sites, I derived from the
+tithi (confirm). Where no row covers a date, the default applies.
+
+| # | Channel | From | To | City | Event that drives it | Source |
+|---|---|---|---|---|---|---|
+| K1 | Kumbh | 1 Jan 2027 | 20 Apr 2027 | Haridwar | Haridwar Ardh Kumbh, 14 Jan–20 Apr 2027: Amrit Snan 6 Mar, 8 Mar, 14 Apr; last snan Chaitra Purnima 20 Apr (D53-PIL) | Mela administration via PTI: [ThePrint, 15 Apr 2026](https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/) (S); [Deccan Chronicle](https://deccanchronicle.com/nation/haridwar-kumbh-2027-to-be-held-from-january-14-to-april-20-1920343) (S) |
+| K2 | Kumbh | 21 Apr 2027 | 31 Mar 2028 | Nashik | Nashik–Trimbakeshwar Simhastha: mela period from 15 Jun 2027; Nagar Pradakshina 29 Jul; Amrut Snan 2 Aug, 31 Aug, 11 Sep (Nashik) and 12 Sep (Trimbakeshwar, ~30 km: Nashik times, about a minute off, I); ends 24 Jul 2028 | [NTKMA snan calendar](https://simhasthamahakumbh.maharashtra.gov.in/snan-calendar) (V, R3d, R6) |
+| K3 | Kumbh | Ujjain Simhastha start, when notified (press: 27 Mar 2028) | 27 May 2028 (press) | Ujjain | Ujjain Simhastha 2028; core baths reported 9 Apr–8 May 2028. **pending_official**: no official portal yet (R3c); until notified, K2 holds | [Daily Pioneer](https://www.dailypioneer.com/2024/state-editions/chief-minister-reviews-proposed-action-plan-of-simhastha-2028.html) (S); [The Week, 13 Mar 2025](https://www.theweek.in/news/india/2025/03/13/madhya-pradesh-to-begin-early-preparations-for-ujjains-simhastha.html) (S) |
+| A1 | Kashi–Ayodhya–Prayagraj | 14 Jan 2027 | 6 Mar 2027 | Prayagraj | Magh Mela 2027: Makar Sankranti 14/15 Jan (lists differ), Paush Purnima 22 Jan, Mauni Amavasya 6 Feb, Basant Panchami 11 Feb, Maghi Purnima 20 Feb, Mahashivratri 6 Mar | [Curly Tales](https://curlytales.com/india/travel/magh-mela-dates-significance-how-it-differs-from-maha-kumbh/) (S); [HinduTone](https://hindutone.com/festivals/magh-mela-prayagraj/) (S: "schedule awaited from the Mela Authority"); no official Magh Mela 2027 site (R3a) |
+| A2 | Kashi–Ayodhya–Prayagraj | 7 Apr 2027 | 15 Apr 2027 | Ayodhya | Chaitra Navratri to **Ram Navami, 15 Apr 2027** (start = Chaitra Shukla Pratipada, I) | Ram Navami: [Office Holidays](https://www.officeholidays.com/countries/india/ram_navami.php), [AstroSage 2027](https://www.astrosage.com/2027/hindu-holidays-2027.asp) (S) |
+| A3 | Kashi–Ayodhya–Prayagraj | 27 Oct 2027 | 29 Oct 2027 | Ayodhya | **Deepotsav** (on the eve of Diwali, set by the UP government each year, I) and Diwali, 29 Oct 2027 | Diwali: [AstroSage 2027](https://www.astrosage.com/2027/hindu-holidays-2027.asp) (S); Deepotsav date: confirm with UP Tourism |
+| A4 | Kashi–Ayodhya–Prayagraj | 15 Jan 2028 | 23 Feb 2028 | Prayagraj | Magh Mela 2028: Makar Sankranti to Mahashivratri (both I; no schedule published) | I; confirm with the Mela authority / prayagraj.nic.in |
+| B1 | Braj and Khatu Shyam | 9 Mar 2027 | 15 Mar 2027 | Khatu | Phalguni **Lakkhi mela** opens (Phalgun Shukla Pratipada, 9 Mar) | [Bhakti Bharat](https://www.bhaktibharat.com/en/festival/falgun-mela) (S, start date); Khatu temple table (R6, V) for the tithis |
+| B2 | Braj and Khatu Shyam | 16 Mar 2027 | 17 Mar 2027 | Barsana | **Lathmar Holi**, Barsana (16 or 17 Mar; Nandgaon the next day; sources conflict) | [Vrindavan tourism page](https://vrindavanmathuratourism.com/blogs/barsana-lathmar-holi-2027) (S); UP Tourism Rangotsav 16–30 Mar on [Incredible India](https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027) (S) |
+| B3 | Braj and Khatu Shyam | 18 Mar 2027 | 19 Mar 2027 | Khatu | Lakkhi mela main days: **Phalgun Shukla Ekadashi 18 Mar** (Baba Shyam's main day), Dwadashi 19 Mar | Shri Shyam Mandir Committee table, Samvat 2083 (V, R6; Bihariji's list agrees on 18 Mar) |
+| B4 | Braj and Khatu Shyam | 14 Jul 2027 | 18 Jul 2027 | Govardhan | **Mudiya Purnima** mela, parikrama to Guru Purnima (about 18 Jul 2027, I) | I; confirm (R3b: date not verified) |
+| B5 | Braj and Khatu Shyam | 24 Aug 2027 | 25 Aug 2027 | Mathura | **Janmashtami** (Smarta 24 Aug, Vaishnava 25 Aug) | [Hindu Blog 2027 calendar](https://www.hindu-blog.com/2026/10/hindu-festivals-2027-calendar-important.html), [AstroSage 2027](https://www.astrosage.com/2027/hindu-holidays-2027.asp) (S); Bihariji's 2084 list not out (R6: table ends 22 Mar 2027) |
+| B6 | Braj and Khatu Shyam | 8 Sep 2027 | 8 Sep 2027 | Barsana | **Radha Ashtami** (Bhadrapad Shukla Ashtami; about 8 Sep, I) | I; confirm against Bihariji's 2084 list |
+| B7 | Braj and Khatu Shyam | 26 Feb 2028 | 8 Mar 2028 | Khatu | Phalguni Lakkhi mela 2028 (Phalgun Shukla Pratipada–Dwadashi, about 26 Feb–8 Mar, I). Split for Lathmar Holi 2028 as in B1-B3 once dates publish | I; confirm with the Khatu table for Samvat 2084 |
+| M1 | Mahakal and the Jyotirlingas | 1 Jan 2027 | 31 Mar 2028 | Ujjain | Default all through: **Mahashivratri 6 Mar 2027** (Mahakal list, V); Shravan–Bhadrapad **sawaris**, about late Jul–early Sep 2027 (2027 schedule not out; 2026 ran 3 Aug–7 Sep); Simhastha 2028 run-up | Mahakal temple list (R6, V); [FPJ on the 2026 sawaris](https://www.freepressjournal.in/bhopal/shravan-2026-ujjain-mahakal-sawari-processions-to-begin-on-august-3-final-shahi-sawari-on-september-7) (S) |
+| S1 | Shirdi–Nashik | 29 Jul 2027 | 12 Sep 2027 | Nashik | Simhastha's peak: Nagar Pradakshina 29 Jul → Amrut Snan 2 Aug, 31 Aug, 11 Sep (Nashik), 12 Sep (Trimbakeshwar) | [NTKMA snan calendar](https://simhasthamahakumbh.maharashtra.gov.in/snan-calendar) (V) |
+
+**What stays on the default, and why.** Varanasi carries Kashi's Shravan Mondays and Dev Deepawali (Kartik
+Purnima, Nov 2027). Vrindavan carries Holi itself (21-22 Mar 2027 per Bihariji, V) and Kartik. Shirdi carries
+its three big festivals (Ram Navami 15 Apr, Guru Purnima about 18 Jul, Vijayadashami/Punyatithi in Oct 2027);
+Guru Purnima falls before S1 starts. On the Mahakal channel, Somnath's Kartik Purnima fair (Nov) is the one event
+that could earn its own row (Rahukaal 21 minutes later than Ujjain's, §4.8); I left it on Ujjain because the channel
+is Mahakal-first. **PM call** if the desk wants a Somnath row.
+
 ---
 
 ## 5. Format N1 "Informative news" (darshan arrangements, travel and roads, special trains, crowd and weather)
@@ -348,7 +455,10 @@ The guide's five lines and D14 caps, unchanged: greeting · headline · one fact
 changes is the look (§6.4, §10): channel mark, a **real licensed photo** (D41d: never AI on news), a bigger headline
 with ≤ 2 accent runs on the fact words, and the fact line as the before→after or date-range number.
 
-- Headline: `<event>: <what changes>`, names the place or the train (`माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से`).
+- Headline: `<event>: <what changes>`, names the place or the train **and carries a date** (the start or
+  effective date; word order per language), as D42-PIL and the profile's `line_must_carry` require (E8): `माघ मेला: 13 जनवरी से प्रयागराज
+  एक्सप्रेस सूबेदारगंज पर`. Caption line 1 carries the same date. The voice note keeps the headline without the
+  date, since the voice speaks the fact line's date range right after it (D9c: no as-of date in the voice).
 - Fact line: the number a reader plans by (`13 जनवरी – 8 मार्च`, `14 घंटे → 6 घंटे`, `72 स्पेशल ट्रेनें`).
 - Source line: owner + evidence, as E4 (`उत्तर मध्य रेलवे, अमर उजाला के अनुसार` while press-only).
 
@@ -620,19 +730,19 @@ Voice (posted first; about 41 words): `హర హర గంగే. హరిద�
 Card (top to bottom; the channel mark, the art label and the QR are not counted):
 ```
 हर हर महादेव
-माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से
+माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर
 13 जनवरी – 8 मार्च
 [दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला के अनुसार
 यात्रा की योजना बना रहे अपनों को भेजें                    [QR]
 ```
-Count: **35 words** (3 · 6 · 4 · 14 · 8), 159 code points, source line 81 characters. Cap 40 / 175. ✓
+Count: **38 words** (3 · 9 · 4 · 14 · 8), 168 code points, source line 81 characters. Cap 40 / 175. ✓ (E8: date in the headline)
 
 Caption, as typed:
 ```
-🚆 *माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से*
+🚆 *माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर*
 - 12417 प्रयागराज–नई दिल्ली: 14 जनवरी–8 मार्च 2027, सूबेदारगंज से रात 10:15 बजे
 - 12418 नई दिल्ली–प्रयागराज: 13 जनवरी–7 मार्च 2027, सूबेदारगंज तक सुबह 6:55 बजे
-मेले के लिए 72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।
+72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।
 > [तारीख] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला (4 दिसंबर 2026) के अनुसार
 आधिकारिक साइट: https://ncr.indianrailways.gov.in
 यात्रा की योजना बना रहे अपनों को भेजें
@@ -643,7 +753,7 @@ Caption, as typed:
 ❤️ बुज़ुर्गों को साथ ले जाएँगे
 😢 इस बार नहीं जा पाएँगे
 ```
-619 characters as typed, line breaks counted: body 461 / 480, reaction block 156 / 160, whole caption 619 / 640 ✓. Line 1: 47.
+619 characters as typed, line breaks counted: body 461 / 480, reaction block 156 / 160, whole caption 619 / 640 ✓. Line 1: 59 (over the ≈52 guide; place and date lead, so a wrap loses neither).
 
 Voice (posted first; about 23 words): `हर हर महादेव। माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से। तेरह जनवरी से आठ मार्च तक। यात्रा की योजना बना रहे अपनों को भेजें।`
 
@@ -652,19 +762,19 @@ Voice (posted first; about 23 words): `हर हर महादेव। म�
 Card (top to bottom; the channel mark, the art label and the QR are not counted):
 ```
 Har Har Mahadev
-Magh Mela: Prayagraj Express Subedarganj se
+Magh Mela: 13 January se Prayagraj Express Subedarganj par
 13 January – 8 March
 [din] [maheena] [varsh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala ke anusar
 Yatra ki yojna bana rahe apnon ko bhejein                    [QR]
 ```
-Count: **35 words** (3 · 6 · 4 · 14 · 8), 175 code points, source line 89 characters. Cap 40 / 190. ✓
+Count: **38 words** (3 · 9 · 4 · 14 · 8), 187 code points, source line 89 characters. Cap 40 / 190. ✓ (E8)
 
 Caption, as typed:
 ```
-🚆 *Magh Mela: Prayagraj Express Subedarganj se*
+🚆 *Magh Mela: 13 January se Prayagraj Express Subedarganj par*
 - 12417 Prayagraj–Nai Dilli: 14 January–8 March 2027, Subedarganj se raat 10:15 baje
 - 12418 Nai Dilli–Prayagraj: 13 January–7 March 2027, Subedarganj tak subah 6:55 baje
-Mele ke liye 72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin.
+72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin.
 > [tareekh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala (4 December 2026) ke anusar
 Aadhikarik site: https://ncr.indianrailways.gov.in
 Yatra ki yojna bana rahe apnon ko bhejein
@@ -675,7 +785,7 @@ Yatra ki yojna bana rahe apnon ko bhejein
 ❤️ Buzurgon ko saath le jayenge
 😢 Is baar nahin ja payenge
 ```
-669 characters as typed, line breaks counted: body 501 / 510, reaction block 166 / 170, whole caption 669 / 680 ✓. Line 1: 47.
+671 characters as typed, line breaks counted: body 503 / 510, reaction block 166 / 170, whole caption 671 / 680 ✓. Line 1: 62 (over the ≈42 guide; date leads).
 
 Voice: the HI recording, unchanged (E4 §9).
 
@@ -684,30 +794,30 @@ Voice: the HI recording, unchanged (E4 §9).
 Card (top to bottom; the channel mark, the art label and the QR are not counted):
 ```
 Har Har Mahadev
-Magh Mela: Prayagraj Express moves to Subedarganj
+Magh Mela: Prayagraj Express moves to Subedarganj from 13 Jan
 13 Jan – 8 Mar
 As of [d] [Mon] [yyyy] · Source: North Central Railway, as reported by Amar Ujala
 Send this to family planning the trip.                    [QR]
 ```
-Count: **35 words** (3 · 7 · 4 · 14 · 7), 164 code points, source line 81 characters. Cap 40 / 190. ✓
+Count: **38 words** (3 · 10 · 4 · 14 · 7), 173 code points, source line 81 characters. Cap 40 / 190. ✓ (E8)
 
 Caption, as typed:
 ```
-🚆 *Magh Mela: Prayagraj Express at Subedarganj*
+🚆 *Magh Mela: Prayagraj Express at Subedarganj from 13 Jan*
 - 12417 to New Delhi: leaves Subedarganj 10:15 pm IST, 14 Jan–8 Mar 2027
 - 12418 from New Delhi: ends at Subedarganj 6:55 am IST, 13 Jan–7 Mar 2027
-Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers and times are not out yet.
+Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers, times not out yet.
 > As of [date] · Source: North Central Railway, as reported by Amar Ujala (4 Dec 2026)
 Official site: https://ncr.indianrailways.gov.in
 Send this to family planning the trip.
 
 *Travelling for the Magh Mela?* React 👇
-👍 I'll board at Subedarganj
-🙏 Going for the Sangam dip
-❤️ Taking elders along
+👍 Board at Subedarganj
+🙏 Bathe at the Sangam
+❤️ Take elders along
 😢 Can't go this time
 ```
-611 characters as typed, line breaks counted: body 471 / 480, reaction block 138 / 160, whole caption 611 / 640 ✓. Line 1: 47.
+604 characters as typed, line breaks counted: body 476 / 480, reaction block 126 / 160, whole caption 604 / 640 ✓. Line 1: 59 (over the ≈40 guide; place and date sit in the first 50). Reaction lines from §8.2 group 2 (E8).
 
 Voice (posted first; about 28 words): `Har Har Mahadev. Magh Mela: the Prayagraj Express moves to Subedarganj, from the thirteenth of January to the eighth of March. Send this to family planning the trip.`
 
@@ -716,16 +826,16 @@ Voice (posted first; about 28 words): `Har Har Mahadev. Magh Mela: the Prayagraj
 Card (top to bottom; the channel mark, the art label and the QR are not counted):
 ```
 హర హర మహాదేవ
-మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి
+మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్
 జనవరి 13 – మార్చి 8
 [నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా ప్రకారం
 యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి                    [QR]
 ```
-Count: **29 words** (3 · 6 · 4 · 11 · 5), 178 code points, source line 77 characters. Cap 33 / 200. ✓
+Count: **31 words** (3 · 8 · 4 · 11 · 5), 188 code points, source line 77 characters. Cap 33 / 200. ✓ (E8)
 
 Caption, as typed:
 ```
-🚆 *మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి*
+🚆 *మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్*
 - 12417 ప్రయాగ్‌రాజ్–న్యూఢిల్లీ: జనవరి 14–మార్చి 8, 2027, సూబేదార్‌గంజ్ నుంచి రాత్రి 10:15కు
 - 12418 న్యూఢిల్లీ–ప్రయాగ్‌రాజ్: జనవరి 13–మార్చి 7, 2027, సూబేదార్‌గంజ్‌కు ఉదయం 6:55కు
 సూబేదార్‌గంజ్ ప్రయాగ్‌రాజ్ నగరంలోనే ఉంది. 72 మేళా స్పెషల్ రైళ్లు కూడా నడుస్తాయి; నంబర్లు, సమయాలు ఇంకా ప్రకటించలేదు.
@@ -739,7 +849,7 @@ Caption, as typed:
 ❤️ పెద్దవాళ్లను వెంట తీసుకెళ్తాం
 😢 ఈసారి వెళ్లలేం
 ```
-697 characters as typed, line breaks counted: body 536 / 550, reaction block 159 / 160, whole caption 697 / 710 ✓. Line 1: 59.
+709 characters as typed, line breaks counted: body 548 / 550, reaction block 159 / 160, whole caption 709 / 710 ✓ (tight: any longer TE N1 drops the context line's `నగరంలోనే` → `నగరంలో`). Line 1: 71 (over the ≈45 guide; place and date lead).
 
 Voice (posted first; about 20 words): `హర హర మహాదేవ. మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి. జనవరి పదమూడు నుంచి మార్చి ఎనిమిది వరకు. యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి.`
 
@@ -750,6 +860,8 @@ Voice (posted first; about 20 words): `హర హర మహాదేవ. మా�
   beside the art is the designer's render check (§10.1); if not, the trim order in §4.7 applies.
 - **D46 source line works in four scripts**, 47-56 characters, inside the old source-line warn levels.
 - **The amanta/purnimanta split shows** only in TE ("మాఘ బహుళ"), as it should.
+- **N1 carries its date** in the card headline and caption line 1 in all four editions (E8), inside the 40/33
+  caps (38/38/38/31 words).
 - **N1 shows the hold state:** press marker on card and caption, read-more to the owner's site, and a "not announced
   yet" line for the 72 specials' numbers and times.
 - **Not proved:** where WhatsApp folds these captions (W11), and how the Updates row shows line 1 per script (W6).
@@ -791,6 +903,7 @@ Each group: 9-10 reusable lines in the four roles. HR and TE need native check.
 | 🙏 | Attend the [river] aarti | [नदी] आरती में शामिल होंगे | [nadi] aarti mein shamil honge | [నది] హారతికి హాజరవుతాం |
 | 🙏 | Do puja at home | घर पर पूजा करेंगे | Ghar par pooja karenge | ఇంట్లోనే పూజ చేస్తాం |
 | 🙏 | Keep the fast | व्रत रखेंगे | Vrat rakhenge | ఉపవాసం ఉంటాం |
+| 🙏 | Take the [river] dip, do [deity] puja (festival day, E8) | [नदी] स्नान और [देवता] पूजा करेंगे | [nadi] snan aur [devta] pooja karenge | [నది] స్నానం, [దేవత]పూజ చేస్తాం |
 | 👍 | Leave early for the dip | स्नान के लिए सुबह जल्दी निकलेंगे | Snan ke liye subah jaldi niklenge | స్నానానికి ఉదయాన్నే బయలుదేరుతాం |
 | 👍 | Park only at the marked lots | तय पार्किंग में ही गाड़ी खड़ी करेंगे | Tay parking mein hi gadi khadi karenge | నిర్ణయించిన పార్కింగ్‌లోనే వాహనం నిలుపుతాం |
 | 👍 | Keep Rahu Kaal free of new work | राहुकाल में नया शुभ काम शुरू नहीं करेंगे | Rahukaal mein naya shubh kaam shuru nahin karenge | రాహుకాలంలో కొత్త శుభకార్యం మొదలుపెట్టం |
@@ -857,6 +970,21 @@ Each group: 9-10 reusable lines in the four roles. HR and TE need native check.
 | ❤️ | Give anna daan (food) | अन्नदान करेंगे | Anndan karenge | అన్నదానం చేస్తాం |
 | ❤️ | Take your parents along | माता-पिता को साथ ले जाएँगे | Mata-pita ko saath le jayenge | అమ్మానాన్నలను వెంట తీసుకెళ్తాం |
 | 😢 | Can't go this time | इस बार नहीं जा पाएँगे | Is baar nahin ja payenge | ఈసారి వెళ్లలేం |
+
+### 8.3 The 😢 line: P1 vs N1 (E8, all groups)
+
+The 😢 line in each group table above ("can't **go** this time") is for **N1 and trip posts**. On **P1** the day's
+act may be at home (a vrat, a puja), so P1 uses the "can't **do** it" form in every group:
+
+| Role | Use | EN | HI | HR | TE |
+|---|---|---|---|---|---|
+| 😢 | P1, all groups | Can't this time | इस बार नहीं कर पाएँगे | Is baar nahin kar payenge | ఈసారి కుదరదు |
+| 😢 | N1 and trip posts, all groups | Can't go this time | इस बार नहीं जा पाएँगे | Is baar nahin ja payenge | ఈసారి వెళ్లలేం |
+
+**§8.2-8.3 are the only source for reaction lines** (E8). A sample or a post uses these lines with their `[...]`
+slots filled from the glossary, or the editor adds a row here first. New slot: `[देवता]` / `[devta]` / `[deity]` /
+`[దేవత]` (glossary rows: शिव / Shiv / Shiva / శివ for Mahashivratri). The §7.1 P1 samples use group 1's festival-day
+🙏 line, its 👍 "leave early" and ❤️ "daan" lines, and the P1 😢 line; the §7.2 N1 samples use group 2's lines.
 
 Notes for the readers: `Anndan` follows E4 §4.1 (आ not first → a); many write `Annadaan`, so it may go into the
 fixed spellings. `Ram Lalla` and `రామ్ లల్లా` are new glossary rows. `[नदी]` fills from a new glossary row per city:
@@ -1126,3 +1254,119 @@ why it matters: WhatsApp lets admins allow Any emoji, Default only, or None (faq
    title today.
 6. **Actions needing a yes:** none taken. Nothing was posted, created, generated (no AI art), rendered in the design
    folder or edited in beatpack.
+
+---
+
+## E8 changes, machine-readable
+
+For the builder to re-copy the goldens and the pack tables. `old: null` = new string. Strings are exact, as typed.
+HI, HR and TE strings: `native_check: needed`.
+
+```yaml
+e8:
+  date: 2026-12-16
+  author: hh-editor
+  doc: hq/editorial/E7-formats-v2.md
+  decisions: [D42-PIL, D53-PIL, D59-PIL]
+  native_check: {en: not-needed, hi-Deva: needed, hi-Latn: needed, te: needed}
+
+  # 1. N1 date (golden/posts/n1-*.card.txt and n1-*.caption.txt)
+  n1:
+    hi-Deva:
+      card_headline: {old: "माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से", new: "माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर"}
+      caption_line1: {old: "🚆 *माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से*", new: "🚆 *माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर*"}
+      caption_body:
+        - {old: "मेले के लिए 72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।", new: "72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।"}
+      counts: {card_words: 38, card_code_points: 168, caption_chars: 619, body: 461, reaction_block: 156, line1: 59}
+    hi-Latn:
+      card_headline: {old: "Magh Mela: Prayagraj Express Subedarganj se", new: "Magh Mela: 13 January se Prayagraj Express Subedarganj par"}
+      caption_line1: {old: "🚆 *Magh Mela: Prayagraj Express Subedarganj se*", new: "🚆 *Magh Mela: 13 January se Prayagraj Express Subedarganj par*"}
+      caption_body:
+        - {old: "Mele ke liye 72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin.", new: "72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin."}
+      counts: {card_words: 38, card_code_points: 187, caption_chars: 671, body: 503, reaction_block: 166, line1: 62}
+    en:
+      card_headline: {old: "Magh Mela: Prayagraj Express moves to Subedarganj", new: "Magh Mela: Prayagraj Express moves to Subedarganj from 13 Jan"}
+      caption_line1: {old: "🚆 *Magh Mela: Prayagraj Express at Subedarganj*", new: "🚆 *Magh Mela: Prayagraj Express at Subedarganj from 13 Jan*"}
+      caption_body:
+        - {old: "Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers and times are not out yet.", new: "Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers, times not out yet."}
+      reaction_lines:   # item 2: now §8.2 group 2 lines
+        - {role: "👍", old: "I'll board at Subedarganj", new: "Board at Subedarganj"}
+        - {role: "🙏", old: "Going for the Sangam dip", new: "Bathe at the Sangam"}
+        - {role: "❤️", old: "Taking elders along", new: "Take elders along"}
+      counts: {card_words: 38, card_code_points: 173, caption_chars: 604, body: 476, reaction_block: 126, line1: 59}
+    te:
+      card_headline: {old: "మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి", new: "మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్"}
+      caption_line1: {old: "🚆 *మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి*", new: "🚆 *మాఘ మేళా: జనవరి 13 నుంచి సూబేదార్‌గంజ్‌లో ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్*"}
+      counts: {card_words: 31, card_code_points: 188, caption_chars: 709, body: 548, reaction_block: 159, line1: 71}
+    voice: unchanged   # §5.2: the voice keeps the dateless headline
+
+  # 2. Reaction lines: §8.2-8.3 are the single source (P1 samples unchanged; their lines are now in §8.2-8.3)
+  reaction_lines_added:
+    - group: kumbh
+      role: "🙏"
+      use: p1-festival-day
+      en: {old: null, new: "Take the [river] dip, do [deity] puja"}
+      hi-Deva: {old: null, new: "[नदी] स्नान और [देवता] पूजा करेंगे"}
+      hi-Latn: {old: null, new: "[nadi] snan aur [devta] pooja karenge"}
+      te: {old: null, new: "[నది] స్నానం, [దేవత]పూజ చేస్తాం"}
+    - group: all
+      role: "😢"
+      use: p1
+      en: {old: null, new: "Can't this time"}
+      hi-Deva: {old: null, new: "इस बार नहीं कर पाएँगे"}
+      hi-Latn: {old: null, new: "Is baar nahin kar payenge"}
+      te: {old: null, new: "ఈసారి కుదరదు"}
+  reaction_lines_rule: {p1_sad_line: "can't do (above)", n1_sad_line: "Can't go this time / इस बार नहीं जा पाएँगे / Is baar nahin ja payenge / ఈసారి వెళ్లలేం"}
+  glossary_slots_added:
+    - slot: deity
+      forms: {en: "[deity]", hi-Deva: "[देवता]", hi-Latn: "[devta]", te: "[దేవత]"}
+      example_fill: {en: Shiva, hi-Deva: शिव, hi-Latn: Shiv, te: శివ}
+  fixture_s_rows: retire   # F6's s-* sample-only rows are covered by the two rows above plus the EN N1 change
+
+  # 3. Weekday lines (pack table weekday_lines; E7 had Monday only, so the rest are new in E7)
+  weekday_lines:
+    - {dow: 7, day: Sunday, deity: Surya, en: "Sunday · Surya Dev's day", hi-Deva: "रविवार · सूर्य देव का दिन", hi-Latn: "Ravivar · Surya Dev ka din", te: "ఆదివారం · సూర్యభగవానుడికి ప్రీతికరమైన రోజు",
+       changed_from_f6_draft: {te: {old: "ఆదివారం · సూర్యదేవుడికి ప్రీతికరమైన రోజు", new: "ఆదివారం · సూర్యభగవానుడికి ప్రీతికరమైన రోజు"}},
+       art: {ai: true, cue: "Surya in a chariot drawn by seven horses, charioteer Aruna, a lotus in each of two hands, dawn sky", never: "four horses; a weapon"}}
+    - {dow: 1, day: Monday, deity: Shiva, en: "Monday · Lord Shiva's day", hi-Deva: "सोमवार · भगवान शिव का दिन", hi-Latn: "Somvar · Bhagwan Shiv ka din", te: "సోమవారం · శివుడికి ప్రీతికరమైన రోజు",
+       art: {ai: true, cue: "Shiva: ash-pale or blue-grey skin, blue throat, third eye, matted locks with crescent moon and the Ganga stream, serpent at the neck, rudraksha, trishul with damaru, tiger skin; Nandi optional", never: "sindoor on the forehead, crown jewels, raised weapons, a named temple's lingam"}}
+    - {dow: 2, day: Tuesday, deity: Hanuman, en: "Tuesday · Lord Hanuman's day", hi-Deva: "मंगलवार · हनुमान जी का दिन", hi-Latn: "Mangalvar · Hanuman ji ka din", te: "మంగళవారం · హనుమంతుడికి ప్రీతికరమైన రోజు",
+       art: {ai: true, cue: "Hanuman: sindoor-orange body, gada, folded or blessing hands; Ram-Sita in his heart optional", never: "comic or cartoon-fierce look; wrong mount"}}
+    - {dow: 3, day: Wednesday, deity: Ganesha, en: "Wednesday · Lord Ganesha's day", hi-Deva: "बुधवार · भगवान गणेश का दिन", hi-Latn: "Budhvar · Bhagwan Ganesh ka din", te: "బుధవారం · వినాయకుడికి ప్రీతికరమైన రోజు",
+       art: {ai: true, cue: "Ganesha: elephant head, one broken tusk, four arms with goad, noose, modak and blessing hand; mouse", never: "both tusks whole; a different mount"}}
+    - {dow: 4, day: Thursday, deity: Vishnu, en: "Thursday · Lord Vishnu's day", hi-Deva: "गुरुवार · भगवान विष्णु का दिन", hi-Latn: "Guruvar · Bhagwan Vishnu ka din", te: "గురువారం · విష్ణువుకు ప్రీతికరమైన రోజు",
+       art: {ai: true, cue: "Vishnu: blue, four arms with conch, Sudarshana chakra, gada, lotus; yellow pitambar; Garuda optional", never: "conch and chakra hands swapped without the expert's ok"}}
+    - {dow: 5, day: Friday, deity: Lakshmi, en: "Friday · Devi Lakshmi's day", hi-Deva: "शुक्रवार · देवी लक्ष्मी का दिन", hi-Latn: "Shukravar · Devi Lakshmi ka din", te: "శుక్రవారం · లక్ష్మీదేవికి ప్రీతికరమైన రోజు",
+       art: {ai: true, cue: "Lakshmi on a lotus, red sari, lotuses in hand, gold coins; elephants optional", never: null}}
+    - {dow: 6, day: Saturday, deity: Shani Dev, en: "Saturday · Shani Dev's day", hi-Deva: "शनिवार · शनि देव का दिन", hi-Latn: "Shanivar · Shani Dev ka din", te: "శనివారం · శనిదేవుడికి ప్రీతికరమైన రోజు",
+       art: {ai: true, cue: "Shani Dev: dark skin, dark clothes, on a crow (or vulture), sword or bow", never: "the Shani Shingnapur shila as a carved idol"}}
+  weekday_lines_by_group:
+    shirdi-nashik:
+      - {dow: 4, day: Thursday, deity: Sai Baba, en: "Thursday · Sai Baba's day", hi-Deva: "गुरुवार · साईं बाबा का दिन", hi-Latn: "Guruvar · Sai Baba ka din", te: "గురువారం · సాయిబాబాకు ప్రీతికరమైన రోజు",
+         art: {ai: false, cue: "licensed photograph of Sai Baba from the I1 library once licensed; else no figure (lamp and flowers band), no AI label", never: "any generated or repainted Sai Baba face"}}
+  weekday_art_label: {en: "AI image", hi-Deva: "AI चित्र", hi-Latn: "AI chitra", te: "AI చిత్రం"}   # §9.1, only when ai: true
+
+  # 4. Anchor city by season (D59-PIL, §4.11). Dates inclusive. Shorter row wins on overlap.
+  anchor_cities:
+    window: {from: 2027-01-01, to: 2028-03-31}
+    confirm_days_ahead: 14
+    defaults: {kumbh: Haridwar, kashi-ayodhya-prayagraj: Varanasi, braj-khatu-shyam: Vrindavan, mahakal-jyotirlingas: Ujjain, shirdi-nashik: Shirdi}
+    rows:
+      - {id: K1, group: kumbh, from: 2027-01-01, to: 2027-04-20, city: Haridwar, event: "Haridwar Ardh Kumbh (14 Jan–20 Apr 2027; Amrit Snan 6 Mar, 8 Mar, 14 Apr)", mark: S, status: confirm_by_desk, source: "https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/"}
+      - {id: K2, group: kumbh, from: 2027-04-21, to: 2028-03-31, city: Nashik, event: "Nashik–Trimbakeshwar Simhastha (mela period from 15 Jun 2027; Amrut Snan 2 Aug, 31 Aug, 11 Sep Nashik, 12 Sep Trimbakeshwar; ends 24 Jul 2028)", mark: V, status: confirmed, source: "https://simhasthamahakumbh.maharashtra.gov.in/snan-calendar"}
+      - {id: K3, group: kumbh, from: 2028-03-27, to: 2028-05-27, city: Ujjain, event: "Ujjain Simhastha 2028 (press dates; core baths 9 Apr–8 May 2028)", mark: S, status: pending_official, source: "https://www.dailypioneer.com/2024/state-editions/chief-minister-reviews-proposed-action-plan-of-simhastha-2028.html"}
+      - {id: A1, group: kashi-ayodhya-prayagraj, from: 2027-01-14, to: 2027-03-06, city: Prayagraj, event: "Magh Mela 2027 (Makar Sankranti 14/15 Jan to Mahashivratri 6 Mar)", mark: S, status: confirm_by_desk, source: "https://curlytales.com/india/travel/magh-mela-dates-significance-how-it-differs-from-maha-kumbh/"}
+      - {id: A2, group: kashi-ayodhya-prayagraj, from: 2027-04-07, to: 2027-04-15, city: Ayodhya, event: "Chaitra Navratri to Ram Navami (15 Apr 2027)", mark: S, status: confirm_by_desk, source: "https://www.officeholidays.com/countries/india/ram_navami.php"}
+      - {id: A3, group: kashi-ayodhya-prayagraj, from: 2027-10-27, to: 2027-10-29, city: Ayodhya, event: "Deepotsav (Diwali eve) and Diwali 29 Oct 2027", mark: I, status: confirm_by_desk, source: "https://www.astrosage.com/2027/hindu-holidays-2027.asp"}
+      - {id: A4, group: kashi-ayodhya-prayagraj, from: 2028-01-15, to: 2028-02-23, city: Prayagraj, event: "Magh Mela 2028 (Makar Sankranti to Mahashivratri, tithi-derived)", mark: I, status: confirm_by_desk, source: null}
+      - {id: B1, group: braj-khatu-shyam, from: 2027-03-09, to: 2027-03-15, city: Khatu, event: "Phalguni Lakkhi mela opens (Phalgun Shukla Pratipada)", mark: S, status: confirm_by_desk, source: "https://www.bhaktibharat.com/en/festival/falgun-mela"}
+      - {id: B2, group: braj-khatu-shyam, from: 2027-03-16, to: 2027-03-17, city: Barsana, event: "Lathmar Holi, Barsana (16 or 17 Mar; Nandgaon next day)", mark: S, status: confirm_by_desk, source: "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027"}
+      - {id: B3, group: braj-khatu-shyam, from: 2027-03-18, to: 2027-03-19, city: Khatu, event: "Lakkhi mela main days: Phalgun Shukla Ekadashi 18 Mar, Dwadashi 19 Mar", mark: V, status: confirmed, source: "https://www.shrishyammandir.com/wp-content/uploads/2026/05/IMG_0252.JPG.jpeg"}
+      - {id: B4, group: braj-khatu-shyam, from: 2027-07-14, to: 2027-07-18, city: Govardhan, event: "Mudiya Purnima mela to Guru Purnima (about 18 Jul 2027)", mark: I, status: confirm_by_desk, source: null}
+      - {id: B5, group: braj-khatu-shyam, from: 2027-08-24, to: 2027-08-25, city: Mathura, event: "Janmashtami (Smarta 24 Aug, Vaishnava 25 Aug 2027)", mark: S, status: confirm_by_desk, source: "https://www.astrosage.com/2027/hindu-holidays-2027.asp"}
+      - {id: B6, group: braj-khatu-shyam, from: 2027-09-08, to: 2027-09-08, city: Barsana, event: "Radha Ashtami (about 8 Sep 2027)", mark: I, status: confirm_by_desk, source: null}
+      - {id: B7, group: braj-khatu-shyam, from: 2028-02-26, to: 2028-03-08, city: Khatu, event: "Phalguni Lakkhi mela 2028 (about 26 Feb–8 Mar; split for Lathmar Holi 2028 once dates publish)", mark: I, status: confirm_by_desk, source: null}
+      - {id: M1, group: mahakal-jyotirlingas, from: 2027-01-01, to: 2028-03-31, city: Ujjain, event: "Default all through: Mahashivratri 6 Mar 2027, Shravan–Bhadrapad sawaris (about late Jul–early Sep 2027), Simhastha 2028 run-up", mark: V, status: confirmed, source: "https://prod-api.mahakal.brainabove.net/public/api/v1/panchang"}
+      - {id: S1, group: shirdi-nashik, from: 2027-07-29, to: 2027-09-12, city: Nashik, event: "Simhastha peak: Nagar Pradakshina 29 Jul, Amrut Snan 2 Aug, 31 Aug, 11 Sep (Nashik), 12 Sep (Trimbakeshwar)", mark: V, status: confirmed, source: "https://simhasthamahakumbh.maharashtra.gov.in/snan-calendar"}
+    pm_calls: ["K3 switch date once MP notifies Simhastha 2028", "Somnath row for Kartik Purnima on mahakal-jyotirlingas: left out (on Ujjain)"]
+```
