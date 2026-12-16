@@ -1,0 +1,125 @@
+# Copied from beatpack tools/fixtures/pilgrim/posts/KUMBH-2027-P1-0306/fact-sheet.yaml (beatpack 3a2c2ea) for the pilgrim-check examples.
+# E7 7.1 sample (P1 Daily Panchang), Haridwar, Sat 6 Mar 2027. Built by make_e7_drafts.py through
+# lib/compose/almanac.py. SAMPLE - NOT FOR PUBLICATION: the times are unchecked against a second panchang.
+schema: fact-sheet/1
+schema_version: "1.1"
+id: KUMBH-2027-P1-0306
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kumbh
+entities: [haridwar]
+kind: panchang
+format: panchang
+slot: morning
+brief:
+  action: calendar day
+facts:
+  - id: day
+    type: date
+    value: "2027-03-06"
+sources:
+  - id: observance
+    owner: mahakaleshwar_calendar
+    url: "https://www.shrimahakaleshwar.mp.gov.in"
+    evidence: read-at-source
+    tier: 1
+    read_on: null
+  - id: computed
+    owner: haridwar
+    url: null
+    evidence: computed
+    tier: 1
+    read_on: null
+attribution:
+  owners: [mahakaleshwar_calendar]
+link:
+  url: "https://haridwarkumbh.uk.gov.in"
+  kind: home-page
+  registry_id: PS-016
+as_of: null
+check:
+  status: unchecked
+origin: template
+sample: true
+almanac:
+  date: "2027-03-06"
+  group: kumbh
+  place: haridwar
+  place_glossary: haridwar
+  observance:
+    date: "2027-03-06"
+    name: mahashivratri
+    raw: "महाशिवरात्रि"
+    deity: shiva
+    list: mahakaleshwar
+    owner: mahakaleshwar_calendar
+    owner_short: mahakaleshwar_calendar
+    link: "https://www.shrimahakaleshwar.mp.gov.in"
+  fields:
+    tithi:
+      name: trayodashi
+      end: "12:03"
+    nakshatra:
+      name: dhanishtha
+      end: null
+    sunrise: "06:38"
+    sunset: "18:19"
+    rahukaal:
+      start: "09:34"
+      end: "11:01"
+    muhurat:
+      name: nishita
+      start: "00:04"
+      end: "00:53"
+    segment_1:
+      start: "06:39"
+      end: "08:07"
+    segment_2:
+      start: "08:07"
+      end: "09:34"
+    segment_3:
+      start: "09:34"
+      end: "11:02"
+    segment_4:
+      start: "11:02"
+      end: "12:29"
+    segment_5:
+      start: "12:29"
+      end: "13:57"
+    segment_6:
+      start: "13:57"
+      end: "15:24"
+    segment_7:
+      start: "15:24"
+      end: "16:52"
+    segment_8:
+      start: "16:52"
+      end: "18:19"
+  computed_by:
+    tithi: published-times
+    nakshatra: published-times
+    sunrise: published-times
+    sunset: published-times
+    rahukaal: published-times
+    muhurat: published-times
+    segment_1: solar
+    segment_2: solar
+    segment_3: solar
+    segment_4: solar
+    segment_5: solar
+    segment_6: solar
+    segment_7: solar
+    segment_8: solar
+  clashes: []
+notes: null
+greeting_id: har-har-gange
+reaction:
+  question:
+    stem: festival-day
+    name: mahashivratri
+  actions:
+    - id: s-dev-snan
+      name: ganga
+    - id: act-1
+    - id: care-1
+    - id: s-cant-do

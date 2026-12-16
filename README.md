@@ -14,6 +14,55 @@ or Excel, so you can paste or attach it in an LLM chat. Snapshot: 14 Dec 2026, u
 - **Fixing a mistake?** Attach `bulletins/correction-cards-guide.md`.
 - **Checking a link?** `sources/do-not-use.md` lists fake and look-alike sites. Never link them.
 
+## How to generate content
+
+Three Claude Code skills turn the guides in this repo into posts. AI drafts only: a person reads every
+date at its tier-1 source, a native reader approves HI/HR/TE, and a person publishes by hand.
+
+| Step | Skill | In | Out |
+|---|---|---|---|
+| 1 | `pilgrim-research` ([skills/pilgrim-research/](skills/pilgrim-research/SKILL.md)) | a channel and a date | `day.yaml` + one **fact sheet** per post (tier-1 source URL, date, as-of) |
+| 2 | `pilgrim-compose` ([skills/pilgrim-compose/](skills/pilgrim-compose/SKILL.md)) | a fact sheet | a **post bundle**: card text, caption, voice script, reaction block, channel mark, Prismcast render command, in EN, HI, HR, TE |
+| 3 | `pilgrim-check` ([skills/pilgrim-check/](skills/pilgrim-check/SKILL.md)) | the post bundle | READY / HOLD / FAIL per edition, native-reader checklists, the **paste-and-post sheet** |
+
+### Install (Claude Code plugin)
+
+From GitHub (private repo; your GitHub login needs read access):
+
+    /plugin marketplace add knivef/pilgrim-news
+    /plugin install pilgrim-news@pilgrim-news
+
+On Claude Code 2.1.275 or later, one step: `/plugin install pilgrim-news --marketplace knivef/pilgrim-news`.
+To work on the skills themselves, clone the repo and load it with `claude --plugin-dir /path/to/pilgrim-news`.
+The scripts need only Python 3.9+ (standard library); `pip install pyswisseph` makes the Panchang times
+full precision (pilgrim-research). If beatpack is installed, the skills use its scripts where they fit.
+
+### Run: research → compose → check
+
+Open Claude Code in your working folder and ask in plain words; each skill asks its questions as buttons.
+
+1. **Research:** "Research tomorrow's Kumbh posts for Haridwar". pilgrim-research builds the Panchang data
+   and the day's fact sheets, e.g. `python3 skills/pilgrim-research/scripts/panchang_day.py --group kumbh
+   --date 2027-03-06 --out work/`, then `fact_sheet_lint.py work/kumbh/2027-03-06` (0 errors). Open every
+   tier-1 URL it lists, confirm the date, and set `read_on`, `as_of` and `check.status: checked`.
+2. **Compose:** "Write the Haridwar Panchang from this fact sheet". pilgrim-compose drafts `bundle.json` and
+   builds it: `python3 skills/pilgrim-compose/scripts/compose_bundle.py build --bundle bundle.json --out out/`,
+   then `sh out/render.sh` renders the cards with Prismcast's `whatsapp-pilgrim` style.
+3. **Check:** "Check this post". pilgrim-check runs
+   `python3 skills/pilgrim-check/scripts/check_post.py out/` and writes `out/check/`: `report.md`,
+   `native-reader-hindi.md`, `native-reader-telugu.md` and `paste-and-post.md`. Fix every FAIL; send the
+   reader checklists; post only editions marked READY, in the order the paste sheet gives.
+
+Example run on the repo's own samples (no network needed):
+
+    python3 skills/pilgrim-check/scripts/examples_to_bundles.py
+    python3 skills/pilgrim-check/scripts/check_post.py skills/pilgrim-check/examples/samples/kumbh-p1
+    # KUMBH-2027-P1-0306 (P1, sample): EN HOLD, HI HOLD, HR HOLD, TE HOLD
+    #   -> skills/pilgrim-check/examples/samples/kumbh-p1/check/  (report, reader checklists, paste sheet)
+
+HOLD here is expected: the samples are SAMPLE, their fact sheets are unchecked and HI/HR/TE have no reader
+yet. A FAIL would name the broken rule and the guide section.
+
 ## The five channels
 | # | Channel | Sites |
 |---|---|---|

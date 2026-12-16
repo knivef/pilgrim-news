@@ -1,0 +1,8 @@
+{
+  "name": "pilgrim-news",
+  "version": "0.1.0",
+  "description": "Skills to generate the pilgrim WhatsApp Channel posts (5 channels, EN, HI Devanagari, HI Roman, TE): pilgrim-research (sources, daily Panchang data, checked fact sheets), pilgrim-compose (fact sheet to P1 Panchang, N1 news, F1 alert, F3 checklist, FC correction in four editions) and pilgrim-check (the gate: caps, source line, dates vs tier 1, never-link domains, reaction block, channel mark, SAMPLE, native readers, paste-and-post sheet). AI drafts only: a person checks every date at its tier-1 source and publishes by hand.",
+  "author": {"name": "Hedgehog HQ"},
+  "license": "UNLICENSED (private)",
+  "keywords": ["pilgrim", "whatsapp", "panchang", "news", "multilingual", "hindi", "telugu", "fact-check"]
+}

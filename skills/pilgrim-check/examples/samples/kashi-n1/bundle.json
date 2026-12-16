@@ -1,0 +1,47 @@
+{
+ "schema": "pilgrim-post-bundle/1",
+ "id": "KASHI-2027-N1-SUBEDARGANJ",
+ "format": "N1",
+ "channel": 2,
+ "status": "sample",
+ "fact_sheet": "../../fact-sheets/KASHI-2027-N1-SUBEDARGANJ.yaml",
+ "known_gaps": [],
+ "editions": {
+  "en": {
+   "card_text": "Har Har Mahadev\nMagh Mela: Prayagraj Express moves to Subedarganj\n13 Jan – 8 Mar\nAs of [d] [Mon] [yyyy] · Source: North Central Railway, as reported by Amar Ujala\nSend this to family planning the trip.                    [QR]",
+   "channel_mark": "Kashi–Ayodhya–Prayagraj · English",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🚆 *Magh Mela: Prayagraj Express at Subedarganj*\n- 12417 to New Delhi: leaves Subedarganj 10:15 pm IST, 14 Jan–8 Mar 2027\n- 12418 from New Delhi: ends at Subedarganj 6:55 am IST, 13 Jan–7 Mar 2027\nSubedarganj is in Prayagraj city. 72 mela specials will also run; numbers and times are not out yet.\n> As of [date] · Source: North Central Railway, as reported by Amar Ujala (4 Dec 2026)\nOfficial site: https://ncr.indianrailways.gov.in\nSend this to family planning the trip.\n\n*Travelling for the Magh Mela?* React 👇\n👍 I'll board at Subedarganj\n🙏 Going for the Sangam dip\n❤️ Taking elders along\n😢 Can't go this time",
+   "voice": "Har Har Mahadev. Magh Mela: the Prayagraj Express moves to Subedarganj, from the thirteenth of January to the eighth of March. Send this to family planning the trip.",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (N1 EN)"
+  },
+  "hi": {
+   "card_text": "हर हर महादेव\nमाघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से\n13 जनवरी – 8 मार्च\n[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला के अनुसार\nयात्रा की योजना बना रहे अपनों को भेजें                    [QR]",
+   "channel_mark": "काशी–अयोध्या–प्रयागराज · हिंदी",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🚆 *माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से*\n- 12417 प्रयागराज–नई दिल्ली: 14 जनवरी–8 मार्च 2027, सूबेदारगंज से रात 10:15 बजे\n- 12418 नई दिल्ली–प्रयागराज: 13 जनवरी–7 मार्च 2027, सूबेदारगंज तक सुबह 6:55 बजे\nमेले के लिए 72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।\n> [तारीख] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला (4 दिसंबर 2026) के अनुसार\nआधिकारिक साइट: https://ncr.indianrailways.gov.in\nयात्रा की योजना बना रहे अपनों को भेजें\n\n*माघ मेले की यात्रा पर आप क्या करेंगे?* रिएक्ट करें 👇\n👍 सूबेदारगंज से ट्रेन लेंगे\n🙏 संगम स्नान करेंगे\n❤️ बुज़ुर्गों को साथ ले जाएँगे\n😢 इस बार नहीं जा पाएँगे",
+   "voice": "हर हर महादेव। माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से। तेरह जनवरी से आठ मार्च तक। यात्रा की योजना बना रहे अपनों को भेजें।",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (N1 HI)"
+  },
+  "hr": {
+   "card_text": "Har Har Mahadev\nMagh Mela: Prayagraj Express Subedarganj se\n13 January – 8 March\n[din] [maheena] [varsh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala ke anusar\nYatra ki yojna bana rahe apnon ko bhejein                    [QR]",
+   "channel_mark": "Kashi–Ayodhya–Prayagraj · Hindi (Roman)",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🚆 *Magh Mela: Prayagraj Express Subedarganj se*\n- 12417 Prayagraj–Nai Dilli: 14 January–8 March 2027, Subedarganj se raat 10:15 baje\n- 12418 Nai Dilli–Prayagraj: 13 January–7 March 2027, Subedarganj tak subah 6:55 baje\nMele ke liye 72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin.\n> [tareekh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala (4 December 2026) ke anusar\nAadhikarik site: https://ncr.indianrailways.gov.in\nYatra ki yojna bana rahe apnon ko bhejein\n\n*Magh Mele ki yatra par aap kya karenge?* React karein 👇\n👍 Subedarganj se train lenge\n🙏 Sangam snan karenge\n❤️ Buzurgon ko saath le jayenge\n😢 Is baar nahin ja payenge",
+   "voice": "",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (N1 HR)"
+  },
+  "te": {
+   "card_text": "హర హర మహాదేవ\nమాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి\nజనవరి 13 – మార్చి 8\n[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా ప్రకారం\nయాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి                    [QR]",
+   "channel_mark": "కాశీ–అయోధ్య–ప్రయాగ్‌రాజ్ · తెలుగు",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🚆 *మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి*\n- 12417 ప్రయాగ్‌రాజ్–న్యూఢిల్లీ: జనవరి 14–మార్చి 8, 2027, సూబేదార్‌గంజ్ నుంచి రాత్రి 10:15కు\n- 12418 న్యూఢిల్లీ–ప్రయాగ్‌రాజ్: జనవరి 13–మార్చి 7, 2027, సూబేదార్‌గంజ్‌కు ఉదయం 6:55కు\nసూబేదార్‌గంజ్ ప్రయాగ్‌రాజ్ నగరంలోనే ఉంది. 72 మేళా స్పెషల్ రైళ్లు కూడా నడుస్తాయి; నంబర్లు, సమయాలు ఇంకా ప్రకటించలేదు.\n> [తేదీ] నాటికి సమాచారం · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా (డిసెంబర్ 4, 2026) ప్రకారం\nఅధికారిక సైట్: https://ncr.indianrailways.gov.in\nయాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి\n\n*మాఘ మేళా యాత్రలో మీరు ఏం చేస్తారు?* రియాక్ట్ చేయండి 👇\n👍 సూబేదార్‌గంజ్‌లో రైలు ఎక్కుతాం\n🙏 సంగమ స్నానం చేస్తాం\n❤️ పెద్దవాళ్లను వెంట తీసుకెళ్తాం\n😢 ఈసారి వెళ్లలేం",
+   "voice": "హర హర మహాదేవ. మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి. జనవరి పదమూడు నుంచి మార్చి ఎనిమిది వరకు. యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి.",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (N1 TE)"
+  }
+ }
+}

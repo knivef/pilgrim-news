@@ -1,0 +1,12 @@
+{
+  "name": "pilgrim-news",
+  "owner": {"name": "Hedgehog HQ"},
+  "metadata": {"description": "pilgrim-news: research, compose and check skills for the pilgrim WhatsApp channels (private)."},
+  "plugins": [
+    {
+      "name": "pilgrim-news",
+      "source": "./",
+      "description": "pilgrim-research, pilgrim-compose and pilgrim-check: from today's tier-1 facts to four-edition WhatsApp posts and a paste-and-post sheet. A person checks every date and publishes."
+    }
+  ]
+}
