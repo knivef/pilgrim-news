@@ -8,7 +8,9 @@ import re
 
 LANGS = ["en", "hi", "hr", "te"]            # posting order of editions (E4 section 2)
 LANG_NAME = {"en": "English", "hi": "Hindi (Devanagari)", "hr": "Hindi (Roman script)", "te": "Telugu"}
-NATIVE_READER_LANGS = {"hi", "hr", "te"}    # brief D58; D12(f): one Hindi reader approves HI and HR in one pass
+NATIVE_READER_LANGS = {"hr", "te"}         # D10, D23: TE and Roman Hindi wait for their native reader
+OPERATOR_LANGS = {"en", "hi"}              # D23: EN and Devanagari HI are not blocked on a reader; the operator approves
+# D12(f): where a Hindi reader exists they approve HI and HR in one pass, but HI never waits for them.
 READER_GROUP = {"hi": "hindi", "hr": "hindi", "te": "telugu"}
 
 FORMATS = {"P1": "Daily Panchang", "N1": "Informative news", "F1": "Alert card", "F3": "Numbered checklist",

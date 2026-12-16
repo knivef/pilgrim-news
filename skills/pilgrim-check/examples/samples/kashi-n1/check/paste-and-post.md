@@ -43,6 +43,7 @@ Tick before sending (E7 11):
 - [ ] Source line and link sit above the reaction block (or there is none); link on its own line, no shortener
 - [ ] Nothing in it needs action within 48 h (else it is an F1)
 - [ ] Photo licensed, credit on the card
+- [ ] The operator read and approved this edition (D23)
 - [ ] After posting: note the time and the post link for the log
 
 ## काशी–अयोध्या–प्रयागराज · हिंदी: HOLD
@@ -83,7 +84,7 @@ Tick before sending (E7 11):
 - [ ] Source line and link sit above the reaction block (or there is none); link on its own line, no shortener
 - [ ] Nothing in it needs action within 48 h (else it is an F1)
 - [ ] Photo licensed, credit on the card
-- [ ] The hindi reader approved this edition
+- [ ] The operator read and approved this edition (D23)
 - [ ] After posting: note the time and the post link for the log
 
 ## Kashi–Ayodhya–Prayagraj · Hindi (Roman): HOLD

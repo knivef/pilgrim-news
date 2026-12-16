@@ -1,4 +1,4 @@
-# Native reader checklist: Hindi (HI Devanagari + HR Roman, one pass: D12f)
+# Native reader checklist: Hindi (HR Roman required; HI Devanagari in the same pass, optional: D12f, D23)
 
 Post: KASHI-2027-N1-SUBEDARGANJ · N1 Informative news · channel 2
 
@@ -17,7 +17,7 @@ the fact sheet below (the person posting re-checks them at the tier-1 source).
 | 2027-03-07 | Sunday | fact |
 | 2027-03-08 | Monday | fact |
 
-## HI · Hindi (Devanagari)
+## HI · Hindi (Devanagari) (optional: the operator approves HI; it does not wait for you)
 
 Card:
 ```

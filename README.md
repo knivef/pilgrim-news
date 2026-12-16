@@ -17,7 +17,7 @@ or Excel, so you can paste or attach it in an LLM chat. Snapshot: 14 Dec 2026, u
 ## How to generate content
 
 Three Claude Code skills turn the guides in this repo into posts. AI drafts only: a person reads every
-date at its tier-1 source, a native reader approves HI/HR/TE, and a person publishes by hand.
+date at its tier-1 source, the operator approves EN/HI, a native reader approves HR/TE, and a person publishes by hand.
 
 | Step | Skill | In | Out |
 |---|---|---|---|
@@ -34,8 +34,9 @@ From GitHub (private repo; your GitHub login needs read access):
 
 On Claude Code 2.1.275 or later, one step: `/plugin install pilgrim-news --marketplace knivef/pilgrim-news`.
 To work on the skills themselves, clone the repo and load it with `claude --plugin-dir /path/to/pilgrim-news`.
-The scripts need only Python 3.9+ (standard library); `pip install pyswisseph` makes the Panchang times
-full precision (pilgrim-research). If beatpack is installed, the skills use its scripts where they fit.
+Install the one Python dependency first: `pip install -r requirements.txt` (pyswisseph; without it
+pilgrim-research leaves tithi and nakshatra as placeholders). Everything else is Python 3.9+ standard library.
+If beatpack is installed, the skills use its scripts where they fit.
 
 ### Run: research → compose → check
 
@@ -60,8 +61,7 @@ Example run on the repo's own samples (no network needed):
     # KUMBH-2027-P1-0306 (P1, sample): EN HOLD, HI HOLD, HR HOLD, TE HOLD
     #   -> skills/pilgrim-check/examples/samples/kumbh-p1/check/  (report, reader checklists, paste sheet)
 
-HOLD here is expected: the samples are SAMPLE, their fact sheets are unchecked and HI/HR/TE have no reader
-yet. A FAIL would name the broken rule and the guide section.
+HOLD here is expected: the samples are SAMPLE, their fact sheets are unchecked, EN/HI await the operator and HR/TE their reader. A FAIL would name the broken rule and the guide section.
 
 ## The five channels
 | # | Channel | Sites |

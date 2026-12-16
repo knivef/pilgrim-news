@@ -4,7 +4,7 @@
 
 | Edition | Verdict | FAIL | HOLD | WARN |
 |---|---|---|---|---|
-| EN | **HOLD** | 0 | 4 | 1 |
+| EN | **HOLD** | 0 | 5 | 1 |
 | HI | **HOLD** | 0 | 5 | 0 |
 | HR | **HOLD** | 0 | 5 | 1 |
 | TE | **HOLD** | 0 | 5 | 0 |
@@ -16,6 +16,7 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `fact-gate` fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked
 - HOLD `placeholders` fact sheet as_of is null: the as-of date prints as a placeholder
 - HOLD `sample-mark` status sample: SAMPLE, not for publication until the channel is approved
+- HOLD `operator-approval` English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caption` line 1 is 49 characters (target about 40); place and date must lead if it wraps
 - PASS `caps` card 50/52 words (3 · 6 · 3 · 5 · 4 · 6 · 4 · 4 · 6 · 9)
@@ -43,7 +44,7 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `fact-gate` fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked
 - HOLD `placeholders` fact sheet as_of is null: the as-of date prints as a placeholder
 - HOLD `sample-mark` status sample: SAMPLE, not for publication until the channel is approved
-- HOLD `native-reader` Hindi (Devanagari): needs the native reader's approval before posting (native-reader-hindi.md)
+- HOLD `operator-approval` Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - PASS `caps` card 49/52 words (3 · 6 · 3 · 5 · 4 · 6 · 3 · 4 · 6 · 9)
 - PASS `caps` card 257/275 code points, no spaces

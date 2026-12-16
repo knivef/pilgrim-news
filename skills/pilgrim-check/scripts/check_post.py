@@ -607,7 +607,19 @@ def check_edition(b, code, banned, warnlist):
         if gate_open:
             E.add("sample-mark", "FAIL", "approved post on an unchecked fact sheet")
 
-    # --- native reader ---
+    # --- operator approval (EN, HI) and native reader (HR, TE): D10, D23, D12f ---
+    if code in R.OPERATOR_LANGS:
+        op = ed.get("operator_approval") or {}
+        if op.get("name") and op.get("at"):
+            E.add("operator-approval", "PASS", f"approved by the operator {op['name']} on {op['at']}")
+        else:
+            E.add("operator-approval", "HOLD", f"{R.LANG_NAME[code]}: the operator reads and approves this edition "
+                                               "(operator_approval); no native reader needed (D23)")
+        nr = ed.get("native_reader") or {}
+        if nr.get("decision") == "rejected":
+            E.add("native-reader", "FAIL", f"rejected by the Hindi reader {nr.get('name')}: {nr.get('note', '')}")
+        elif nr.get("decision") in ("approved", "approved-with-changes"):
+            E.add("native-reader", "PASS", f"also read by {nr.get('name')} ({nr['decision']}, optional for {code.upper()})")
     if code in R.NATIVE_READER_LANGS:
         nr = ed.get("native_reader") or {}
         dec = nr.get("decision")
@@ -736,7 +748,8 @@ def report_md(b, eds, bp):
 
 def reader_md(b, group, codes):
     fs = b["_fs"]
-    name = {"hindi": "Hindi (HI Devanagari + HR Roman, one pass: D12f)", "telugu": "Telugu"}[group]
+    name = {"hindi": "Hindi (HR Roman required; HI Devanagari in the same pass, optional: D12f, D23)",
+            "telugu": "Telugu"}[group]
     facts = []
     for d, (kind, src) in sorted(fact_sheet_dates(fs, b["_format"], b.get("_fs_orig")).items()):
         facts.append(f"| {d.isoformat()} | {R.WEEKDAYS[d.weekday()][0]} | {kind} |")
@@ -750,7 +763,9 @@ def reader_md(b, group, codes):
     for code in codes:
         ed = b["editions"][code]
         mark, lines, _ = card_lines(b["_format"], ed)
-        md += [f"## {code.upper()} · {R.LANG_NAME[code]}", "", "Card:", "```"] + ([f"[{mark}]"] if mark else []) + \
+        md += [f"## {code.upper()} · {R.LANG_NAME[code]}" + ("" if code in R.NATIVE_READER_LANGS else
+                                                         " (optional: the operator approves HI; it does not wait for you)"),
+               "", "Card:", "```"] + ([f"[{mark}]"] if mark else []) + \
               lines + ["```", "", "Caption:", "```", (ed.get("caption") or "").rstrip(), "```", ""]
         if ed.get("voice"):
             md += ["Voice script:", "```", ed["voice"].rstrip(), "```", ""]
@@ -813,6 +828,8 @@ def paste_md(b, eds):
                "FC": ["- [ ] Accent only on the right fact", "- [ ] No 🙏, no poll today"]}[fmt]
         if E.code in R.NATIVE_READER_LANGS:
             md.append(f"- [ ] The {R.READER_GROUP[E.code]} reader approved this edition")
+        else:
+            md.append("- [ ] The operator read and approved this edition (D23)")
         md += ["- [ ] After posting: note the time and the post link for the log", ""]
     return "\n".join(md) + "\n"
 

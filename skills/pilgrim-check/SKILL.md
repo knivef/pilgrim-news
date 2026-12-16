@@ -1,6 +1,6 @@
 ---
 name: pilgrim-check
-description: "The gate before a person publishes a pilgrim WhatsApp Channel post. Takes a post bundle from pilgrim-compose (or a hand-made bundle.json) and checks every edition (EN, HI Devanagari, HI Roman, TE): card and caption caps, the source line and press marker, every printed date against the tier-1 fact sheet (and its weekday), never-link domains from sources/do-not-use.md plus hijacked shrigangasabha.org, the reaction block (only on P1/N1, last in the caption), the channel mark, the SAMPLE watermark until approved, and native-reader approval for HI/HR/TE. Writes a READY/HOLD/FAIL report, the native-reader checklists and the paste-and-post sheet. It never posts. Use it when someone says 'check this post', 'is the Haridwar Panchang ready', 'run pilgrim-check', 'make the paste sheet', 'what does the Telugu reader need to check', 'can we post the Ujjain alert', or hands over a compose output folder, even if they never say 'check'."
+description: "The gate before a person publishes a pilgrim WhatsApp Channel post. Takes a post bundle from pilgrim-compose (or a hand-made bundle.json) and checks every edition (EN, HI Devanagari, HI Roman, TE): card and caption caps, the source line and press marker, every printed date against the tier-1 fact sheet (and its weekday), never-link domains from sources/do-not-use.md plus hijacked shrigangasabha.org, the reaction block (only on P1/N1, last in the caption), the channel mark, the SAMPLE watermark until approved, and native-reader approval for HR/TE (EN and HI need only the operator). Writes a READY/HOLD/FAIL report, the native-reader checklists and the paste-and-post sheet. It never posts. Use it when someone says 'check this post', 'is the Haridwar Panchang ready', 'run pilgrim-check', 'make the paste sheet', 'what does the Telugu reader need to check', 'can we post the Ujjain alert', or hands over a compose output folder, even if they never say 'check'."
 ---
 
 # pilgrim-check
@@ -14,8 +14,9 @@ reader, and the paste-and-post sheet for the person who publishes by hand.
 - Nothing is posted, scheduled, spent or pushed. A person reads every date at its tier-1 source and presses
   publish in WhatsApp.
 - A FAIL is fixed in the bundle (or in pilgrim-compose) and re-checked; never waved through.
-- HI, HR and TE editions need their native reader's approval before posting (one Hindi reader approves HI and
-  HR in one pass, D12f). EN needs no reader.
+- HR and TE editions need their native reader's approval before posting (D10, D23). EN and HI need only the
+  operator's approval; where a Hindi reader exists they approve HI and HR in one pass (D12f), but HI never
+  waits for them.
 - Everything is **SAMPLE — NOT FOR PUBLICATION** until the bundle says `status: approved` with `approval.by`
   and `approval.at`, on a fact sheet a person set to `check.status: checked`.
 - Every question to the user is a button MCQ (AskUserQuestion), option descriptions of 200 characters or
@@ -56,7 +57,8 @@ reader, and the paste-and-post sheet for the person who publishes by hand.
 | `reaction-block`, `emoji` | only on P1/N1, last lines after the share line, 🙏 👍 ❤️ 😢 roles; none on F1/F3/FC; no 🙏 on FC |
 | `channel-mark` | the card's top label is the channel name in the edition's script (E4 3, D53-PIL) |
 | `sample-mark` | SAMPLE watermark until approved; approved needs approval + a checked, non-sample fact sheet |
-| `native-reader` | HI/HR/TE approved by a named reader |
+| `operator-approval` | EN and HI approved by the operator (`operator_approval`) |
+| `native-reader` | HR and TE approved by a named reader |
 | `no-today`, `caption`, `card-image`, `voice` | no "today/आज" on cards, bold line 1, card rendered, voice script |
 
 ## beatpack
@@ -73,7 +75,7 @@ python3 skills/pilgrim-check/scripts/check_post.py skills/pilgrim-check/examples
 ```
 → `KUMBH-2027-AMRIT-01 (F1, sample): EN HOLD, HI HOLD, HR HOLD, TE HOLD`. Every edition holds on the open
 fact gate (nobody has read the mela notice yet), the `[date]` placeholders, SAMPLE status and the missing
-channel mark (the cards predate D53-PIL: a listed known gap); HI/HR/TE also wait for their reader. No FAIL.
+channel mark (the cards predate D53-PIL: a listed known gap); EN/HI wait for the operator, HR/TE for their reader. No FAIL.
 Selftest: `python3 skills/pilgrim-check/scripts/selftest.py` (20 samples hold, 30 broken rules fail, an
 approved post is READY).
 

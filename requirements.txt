@@ -1,0 +1,5 @@
+# pilgrim-news skills: the only package beyond the Python 3.9+ standard library.
+# pilgrim-research needs it for tithi and nakshatra; without it they stay placeholders.
+pyswisseph>=2.10
+# Optional, not required: PyYAML (the vendored miniyaml.py reads YAML without it).
+# Card rendering runs in Prismcast (knivef/hedgehog skills/prismcast), which needs Pillow and Chrome.
