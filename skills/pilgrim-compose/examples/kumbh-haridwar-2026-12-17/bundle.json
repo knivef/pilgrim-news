@@ -1,0 +1,536 @@
+{
+ "bundle_id": "KUMBH-2026-12-17",
+ "sample": true,
+ "day_index": "input/day.yaml",
+ "about": "pilgrim-compose run on PS1's day index for the Kumbh channel, Thu 17 Dec 2026 (pilgrim-research worked example): P1 weekday panchang + N1 holding area, 4 editions. AI drafts; HI, HR and TE need native check.",
+ "posts": [
+  {
+   "id": "p1-hi",
+   "format": "P1",
+   "edition": "HI",
+   "group": "kumbh",
+   "place": "हरिद्वार",
+   "fact_sheet": "input/KUMBH-2026-P1-1217/fact-sheet.yaml",
+   "festival_or_snan_day": false,
+   "card": {
+    "greeting": "हर हर गंगे",
+    "headline": "पंचांग · हरिद्वार · ((17 दिसंबर 2026)), गुरुवार",
+    "occasion": "गुरुवार · भगवान विष्णु का दिन",
+    "table": [
+     [
+      "तिथि",
+      "शुक्ल अष्टमी, रात 11:26 तक"
+     ],
+     [
+      "नक्षत्र",
+      "पूर्व भाद्रपद"
+     ],
+     [
+      "सूर्योदय · सूर्यास्त",
+      "सुबह 7:07 · शाम 5:20"
+     ],
+     [
+      "राहुकाल",
+      "दोपहर 1:30–2:47"
+     ],
+     [
+      "अभिजित मुहूर्त",
+      "सुबह 11:53 – दोपहर 12:34"
+     ]
+    ],
+    "source": "समय: गणना (हरिद्वार)",
+    "art_note": "AI चित्र"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "हरिद्वार पंचांग, 17 दिसंबर: शुक्ल अष्टमी",
+    "body": [
+     "शुक्ल अष्टमी रात 11:26 तक। नक्षत्र पूर्व भाद्रपद दोपहर 3:31 तक। राहुकाल दोपहर 1:30–2:47। अभिजित मुहूर्त सुबह 11:53 से दोपहर 12:34 तक।"
+    ],
+    "source": "समय: हरिद्वार के लिए गणना",
+    "link": null,
+    "reaction": {
+     "question": "गुरुवार को आप क्या करेंगे?",
+     "lines": [
+      [
+       "🙏",
+       "घर पर पूजा करेंगे"
+      ],
+      [
+       "👍",
+       "राहुकाल में नया शुभ काम शुरू नहीं करेंगे"
+      ],
+      [
+       "❤️",
+       "दान करेंगे"
+      ],
+      [
+       "😢",
+       "इस बार नहीं कर पाएँगे"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
+    "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
+   ]
+  },
+  {
+   "id": "p1-hr",
+   "format": "P1",
+   "edition": "HR",
+   "group": "kumbh",
+   "place": "Haridwar",
+   "fact_sheet": "input/KUMBH-2026-P1-1217/fact-sheet.yaml",
+   "festival_or_snan_day": false,
+   "card": {
+    "greeting": "Har Har Gange",
+    "headline": "Panchang · Haridwar · ((17 December 2026)), Guruvar",
+    "occasion": "Guruvar · Bhagwan Vishnu ka din",
+    "table": [
+     [
+      "Tithi",
+      "Shukla Ashtami, raat 11:26 tak"
+     ],
+     [
+      "Nakshatra",
+      "Purva Bhadrapada"
+     ],
+     [
+      "Suryoday · Suryast",
+      "subah 7:07 · shaam 5:20"
+     ],
+     [
+      "Rahukaal",
+      "dopahar 1:30–2:47"
+     ],
+     [
+      "Abhijit muhurat",
+      "subah 11:53 – dopahar 12:34"
+     ]
+    ],
+    "source": "Samay: ganana (Haridwar)",
+    "art_note": "AI chitra"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "Haridwar panchang, 17 December: Shukla Ashtami",
+    "body": [
+     "Shukla Ashtami raat 11:26 tak. Nakshatra Purva Bhadrapada dopahar 3:31 tak. Rahukaal dopahar 1:30–2:47. Abhijit muhurat subah 11:53 se dopahar 12:34 tak."
+    ],
+    "source": "Samay: Haridwar ke liye ganana",
+    "link": null,
+    "reaction": {
+     "question": "Guruvar ko aap kya karenge?",
+     "lines": [
+      [
+       "🙏",
+       "Ghar par pooja karenge"
+      ],
+      [
+       "👍",
+       "Rahukaal mein naya shubh kaam shuru nahin karenge"
+      ],
+      [
+       "❤️",
+       "Daan karenge"
+      ],
+      [
+       "😢",
+       "Is baar nahin kar payenge"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
+    "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
+   ]
+  },
+  {
+   "id": "p1-en",
+   "format": "P1",
+   "edition": "EN",
+   "group": "kumbh",
+   "place": "Haridwar",
+   "fact_sheet": "input/KUMBH-2026-P1-1217/fact-sheet.yaml",
+   "festival_or_snan_day": false,
+   "card": {
+    "greeting": "Har Har Gange",
+    "headline": "Panchang · Haridwar · Thu ((17 Dec 2026))",
+    "occasion": "Thursday · Lord Vishnu's day",
+    "table": [
+     [
+      "Tithi",
+      "Shukla Ashtami till 11:26 pm"
+     ],
+     [
+      "Nakshatra",
+      "Purva Bhadrapada"
+     ],
+     [
+      "Sunrise · Sunset",
+      "7:07 am · 5:20 pm"
+     ],
+     [
+      "Rahu Kaal",
+      "1:30–2:47 pm"
+     ],
+     [
+      "Abhijit Muhurta",
+      "11:53 am – 12:34 pm"
+     ]
+    ],
+    "source": "Times: computed, Haridwar",
+    "art_note": "AI image"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "Haridwar panchang, Thu 17 Dec: Shukla Ashtami",
+    "body": [
+     "Shukla Ashtami till 11:26 pm IST; Nakshatra Purva Bhadrapada till 3:31 pm. Rahu Kaal (no new auspicious work, by custom): 1:30–2:47 pm. Abhijit Muhurta, the day's auspicious window: 11:53 am–12:34 pm. Thursday is Lord Vishnu's day."
+    ],
+    "source": "Times: computed for Haridwar, IST",
+    "link": null,
+    "reaction": {
+     "question": "Your plan for Thursday?",
+     "lines": [
+      [
+       "🙏",
+       "Do puja at home"
+      ],
+      [
+       "👍",
+       "Keep Rahu Kaal free of new work"
+      ],
+      [
+       "❤️",
+       "Give daan (charity)"
+      ],
+      [
+       "😢",
+       "Can't this time"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
+    "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
+   ]
+  },
+  {
+   "id": "p1-te",
+   "format": "P1",
+   "edition": "TE",
+   "group": "kumbh",
+   "place": "హరిద్వార్",
+   "fact_sheet": "input/KUMBH-2026-P1-1217/fact-sheet.yaml",
+   "festival_or_snan_day": false,
+   "card": {
+    "greeting": "హర హర గంగే",
+    "headline": "పంచాంగం · హరిద్వార్ · ((డిసెంబర్ 17, 2026)), గురువారం",
+    "occasion": "గురువారం · విష్ణువుకు ప్రీతికరమైన రోజు",
+    "table": [
+     [
+      "తిథి",
+      "శుద్ధ అష్టమి, రాత్రి 11:26 వరకు"
+     ],
+     [
+      "నక్షత్రం",
+      "పూర్వాభాద్ర"
+     ],
+     [
+      "సూర్యోదయం · సూర్యాస్తమయం",
+      "7:07 · 5:20"
+     ],
+     [
+      "రాహుకాలం",
+      "మధ్యాహ్నం 1:30–2:47"
+     ],
+     [
+      "అభిజిత్ ముహూర్తం",
+      "ఉదయం 11:53 – మధ్యాహ్నం 12:34"
+     ]
+    ],
+    "source": "సమయాలు: గణన (హరిద్వార్)",
+    "art_note": "AI చిత్రం"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "హరిద్వార్ పంచాంగం, డిసెంబర్ 17: శుద్ధ అష్టమి",
+    "body": [
+     "శుద్ధ అష్టమి రాత్రి 11:26 వరకు. పూర్వాభాద్ర నక్షత్రం మధ్యాహ్నం 3:31 వరకు. రాహుకాలం మధ్యాహ్నం 1:30–2:47. అభిజిత్ ముహూర్తం ఉదయం 11:53 నుంచి మధ్యాహ్నం 12:34 వరకు."
+    ],
+    "source": "సమయాలు: హరిద్వార్‌కు గణన",
+    "link": null,
+    "reaction": {
+     "question": "గురువారం రోజు మీరు ఏం చేస్తారు?",
+     "lines": [
+      [
+       "🙏",
+       "ఇంట్లోనే పూజ చేస్తాం"
+      ],
+      [
+       "👍",
+       "రాహుకాలంలో కొత్త శుభకార్యం మొదలుపెట్టం"
+      ],
+      [
+       "❤️",
+       "దానం చేస్తాం"
+      ],
+      [
+       "😢",
+       "ఈసారి కుదరదు"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "observance null (no temple list names 17 Dec; Masik Durgashtami is only on Drik, skipped by PS1) -> weekday line Thursday · Vishnu, computed source half only, no voice note (D53-PIL).",
+    "Trim order step 1 applied on every edition: nakshatra end time moved from the card to the caption (HI card would be 53/52 with it).",
+    "No hook from a tier-1 source -> no read-more link line (E7 4.10). The Hindu month is not printed: the sheet has no masa field (asked PS1 to add one; TE needs the amanta name).",
+    "Times: computed (Swiss Ephemeris) and cross-checked against Drik Panchang Haridwar within 1 min (cross_check: pass). as_of null -> held until a person sets it."
+   ]
+  },
+  {
+   "id": "n1-hi",
+   "format": "N1",
+   "edition": "HI",
+   "group": "kumbh",
+   "place": "हरिद्वार",
+   "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
+   "card": {
+    "greeting": "हर हर गंगे",
+    "headline": "कुंभ 2027: हरिद्वार स्टेशन पर [[होल्डिंग एरिया]] तैयार",
+    "fact": "10,000 यात्रियों की क्षमता",
+    "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: मुख्यमंत्री कार्यालय, उत्तराखंड"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "हरिद्वार स्टेशन पर होल्डिंग एरिया तैयार, 16 दिसंबर",
+    "body": [
+     "- क्षमता: 10,000 यात्री",
+     "- जगह: हरिद्वार रेलवे स्टेशन",
+     "- घोषणा: मुख्यमंत्री कार्यालय, 16 दिसंबर 2026",
+     "स्टेशन पर एरिया कहाँ है, कब से खुलेगा और क्या सिर्फ़ स्नान के दिनों में चलेगा, यह अभी घोषित नहीं।"
+    ],
+    "source": "[तारीख] तक की जानकारी · स्रोत: मुख्यमंत्री कार्यालय, उत्तराखंड (X पोस्ट, 16 दिसंबर 2026)",
+    "link": {
+     "kind": "fact-page",
+     "url": "https://x.com/ukcmo/status/2133104344321102316"
+    },
+    "reaction": {
+     "question": "कुंभ की यात्रा पर आप क्या करेंगे?",
+     "lines": [
+      [
+       "👍",
+       "ट्रेन से हरिद्वार पहुँचेंगे"
+      ],
+      [
+       "🙏",
+       "गंगा में स्नान करेंगे"
+      ],
+      [
+       "❤️",
+       "बुज़ुर्गों को साथ ले जाएँगे"
+      ],
+      [
+       "😢",
+       "इस बार नहीं जा पाएँगे"
+      ]
+     ]
+    }
+   },
+   "voice": "हर हर गंगे। कुंभ दो हज़ार सत्ताईस: हरिद्वार स्टेशन पर होल्डिंग एरिया तैयार। दस हज़ार यात्रियों की क्षमता। जो स्नान को जा रहे हैं, उन तक पहुँचाएँ।",
+   "notes": [
+    "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
+    "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
+    "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+   ]
+  },
+  {
+   "id": "n1-hr",
+   "format": "N1",
+   "edition": "HR",
+   "group": "kumbh",
+   "place": "Haridwar",
+   "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
+   "card": {
+    "greeting": "Har Har Gange",
+    "headline": "Kumbh 2027: Haridwar station par [[holding area]] taiyar",
+    "fact": "10,000 yatriyon ki kshamta",
+    "source": "[din] [maheena] [varsh] tak ki jankari · Srot: Mukhyamantri karyalay, Uttarakhand"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "Haridwar station par holding area taiyar, 16 December",
+    "body": [
+     "- Kshamta: 10,000 yatri",
+     "- Jagah: Haridwar railway station",
+     "- Ghoshna: Mukhyamantri karyalay, 16 December 2026",
+     "Station par area kahan hai, kab se khulega aur kya sirf snan ke dinon mein chalega, yeh abhi ghoshit nahin."
+    ],
+    "source": "[tareekh] tak ki jankari · Srot: Mukhyamantri karyalay, Uttarakhand (X post, 16 December 2026)",
+    "link": {
+     "kind": "fact-page",
+     "url": "https://x.com/ukcmo/status/2133104344321102316"
+    },
+    "reaction": {
+     "question": "Kumbh ki yatra par aap kya karenge?",
+     "lines": [
+      [
+       "👍",
+       "Train se Haridwar pahunchenge"
+      ],
+      [
+       "🙏",
+       "Ganga mein snan karenge"
+      ],
+      [
+       "❤️",
+       "Buzurgon ko saath le jayenge"
+      ],
+      [
+       "😢",
+       "Is baar nahin ja payenge"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
+    "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
+    "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+   ]
+  },
+  {
+   "id": "n1-en",
+   "format": "N1",
+   "edition": "EN",
+   "group": "kumbh",
+   "place": "Haridwar",
+   "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
+   "card": {
+    "greeting": "Har Har Gange",
+    "headline": "Kumbh 2027: [[holding area]] ready at Haridwar station",
+    "fact": "Room for 10,000 passengers",
+    "source": "As of [d] [Mon] [yyyy] · Source: Uttarakhand Chief Minister's Office"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "Haridwar station holding area ready, 16 Dec",
+    "body": [
+     "- Capacity: 10,000 passengers",
+     "- Where: Haridwar railway station, Uttarakhand",
+     "- Announced by: Uttarakhand Chief Minister's Office, 16 Dec 2026",
+     "Not announced yet: where in the station it is, when it opens, and whether it runs only on bathing days."
+    ],
+    "source": "As of [date] · Source: Uttarakhand Chief Minister's Office (X post, 16 Dec 2026)",
+    "link": {
+     "kind": "fact-page",
+     "url": "https://x.com/ukcmo/status/2133104344321102316"
+    },
+    "reaction": {
+     "question": "Travelling for the Kumbh?",
+     "lines": [
+      [
+       "👍",
+       "I'll travel by train"
+      ],
+      [
+       "🙏",
+       "Going for the Ganga dip"
+      ],
+      [
+       "❤️",
+       "Taking elders along"
+      ],
+      [
+       "😢",
+       "Can't go this time"
+      ]
+     ]
+    }
+   },
+   "voice": "Har Har Gange. Kumbh twenty twenty-seven: a holding area is ready at Haridwar station, with room for ten thousand passengers. Send this to anyone going for the holy dip.",
+   "notes": [
+    "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
+    "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
+    "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+   ]
+  },
+  {
+   "id": "n1-te",
+   "format": "N1",
+   "edition": "TE",
+   "group": "kumbh",
+   "place": "హరిద్వార్",
+   "fact_sheet": "input/KUMBH-2026-N1-1217-HOLDING-AREA/fact-sheet.yaml",
+   "card": {
+    "greeting": "హర హర గంగే",
+    "headline": "కుంభమేళా 2027: హరిద్వార్ స్టేషన్‌లో [[హోల్డింగ్ ఏరియా]] సిద్ధం",
+    "fact": "10,000 మంది ప్రయాణికుల సామర్థ్యం",
+    "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "హరిద్వార్ స్టేషన్‌లో హోల్డింగ్ ఏరియా సిద్ధం, డిసెంబర్ 16",
+    "body": [
+     "- సామర్థ్యం: 10,000 మంది ప్రయాణికులు",
+     "- ఎక్కడ: హరిద్వార్ రైల్వే స్టేషన్ (ఉత్తరాఖండ్)",
+     "- ప్రకటన: ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం, డిసెంబర్ 16, 2026",
+     "స్టేషన్‌లో ఇది ఎక్కడ ఉంది, ఎప్పటి నుంచి తెరుస్తారు, స్నాన దినాల్లో మాత్రమేనా అనేది ఇంకా ప్రకటించలేదు."
+    ],
+    "source": "[తేదీ] నాటికి సమాచారం · మూలం: ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం (X పోస్ట్, డిసెంబర్ 16, 2026)",
+    "link": {
+     "kind": "fact-page",
+     "url": "https://x.com/ukcmo/status/2133104344321102316"
+    },
+    "reaction": {
+     "question": "కుంభమేళా యాత్రలో మీరు ఏం చేస్తారు?",
+     "lines": [
+      [
+       "👍",
+       "రైలులో హరిద్వార్ చేరుకుంటాం"
+      ],
+      [
+       "🙏",
+       "గంగలో స్నానం చేస్తాం"
+      ],
+      [
+       "❤️",
+       "పెద్దవాళ్లను వెంట తీసుకెళ్తాం"
+      ],
+      [
+       "😢",
+       "ఈసారి వెళ్లలేం"
+      ]
+     ]
+    }
+   },
+   "voice": "హర హర గంగే. కుంభమేళా రెండు వేల ఇరవై ఏడు: హరిద్వార్ స్టేషన్‌లో హోల్డింగ్ ఏరియా సిద్ధం. పది వేల మంది ప్రయాణికుల సామర్థ్యం. స్నానానికి వెళ్తున్న వారికి ఇది అందించండి.",
+   "notes": [
+    "HOLD: the @ukcmo post was read through a mirror; a person opens it on x.com, confirms 10,000 and 16 Dec, then sets read_on/as_of.",
+    "Opening date, location in the station and snan-day-only use are not announced: printed as the 'not announced yet' line, never guessed.",
+    "New glossary rows (native check): holding area (होल्डिंग एरिया / holding area / హోల్డింగ్ ఏరియా), Uttarakhand CMO (मुख्यमंत्री कार्यालय, उत्तराखंड / Mukhyamantri karyalay, Uttarakhand / ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం).",
+    "Photo: needs a licensed photo of Haridwar station (I1 library); renders without one."
+   ]
+  }
+ ]
+}
