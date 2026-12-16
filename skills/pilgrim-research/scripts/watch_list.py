@@ -31,6 +31,14 @@ FILES = {
     "shirdi-nashik": "channel-5-shirdi-nashik.csv",
 }
 FEEDS = ("RSS/Atom feed", "Google News RSS")
+# Default relevance filter per channel (title match, case-insensitive). --match overrides; --match "" keeps all.
+KEYWORDS = {
+    "kumbh": r"kumbh|कुंभ|कुम्भ|haridwar|हरिद्वार|har ki pauri|हरकी पैड़ी|snan|स्नान|simhastha|सिंहस्थ|nashik|नाशिक|trimbak|त्र्यंबक|ujjain|उज्जैन|mela|मेला|ganga|गंगा",
+    "kashi-ayodhya-prayagraj": r"kashi|काशी|varanasi|वाराणसी|vishwanath|विश्वनाथ|ayodhya|अयोध्या|ram mandir|राम मंदिर|prayagraj|प्रयागराज|magh mela|माघ मेला|sangam|संगम",
+    "braj-khatu-shyam": r"vrindavan|वृंदावन|banke bihari|बांके बिहारी|mathura|मथुरा|barsana|बरसाना|govardhan|गोवर्धन|khatu|खाटू|shyam|श्याम",
+    "mahakal-jyotirlingas": r"mahakal|महाकाल|ujjain|उज्जैन|omkareshwar|ओंकारेश्वर|somnath|सोमनाथ|jyotirling|ज्योतिर्लिंग",
+    "shirdi-nashik": r"shirdi|शिर्डी|sai|साई|nashik|नाशिक|trimbak|त्र्यंबक|shani shingnapur|शनि शिंगणापूर|simhastha|सिंहस्थ",
+}
 
 
 def rows(group, include_shared=True):
@@ -91,6 +99,7 @@ def main():
     ap.add_argument("--hours", type=float, default=36)
     ap.add_argument("--out")
     ap.add_argument("--no-shared", action="store_true")
+    ap.add_argument("--match", help="title regex (default: the channel's keywords; '' = keep all)")
     a = ap.parse_args()
     rs = sorted(rows(a.group, not a.no_shared), key=lambda r: (tier(r), r.get("Access method", ""), r["ID"]))
     print(f"# Watch list: {a.group} ({len(rs)} sources; tier 1 = publish, 2 = speed, 3 = signal)")
@@ -105,12 +114,15 @@ def main():
     os.makedirs(raw, exist_ok=True)
     cutoff = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=a.hours)
     cands, failures = [], []
+    pat = KEYWORDS[a.group] if a.match is None else a.match
     for r in rs:
         if r.get("Access method") not in FEEDS or not r.get("Feed URL") or r.get("Status") != "verified":
             continue
         try:
             for it in fetch_feed(r["Feed URL"], raw, r["ID"]):
                 w = it.pop("_when")
+                if pat and not re.search(pat, it["title"], re.I):
+                    continue
                 if w and w.tzinfo and w >= cutoff:
                     cands.append({"source_id": r["ID"], "source": r["Source"], "tier": tier(r), **it})
         except Exception as e:

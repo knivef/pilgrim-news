@@ -69,13 +69,22 @@ def load_anchors():
 
 
 def anchor_city(anchors, group, date):
-    """(city id, city dict, season dict or None) for the channel on the date (D59-PIL)."""
+    """(city id, city dict, season row or None) for the channel on the date (D59-PIL, E7 4.11).
+    Rows cover from..to inclusive; pending_official rows are skipped; the shorter row wins an overlap."""
     ch = anchors["channels"].get(group)
     if not ch:
         raise SystemExit(f"anchor-cities.yaml has no channel {group!r}")
+    hits = []
     for s in ch.get("seasons") or []:
-        if (s.get("from") is None or s["from"] <= date) and (s.get("until") is None or date <= s["until"]):
-            return s["city"], anchors["cities"][s["city"]], s
+        lo, hi = s.get("from"), s.get("to", s.get("until"))
+        if s.get("status") == "pending_official":
+            continue
+        if (lo is None or lo <= date) and (hi is None or date <= hi):
+            span = (dt.date.fromisoformat(hi or "9999-12-31") - dt.date.fromisoformat(lo or "0001-01-01")).days
+            hits.append((span, s))
+    if hits:
+        s = min(hits, key=lambda t: t[0])[1]
+        return s["city"], anchors["cities"][s["city"]], s
     return ch["default"], anchors["cities"][ch["default"]], None
 
 
@@ -425,6 +434,11 @@ def build(group, date, published=None, as_of=None):
     else:
         holes.append("almanac.cross_check")
 
+    if season and season.get("status") != "confirmed":
+        holes.append("almanac.season.status")
+        notes.append(f"Anchor city {city_id} from season row {season.get('id')} ({season.get('status')}"
+                     f"{', ' + season['estimate'] if season.get('estimate') else ''}): the desk confirms the "
+                     "switch 14 days ahead against the event's owner (E7 4.11).")
     code = g["code"]
     sid = f"{code}-{date[:4]}-P1-{date[5:7]}{date[8:10]}"
     sources = []
@@ -439,7 +453,8 @@ def build(group, date, published=None, as_of=None):
                     "evidence": "computed", "read_on": None})
     almanac = {
         "date": date, "group": group, "place": city_id, "place_glossary": city["glossary_id"],
-        "season": (season or {}).get("event"),
+        "season": ({k: season.get(k) for k in ("id", "event", "mark", "status", "estimate", "source") if season.get(k)}
+                   if season else None),
         "observance": ({k: obs[k] for k in ("date", "name", "raw", "deity", "list", "owner", "owner_short", "link")}
                        if obs else None),
         "weekday_line": {"weekday": weekday,

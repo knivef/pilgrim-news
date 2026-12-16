@@ -112,6 +112,7 @@ almanac:
   group: kumbh
   place: haridwar            # anchor city from references/anchor-cities.yaml (D59-PIL)
   place_glossary: haridwar
+  season: null               # or the anchor-cities.yaml row {id, event, mark, status, estimate, source}; not confirmed = a hole
   observance:                # null on a day no temple list names -> weekday + deity line (D53 Q2)
     date: "2026-12-21"
     name: pradosh_vrat       # glossary id when the profile's name_map has it; else the raw string

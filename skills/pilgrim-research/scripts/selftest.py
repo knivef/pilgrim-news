@@ -50,6 +50,14 @@ A = P.load_anchors()
 check("anchor kumbh 2027-04-20 = haridwar", P.anchor_city(A, "kumbh", "2027-04-20")[0] == "haridwar")
 check("anchor kumbh 2027-04-21 = nashik", P.anchor_city(A, "kumbh", "2027-04-21")[0] == "nashik")
 check("anchor braj default = vrindavan", P.anchor_city(A, "braj-khatu-shyam", "2026-12-21")[0] == "vrindavan")
+check("anchor K3 pending_official skipped: kumbh 2028-03-28 = nashik (K2 holds)",
+      P.anchor_city(A, "kumbh", "2028-03-28")[0] == "nashik")
+check("anchor shorter row wins: braj 2027-03-18 = khatu (B3)", P.anchor_city(A, "braj-khatu-shyam", "2027-03-18")[2]["id"] == "B3")
+check("anchor shirdi S1 2027-08-02 = nashik", P.anchor_city(A, "shirdi-nashik", "2027-08-02")[0] == "nashik")
+check("anchor kashi A1 2027-01-20 = prayagraj", P.anchor_city(A, "kashi-ayodhya-prayagraj", "2027-01-20")[0] == "prayagraj")
+check("7 tithi-derived rows carry the estimate flag",
+      sum(1 for c in A["channels"].values() for r in c["seasons"] if r.get("estimate")) == 7)
+check("no Somnath row (PM ruling)", "somnath" not in A["cities"])
 cfg = P.load_channels()
 check("every channel has an anchor entry", set(cfg["groups"]) <= set(A["channels"]))
 
