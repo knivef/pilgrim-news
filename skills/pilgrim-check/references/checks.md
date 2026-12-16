@@ -19,7 +19,8 @@ All numbers live in `scripts/pilgrim_rules.py`; change them there.
 | `emoji` | more than 2 emoji outside the block; 👇 outside the prompt; ➡️, 😂, 😮 anywhere | | E7 3.2, 3.4 |
 | `channel-mark` | no mark, or not the channel name in the edition's script | (HOLD if listed in `known_gaps` on a sample) | E4 3, E7 4.4, 6.2, D53-PIL |
 | `sample-mark` | not approved and the card has no SAMPLE watermark; approved without approval.by/at, on an unchecked or `sample: true` sheet, or still watermarked | HOLD: every sample or draft | D15, brief |
-| `native-reader` | reader rejected | HOLD: HI/HR/TE without an approval | D12, D23, brief |
+| `operator-approval` | | HOLD: EN or HI without `operator_approval` {name, at} | D23 |
+| `native-reader` | HR/TE reader rejected; a Hindi reader rejected HI | HOLD: HR or TE without an approval (HI never waits for a reader) | D10, D12f, D23 |
 | `card-image` | | HOLD: card not rendered / file missing | D2, Prismcast |
 | `voice` | | WARN: no voice script (not on P1 plain days, D53) | D9, D19, D53 |
 | `beatpack-lint` | beatpack's `lint.md` in the bundle folder reports errors | | beatpack post-composer |

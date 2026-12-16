@@ -4,7 +4,7 @@
 
 | Edition | Verdict | FAIL | HOLD | WARN |
 |---|---|---|---|---|
-| EN | **HOLD** | 0 | 6 | 0 |
+| EN | **HOLD** | 0 | 7 | 0 |
 | HI | **HOLD** | 0 | 7 | 0 |
 | HR | **HOLD** | 0 | 7 | 0 |
 | TE | **HOLD** | 0 | 7 | 0 |
@@ -19,6 +19,7 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `placeholders` fact sheet as_of is null: the as-of date prints as a placeholder
 - HOLD `channel-mark` no channel mark on the card; it must read 'Kumbh 2027–28 · English' (E7 4.4, D53-PIL)  [known gap: card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim]
 - HOLD `sample-mark` status sample: SAMPLE, not for publication until the channel is approved
+- HOLD `operator-approval` English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - PASS `caps` card 39/40 words (3 · 10 · 5 · 12 · 9)
 - PASS `caps` card 159/190 code points, no spaces
 - PASS `caps` card source line 72/80 characters
@@ -48,7 +49,7 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `placeholders` fact sheet as_of is null: the as-of date prints as a placeholder
 - HOLD `channel-mark` no channel mark on the card; it must read 'कुंभ 2027–28 · हिंदी' (E7 4.4, D53-PIL)  [known gap: card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim]
 - HOLD `sample-mark` status sample: SAMPLE, not for publication until the channel is approved
-- HOLD `native-reader` Hindi (Devanagari): needs the native reader's approval before posting (native-reader-hindi.md)
+- HOLD `operator-approval` Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - PASS `caps` card 38/40 words (3 · 9 · 5 · 12 · 9)
 - PASS `caps` card 151/175 code points, no spaces
 - PASS `caps` card source line 71/75 characters

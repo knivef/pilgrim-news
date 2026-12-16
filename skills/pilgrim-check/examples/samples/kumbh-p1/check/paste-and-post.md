@@ -11,7 +11,7 @@ Do not post yet:
 - fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked
 - fact sheet as_of is null: the as-of date prints as a placeholder
 - status sample: SAMPLE, not for publication until the channel is approved
-- card not rendered yet (Prismcast whatsapp-pilgrim style)
+- English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 
 Order: Voice note first, then the card with its caption (D9).
 
@@ -42,6 +42,7 @@ Tick before sending (E7 11):
 - [ ] Times computed for this channel's city, cross-checked with a published panchang within ±2 min
 - [ ] Art carries the AI label; never Sai Baba or a temple murti
 - [ ] Posted by 7 am site time
+- [ ] The operator read and approved this edition (D23)
 - [ ] After posting: note the time and the post link for the log
 
 ## कुंभ 2027–28 · हिंदी: HOLD
@@ -50,7 +51,7 @@ Do not post yet:
 - fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked
 - fact sheet as_of is null: the as-of date prints as a placeholder
 - status sample: SAMPLE, not for publication until the channel is approved
-- Hindi (Devanagari): needs the native reader's approval before posting (native-reader-hindi.md)
+- Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 
 Order: Voice note first, then the card with its caption (D9).
 
@@ -81,7 +82,7 @@ Tick before sending (E7 11):
 - [ ] Times computed for this channel's city, cross-checked with a published panchang within ±2 min
 - [ ] Art carries the AI label; never Sai Baba or a temple murti
 - [ ] Posted by 7 am site time
-- [ ] The hindi reader approved this edition
+- [ ] The operator read and approved this edition (D23)
 - [ ] After posting: note the time and the post link for the log
 
 ## Kumbh 2027–28 · Hindi (Roman): HOLD

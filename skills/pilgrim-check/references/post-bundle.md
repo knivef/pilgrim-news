@@ -37,7 +37,8 @@ fact sheet = `posts[].fact_sheet` (looked up beside `out/` and in its parent). O
    "card_image": "cards/f1-en.png",
    "caption": "...as typed...",
    "voice": "...",
-   "native_reader": {"name": "...", "decision": "approved", "at": "2027-03-01"}   // HI/HR/TE
+   "operator_approval": {"name": "...", "at": "2027-03-01"},                    // EN, HI (D23)
+   "native_reader": {"name": "...", "decision": "approved", "at": "2027-03-01"}   // HR, TE (optional on HI)
   }
  }
 }
@@ -50,5 +51,6 @@ Paths resolve against the bundle's folder, then the repo root. YAML works too (`
 ## Native reader decision
 
 `approved` or `approved-with-changes` (with `name` and `at`) passes; `rejected` fails; missing holds.
-One Hindi reader approves HI and HR in one pass (D12f). Record each before → after pair from
+Required on HR and TE (D10, D23). EN and HI need only `operator_approval`; where a Hindi reader exists they
+approve HI and HR in one pass (D12f), but HI never waits for them (a rejection of HI still fails). Record each before → after pair from
 `check/native-reader-*.md` in the compose bundle too, so the change reaches the next run.

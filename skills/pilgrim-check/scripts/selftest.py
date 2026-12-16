@@ -75,7 +75,10 @@ def main():
     ok(n == 20, f"20 sample editions checked (got {n})")
     E = run(F1)["hi"]
     ok("HOLD" in levels(E, "placeholders"), "F1 HI shows its known placeholders")
-    ok("HOLD" in levels(E, "native-reader"), "F1 HI waits for the native reader")
+    ok(not levels(E, "native-reader"), "F1 HI does not wait for a native reader (D23)")
+    ok("HOLD" in levels(E, "operator-approval"), "F1 HI waits for the operator's approval")
+    ok("HOLD" in levels(run(F1)["hr"], "native-reader"), "F1 HR waits for the native reader")
+    ok("HOLD" in levels(run(F1)["te"], "native-reader"), "F1 TE waits for the native reader")
     ok("PASS" not in levels(run(F1)["en"], "native-reader") and not levels(run(F1)["en"], "native-reader"),
        "EN needs no native reader")
     ok("HOLD" in levels(E, "channel-mark"), "F1 channel mark missing is a known gap (HOLD) on the sample")
@@ -163,6 +166,13 @@ def main():
         E = mutate(F1, tmp, "appr-nr", lambda b: b["editions"]["hr"].update(
             native_reader={"name": "H. Reader", "decision": "approved", "at": "2026-12-17"}))["hr"]
         ok(levels(E, "native-reader") == {"PASS"}, "a native reader's approval PASSes")
+        E = mutate(F1, tmp, "op-hi", lambda b: b["editions"]["hi"].update(
+            operator_approval={"name": "Desk", "at": "2026-12-17"}))["hi"]
+        ok(levels(E, "operator-approval") == {"PASS"} and not levels(E, "native-reader"),
+           "HI with the operator's approval needs nothing from a reader")
+        E = mutate(F1, tmp, "rej-hi", lambda b: b["editions"]["hi"].update(
+            native_reader={"name": "H. Reader", "decision": "rejected", "at": "2026-12-17", "note": "spelling"}))["hi"]
+        ok("FAIL" in levels(E, "native-reader"), "a Hindi reader's rejection of HI still FAILs")
 
         # 3. a fully approved, checked post is READY
         def approve_fs(fs):
@@ -177,6 +187,7 @@ def main():
             b["approval"] = {"by": "user", "at": "2027-03-01"}
             ed = b["editions"]["en"]
             ed["watermark"] = ""
+            ed["operator_approval"] = {"name": "Desk", "at": "2027-03-05"}
             ed["card_image"] = os.path.join(R.find_repo_root(HERE), "bulletins", "cards", "f1-en.png")
             b["editions"] = {"en": ed}
         E = mutate(P1, tmp, "ready", approve, approve_fs)["en"]

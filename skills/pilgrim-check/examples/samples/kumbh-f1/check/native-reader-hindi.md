@@ -1,4 +1,4 @@
-# Native reader checklist: Hindi (HI Devanagari + HR Roman, one pass: D12f)
+# Native reader checklist: Hindi (HR Roman required; HI Devanagari in the same pass, optional: D12f, D23)
 
 Post: KUMBH-2027-AMRIT-01 · F1 Alert card · channel 1
 
@@ -14,7 +14,7 @@ the fact sheet below (the person posting re-checks them at the tier-1 source).
 | 2027-03-08 | Monday | fact |
 | 2027-04-14 | Wednesday | fact |
 
-## HI · Hindi (Devanagari)
+## HI · Hindi (Devanagari) (optional: the operator approves HI; it does not wait for you)
 
 Card:
 ```

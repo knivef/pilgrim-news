@@ -4,7 +4,7 @@
 
 | Edition | Verdict | FAIL | HOLD | WARN |
 |---|---|---|---|---|
-| EN | **HOLD** | 0 | 7 | 2 |
+| EN | **HOLD** | 0 | 8 | 2 |
 | HI | **HOLD** | 0 | 8 | 2 |
 | HR | **HOLD** | 0 | 8 | 3 |
 | TE | **HOLD** | 0 | 8 | 3 |
@@ -19,6 +19,7 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `placeholders` 4 placeholder(s) to fill from tier 1: [Mon], [d], [date], [yyyy]
 - HOLD `placeholders` fact sheet as_of is null: the as-of date prints as a placeholder
 - HOLD `sample-mark` status sample: SAMPLE, not for publication until the channel is approved
+- HOLD `operator-approval` English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caps` card source line 81/80 characters (may wrap, never trimmed: E5/E6)
 - WARN `caption` line 1 carries no date (W5/W6: place + date + key fact)
@@ -51,7 +52,7 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `placeholders` 4 placeholder(s) to fill from tier 1: [तारीख], [दिन], [महीना], [वर्ष]
 - HOLD `placeholders` fact sheet as_of is null: the as-of date prints as a placeholder
 - HOLD `sample-mark` status sample: SAMPLE, not for publication until the channel is approved
-- HOLD `native-reader` Hindi (Devanagari): needs the native reader's approval before posting (native-reader-hindi.md)
+- HOLD `operator-approval` Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caps` card source line 81/75 characters (may wrap, never trimmed: E5/E6)
 - WARN `caption` line 1 carries no date (W5/W6: place + date + key fact)

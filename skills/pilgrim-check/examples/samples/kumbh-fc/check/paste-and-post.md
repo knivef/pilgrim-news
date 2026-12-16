@@ -38,6 +38,7 @@ Tick before sending (E7 11):
 - [ ] Source line and link sit above the reaction block (or there is none); link on its own line, no shortener
 - [ ] Accent only on the right fact
 - [ ] No 🙏, no poll today
+- [ ] The operator read and approved this edition (D23)
 - [ ] After posting: note the time and the post link for the log
 
 ## कुंभ 2027–28 · हिंदी: HOLD
@@ -73,7 +74,7 @@ Tick before sending (E7 11):
 - [ ] Source line and link sit above the reaction block (or there is none); link on its own line, no shortener
 - [ ] Accent only on the right fact
 - [ ] No 🙏, no poll today
-- [ ] The hindi reader approved this edition
+- [ ] The operator read and approved this edition (D23)
 - [ ] After posting: note the time and the post link for the log
 
 ## Kumbh 2027–28 · Hindi (Roman): HOLD

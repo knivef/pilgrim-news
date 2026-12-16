@@ -104,6 +104,11 @@
      "msg": "status sample: SAMPLE, not for publication until the channel is approved"
     },
     {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
      "check": "card-image",
      "level": "PASS",
      "msg": "card image ../../../../../bulletins/cards/f3-en.png"
@@ -204,9 +209,9 @@
      "msg": "status sample: SAMPLE, not for publication until the channel is approved"
     },
     {
-     "check": "native-reader",
+     "check": "operator-approval",
      "level": "HOLD",
-     "msg": "Hindi (Devanagari): needs the native reader's approval before posting (native-reader-hindi.md)"
+     "msg": "Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
     },
     {
      "check": "card-image",
