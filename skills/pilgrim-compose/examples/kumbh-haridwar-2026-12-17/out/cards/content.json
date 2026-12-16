@@ -1,0 +1,189 @@
+{
+ "shared": {
+  "style": "whatsapp-pilgrim",
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr_stamp": "SAMPLE"
+ },
+ "slides": [
+  {
+   "greeting": "हर हर गंगे",
+   "headline": "पंचांग · हरिद्वार · ((17 दिसंबर 2026)), गुरुवार",
+   "occasion": "गुरुवार · भगवान विष्णु का दिन",
+   "table": [
+    [
+     "तिथि",
+     "शुक्ल अष्टमी, रात 11:26 तक"
+    ],
+    [
+     "नक्षत्र",
+     "पूर्व भाद्रपद"
+    ],
+    [
+     "सूर्योदय · सूर्यास्त",
+     "सुबह 7:07 · शाम 5:20"
+    ],
+    [
+     "राहुकाल",
+     "दोपहर 1:30–2:47"
+    ],
+    [
+     "अभिजित मुहूर्त",
+     "सुबह 11:53 – दोपहर 12:34"
+    ]
+   ],
+   "source": "समय: गणना (हरिद्वार)",
+   "art_note": "AI चित्र",
+   "channel": "कुंभ 2027–28 · हिंदी",
+   "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "id": "p1-hi",
+   "format": "P1",
+   "lang": "hi"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Panchang · Haridwar · ((17 December 2026)), Guruvar",
+   "occasion": "Guruvar · Bhagwan Vishnu ka din",
+   "table": [
+    [
+     "Tithi",
+     "Shukla Ashtami, raat 11:26 tak"
+    ],
+    [
+     "Nakshatra",
+     "Purva Bhadrapada"
+    ],
+    [
+     "Suryoday · Suryast",
+     "subah 7:07 · shaam 5:20"
+    ],
+    [
+     "Rahukaal",
+     "dopahar 1:30–2:47"
+    ],
+    [
+     "Abhijit muhurat",
+     "subah 11:53 – dopahar 12:34"
+    ]
+   ],
+   "source": "Samay: ganana (Haridwar)",
+   "art_note": "AI chitra",
+   "channel": "Kumbh 2027–28 · Hindi (Roman)",
+   "share": "Jo snan ko ja rahe hain, un tak pahunchayein",
+   "id": "p1-hr",
+   "format": "P1",
+   "lang": "hr"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Panchang · Haridwar · Thu ((17 Dec 2026))",
+   "occasion": "Thursday · Lord Vishnu's day",
+   "table": [
+    [
+     "Tithi",
+     "Shukla Ashtami till 11:26 pm"
+    ],
+    [
+     "Nakshatra",
+     "Purva Bhadrapada"
+    ],
+    [
+     "Sunrise · Sunset",
+     "7:07 am · 5:20 pm"
+    ],
+    [
+     "Rahu Kaal",
+     "1:30–2:47 pm"
+    ],
+    [
+     "Abhijit Muhurta",
+     "11:53 am – 12:34 pm"
+    ]
+   ],
+   "source": "Times: computed, Haridwar",
+   "art_note": "AI image",
+   "channel": "Kumbh 2027–28 · English",
+   "share": "Send this to anyone going for the holy dip.",
+   "id": "p1-en",
+   "format": "P1",
+   "lang": "en"
+  },
+  {
+   "greeting": "హర హర గంగే",
+   "headline": "పంచాంగం · హరిద్వార్ · ((డిసెంబర్ 17, 2026)), గురువారం",
+   "occasion": "గురువారం · విష్ణువుకు ప్రీతికరమైన రోజు",
+   "table": [
+    [
+     "తిథి",
+     "శుద్ధ అష్టమి, రాత్రి 11:26 వరకు"
+    ],
+    [
+     "నక్షత్రం",
+     "పూర్వాభాద్ర"
+    ],
+    [
+     "సూర్యోదయం · సూర్యాస్తమయం",
+     "7:07 · 5:20"
+    ],
+    [
+     "రాహుకాలం",
+     "మధ్యాహ్నం 1:30–2:47"
+    ],
+    [
+     "అభిజిత్ ముహూర్తం",
+     "ఉదయం 11:53 – మధ్యాహ్నం 12:34"
+    ]
+   ],
+   "source": "సమయాలు: గణన (హరిద్వార్)",
+   "art_note": "AI చిత్రం",
+   "channel": "కుంభమేళా 2027–28 · తెలుగు",
+   "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "id": "p1-te",
+   "format": "P1",
+   "lang": "te"
+  },
+  {
+   "greeting": "हर हर गंगे",
+   "headline": "कुंभ 2027: हरिद्वार स्टेशन पर [[होल्डिंग एरिया]] तैयार",
+   "fact": "10,000 यात्रियों की क्षमता",
+   "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: मुख्यमंत्री कार्यालय, उत्तराखंड",
+   "channel": "कुंभ 2027–28 · हिंदी",
+   "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "id": "n1-hi",
+   "format": "N1",
+   "lang": "hi"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Kumbh 2027: Haridwar station par [[holding area]] taiyar",
+   "fact": "10,000 yatriyon ki kshamta",
+   "source": "[din] [maheena] [varsh] tak ki jankari · Srot: Mukhyamantri karyalay, Uttarakhand",
+   "channel": "Kumbh 2027–28 · Hindi (Roman)",
+   "share": "Jo snan ko ja rahe hain, un tak pahunchayein",
+   "id": "n1-hr",
+   "format": "N1",
+   "lang": "hr"
+  },
+  {
+   "greeting": "Har Har Gange",
+   "headline": "Kumbh 2027: [[holding area]] ready at Haridwar station",
+   "fact": "Room for 10,000 passengers",
+   "source": "As of [d] [Mon] [yyyy] · Source: Uttarakhand Chief Minister's Office",
+   "channel": "Kumbh 2027–28 · English",
+   "share": "Send this to anyone going for the holy dip.",
+   "id": "n1-en",
+   "format": "N1",
+   "lang": "en"
+  },
+  {
+   "greeting": "హర హర గంగే",
+   "headline": "కుంభమేళా 2027: హరిద్వార్ స్టేషన్‌లో [[హోల్డింగ్ ఏరియా]] సిద్ధం",
+   "fact": "10,000 మంది ప్రయాణికుల సామర్థ్యం",
+   "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తరాఖండ్ ముఖ్యమంత్రి కార్యాలయం",
+   "channel": "కుంభమేళా 2027–28 · తెలుగు",
+   "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "id": "n1-te",
+   "format": "N1",
+   "lang": "te"
+  }
+ ]
+}
