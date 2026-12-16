@@ -10,7 +10,7 @@ All numbers live in `scripts/pilgrim_rules.py`; change them there.
 | `no-today` | आज / today / aaj / ఈరోజు on the card | | E7 4.4, E6 |
 | `caption` | no caption; line 1 not bold | WARN: line 1 long, or no date in it | W5/W6, E4 8.4 |
 | `source-line` | no card source line; no caption `> ` source line; press-based date without the press marker (as reported by / के अनुसार / ke anusar / ప్రకారం) on both | HOLD: a press-only or signal-only source | E4 8.3, E6 R2, E7 4.6, 5.4 |
-| `link` | the fact sheet has a link but the caption has no link line, or it has no full https link; a shortener anywhere | WARN: link domain differs from the fact sheet; extra text on the link line | W10, E7 11 |
+| `link` | the fact sheet has a link but the caption has no link line (except a weekday-line P1, `almanac.observance` null: no hook, no link, E7 4.10, PS4), or it has no full https link; a shortener anywhere | WARN: link domain differs from the fact sheet; extra text on the link line | W10, E7 11 |
 | `dates` | a printed date (card or caption, any script, day-first or month-first) not in the fact sheet; a date resting on a non-tier-1 source; a weekday that doesn't match its date; FC's large fact line not the right date, or showing the wrong one | | Brief rule "never invent a date"; tiers in README; E5 2.1 |
 | `fact-gate` | | HOLD: `check.status` not `checked`; a tier-1 source nobody has read (`read_on` null) | D46, fact-sheet.md 3 |
 | `placeholders` | | HOLD: `[...]` holes in card, caption or voice; `as_of` null | E4 8.1, fact-sheet.md 4 |

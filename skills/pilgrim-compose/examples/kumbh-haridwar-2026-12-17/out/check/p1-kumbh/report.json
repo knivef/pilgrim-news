@@ -1,0 +1,474 @@
+{
+ "bundle": "P1-kumbh",
+ "format": "P1",
+ "channel": 1,
+ "status": "sample",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-ps4/sources/do-not-use.md",
+ "editions": {
+  "en": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 50/52 words (3 · 6 · 4 · 6 · 3 · 6 · 4 · 6 · 3 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 250/285 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 25/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 374/480 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 126/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 502/640 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "P1 weekday-line day, no hook: no link line (E7 4.10)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "17 Dec 2026 = 2026-12-17 (calendar)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday Thu matches"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday Thu matches"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kumbh 2027–28 · English'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hi": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 50/52 words (3 · 6 · 5 · 6 · 3 · 6 · 3 · 6 · 3 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 248/275 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 20/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 256/480 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 143/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 401/640 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "P1 weekday-line day, no hook: no link line (E7 4.10)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "17 Dec 2026 = 2026-12-17 (calendar)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday गुरुवार matches"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'कुंभ 2027–28 · हिंदी'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hr": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 50/52 words (3 · 6 · 5 · 6 · 3 · 6 · 3 · 6 · 3 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 285/325 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 24/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 294/510 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 165/170 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 461/680 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "P1 weekday-line day, no hook: no link line (E7 4.10)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "17 Dec 2026 = 2026-12-17 (calendar)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday Guruvar matches"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kumbh 2027–28 · Hindi (Roman)'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Hindi (Roman script): needs the native reader's approval before posting (native-reader-hindi.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "te": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 42/43 words (3 · 6 · 4 · 6 · 2 · 4 · 3 · 6 · 3 · 5)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 287/310 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 23/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 286/550 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 146/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 434/710 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "P1 weekday-line day, no hook: no link line (E7 4.10)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "17 Dec 2026 = 2026-12-17 (calendar)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday గురువారం matches"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'కుంభమేళా 2027–28 · తెలుగు'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Telugu: needs the native reader's approval before posting (native-reader-telugu.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  }
+ }
+}

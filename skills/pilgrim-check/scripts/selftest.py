@@ -205,6 +205,40 @@ def main():
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
+    # 4b. PS4: every pilgrim-compose worked example checks with no FAIL (P1, N1, F1, F3, FC)
+    comp = os.path.join(SKILL, "..", "pilgrim-compose", "examples")
+    seen = set()
+    tmp = tempfile.mkdtemp()
+    try:
+        for ex in sorted(os.listdir(comp)):
+            src = os.path.join(comp, ex, "out")
+            if not os.path.exists(os.path.join(src, "bundle.json")):
+                continue
+            # work on a copy so the committed check/ outputs are not rewritten by the selftest
+            d = os.path.join(tmp, ex)
+            shutil.copytree(os.path.join(comp, ex), d)
+            for b, eds in C.run(os.path.join(d, "out"), quiet=True):
+                seen.add(b["_format"])
+                bad = [f"{E.code}:{r['check']}" for E in eds for r in E.results if r["level"] == "FAIL"]
+                ok(not bad, f"compose example {ex} {b['_format']}: no FAIL" + (f" {bad}" if bad else ""))
+        ok({"P1", "N1", "F1", "F3", "FC"} <= seen, "compose examples cover P1, N1, F1, F3, FC")
+        # weekday-line P1 (no hook): no link line is right (E7 4.10); a festival P1 without its link still FAILs
+        (b, eds), = [x for x in C.run(os.path.join(tmp, "kumbh-haridwar-2026-12-17", "out"), quiet=True)
+                     if x[0]["_format"] == "P1"]
+        ok(all("FAIL" not in levels(E, "link") for E in eds), "weekday P1 without a link passes (E7 4.10)")
+        d = os.path.join(tmp, "haridwar-2027-03-06", "out")
+        for f in os.listdir(os.path.join(d, "paste")):
+            if f.startswith("p1-") and f.endswith(".caption.txt"):
+                pth = os.path.join(d, "paste", f)
+                txt = open(pth, encoding="utf-8").read()
+                open(pth, "w", encoding="utf-8").write(
+                    "\n".join(ln for ln in txt.split("\n") if "haridwarkumbh.uk.gov.in" not in ln))
+        (b, eds), = [x for x in C.run(d, quiet=True) if x[0]["_format"] == "P1"]
+        ok(all("FAIL" in levels(E, "link") for E in eds), "festival P1 without its link still FAILs")
+        ok("పూర్తి సమాచారం:" in R.LINK_LABELS["te"], "TE read-more label of pilgrim-compose accepted")
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
     # 5. date reader and never-link list
     ok(C.extract_dates("మార్చి 6, 8, ఏప్రిల్ 14, 2027")[:2] == [(6, 3, None), (8, 3, None)], "Telugu month-first list")
     ok(C.extract_dates("మార్చి 6, 8, ఏప్రిల్ 14, 2027")[-1] == (14, 4, 2027), "Telugu date with year")

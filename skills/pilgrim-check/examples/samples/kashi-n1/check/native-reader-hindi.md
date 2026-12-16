@@ -23,7 +23,7 @@ Card:
 ```
 [काशी–अयोध्या–प्रयागराज · हिंदी]
 हर हर महादेव
-माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से
+माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर
 13 जनवरी – 8 मार्च
 [दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला के अनुसार
 यात्रा की योजना बना रहे अपनों को भेजें
@@ -31,10 +31,10 @@ Card:
 
 Caption:
 ```
-🚆 *माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से*
+🚆 *माघ मेला: 13 जनवरी से प्रयागराज एक्सप्रेस सूबेदारगंज पर*
 - 12417 प्रयागराज–नई दिल्ली: 14 जनवरी–8 मार्च 2027, सूबेदारगंज से रात 10:15 बजे
 - 12418 नई दिल्ली–प्रयागराज: 13 जनवरी–7 मार्च 2027, सूबेदारगंज तक सुबह 6:55 बजे
-मेले के लिए 72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।
+72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।
 > [तारीख] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला (4 दिसंबर 2026) के अनुसार
 आधिकारिक साइट: https://ncr.indianrailways.gov.in
 यात्रा की योजना बना रहे अपनों को भेजें
@@ -77,7 +77,7 @@ Card:
 ```
 [Kashi–Ayodhya–Prayagraj · Hindi (Roman)]
 Har Har Mahadev
-Magh Mela: Prayagraj Express Subedarganj se
+Magh Mela: 13 January se Prayagraj Express Subedarganj par
 13 January – 8 March
 [din] [maheena] [varsh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala ke anusar
 Yatra ki yojna bana rahe apnon ko bhejein
@@ -85,10 +85,10 @@ Yatra ki yojna bana rahe apnon ko bhejein
 
 Caption:
 ```
-🚆 *Magh Mela: Prayagraj Express Subedarganj se*
+🚆 *Magh Mela: 13 January se Prayagraj Express Subedarganj par*
 - 12417 Prayagraj–Nai Dilli: 14 January–8 March 2027, Subedarganj se raat 10:15 baje
 - 12418 Nai Dilli–Prayagraj: 13 January–7 March 2027, Subedarganj tak subah 6:55 baje
-Mele ke liye 72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin.
+72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin.
 > [tareekh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala (4 December 2026) ke anusar
 Aadhikarik site: https://ncr.indianrailways.gov.in
 Yatra ki yojna bana rahe apnon ko bhejein

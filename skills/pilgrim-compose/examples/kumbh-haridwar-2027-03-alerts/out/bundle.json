@@ -285,6 +285,7 @@
    "group": "kumbh",
    "place": "हरिद्वार",
    "fact_sheet": "input/KUMBH-2027-AMRIT-01-FIX.yaml",
+   "correction_of_sheet": "input/KUMBH-2027-AMRIT-01.yaml",
    "card": {
     "greeting": "सुधार",
     "headline": "हरिद्वार: तीसरा अमृत स्नान 14 अप्रैल को, 14 मार्च को नहीं",
@@ -319,6 +320,7 @@
    "group": "kumbh",
    "place": "Haridwar",
    "fact_sheet": "input/KUMBH-2027-AMRIT-01-FIX.yaml",
+   "correction_of_sheet": "input/KUMBH-2027-AMRIT-01.yaml",
    "card": {
     "greeting": "Sudhar",
     "headline": "Haridwar: teesra Amrit Snan 14 April ko, 14 March ko nahin",
@@ -353,6 +355,7 @@
    "group": "kumbh",
    "place": "Haridwar",
    "fact_sheet": "input/KUMBH-2027-AMRIT-01-FIX.yaml",
+   "correction_of_sheet": "input/KUMBH-2027-AMRIT-01.yaml",
    "card": {
     "greeting": "Correction",
     "headline": "Haridwar: third Amrit Snan is 14 Apr, not 14 Mar",
@@ -387,6 +390,7 @@
    "group": "kumbh",
    "place": "హరిద్వార్",
    "fact_sheet": "input/KUMBH-2027-AMRIT-01-FIX.yaml",
+   "correction_of_sheet": "input/KUMBH-2027-AMRIT-01.yaml",
    "card": {
     "greeting": "సవరణ",
     "headline": "హరిద్వార్: మూడో అమృత స్నానం ఏప్రిల్ 14న, మార్చి 14న కాదు",

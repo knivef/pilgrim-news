@@ -3,7 +3,7 @@
  "format": "N1",
  "channel": 2,
  "status": "sample",
- "never_link_list": "/Users/kvn/Claude/pilgrim-news-skill-check/sources/do-not-use.md",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-ps4/sources/do-not-use.md",
  "editions": {
   "en": {
    "verdict": "HOLD",
@@ -11,12 +11,12 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 35/40 words (3 · 7 · 4 · 14 · 7)"
+     "msg": "card 38/40 words (3 · 10 · 4 · 14 · 7)"
     },
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 163/190 code points, no spaces"
+     "msg": "card 172/190 code points, no spaces"
     },
     {
      "check": "caps",
@@ -31,17 +31,17 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "caption body 471/480 characters as typed"
+     "msg": "caption body 476/480 characters as typed"
     },
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "reaction block 138/160 characters as typed"
+     "msg": "reaction block 126/160 characters as typed"
     },
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "whole caption 611/640 characters as typed"
+     "msg": "whole caption 604/640 characters as typed"
     },
     {
      "check": "caption",
@@ -51,7 +51,7 @@
     {
      "check": "caption",
      "level": "WARN",
-     "msg": "line 1 carries no date (W5/W6: place + date + key fact)"
+     "msg": "line 1 is 55 characters (target about 40); place and date must lead if it wraps"
     },
     {
      "check": "source-line",
@@ -166,12 +166,12 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 35/40 words (3 · 6 · 4 · 14 · 8)"
+     "msg": "card 38/40 words (3 · 9 · 4 · 14 · 8)"
     },
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 158/175 code points, no spaces"
+     "msg": "card 167/175 code points, no spaces"
     },
     {
      "check": "caps",
@@ -202,11 +202,6 @@
      "check": "caption",
      "level": "PASS",
      "msg": "line 1 bold"
-    },
-    {
-     "check": "caption",
-     "level": "WARN",
-     "msg": "line 1 carries no date (W5/W6: place + date + key fact)"
     },
     {
      "check": "source-line",
@@ -321,12 +316,12 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 35/40 words (3 · 6 · 4 · 14 · 8)"
+     "msg": "card 38/40 words (3 · 9 · 4 · 14 · 8)"
     },
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 174/190 code points, no spaces"
+     "msg": "card 186/190 code points, no spaces"
     },
     {
      "check": "caps",
@@ -341,7 +336,7 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "caption body 501/510 characters as typed"
+     "msg": "caption body 503/510 characters as typed"
     },
     {
      "check": "caps",
@@ -351,7 +346,7 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "whole caption 669/680 characters as typed"
+     "msg": "whole caption 671/680 characters as typed"
     },
     {
      "check": "caption",
@@ -361,7 +356,7 @@
     {
      "check": "caption",
      "level": "WARN",
-     "msg": "line 1 carries no date (W5/W6: place + date + key fact)"
+     "msg": "line 1 is 58 characters (target about 42); place and date must lead if it wraps"
     },
     {
      "check": "source-line",
@@ -481,12 +476,12 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 29/33 words (3 · 6 · 4 · 11 · 5)"
+     "msg": "card 31/33 words (3 · 8 · 4 · 11 · 5)"
     },
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "card 177/200 code points, no spaces"
+     "msg": "card 187/200 code points, no spaces"
     },
     {
      "check": "caps",
@@ -501,7 +496,7 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "caption body 536/550 characters as typed"
+     "msg": "caption body 548/550 characters as typed"
     },
     {
      "check": "caps",
@@ -511,7 +506,7 @@
     {
      "check": "caps",
      "level": "PASS",
-     "msg": "whole caption 697/710 characters as typed"
+     "msg": "whole caption 709/710 characters as typed"
     },
     {
      "check": "caption",
@@ -521,12 +516,7 @@
     {
      "check": "caption",
      "level": "WARN",
-     "msg": "line 1 is 55 characters (target about 45); place and date must lead if it wraps"
-    },
-    {
-     "check": "caption",
-     "level": "WARN",
-     "msg": "line 1 carries no date (W5/W6: place + date + key fact)"
+     "msg": "line 1 is 67 characters (target about 45); place and date must lead if it wraps"
     },
     {
      "check": "source-line",

@@ -1,0 +1,629 @@
+{
+ "bundle": "N1-kashi-ayodhya-prayagraj",
+ "format": "N1",
+ "channel": 2,
+ "status": "sample",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-ps4/sources/do-not-use.md",
+ "editions": {
+  "en": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 38/40 words (3 · 10 · 4 · 14 · 7)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 172/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "WARN",
+     "msg": "card source line 81/80 characters (may wrap, never trimmed: E5/E6)"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 476/480 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 126/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 604/640 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "caption",
+     "level": "WARN",
+     "msg": "line 1 is 55 characters (target about 40); place and date must lead if it wraps"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://ncr.indianrailways.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "13 Jan = 2027-01-13 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "13 Jan: nobody has read the tier-1 source yet (https://hindutone.com/news/magh-mela-2027-train-changes-prayagraj-express-subedarganj-vande-bharat-phaphamau-chunar/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Jan = 2027-01-14 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "7 Mar 2027 = 2027-03-07 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "4 Dec 2026 = 2026-12-04 (source_date)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "4 placeholder(s) to fill from tier 1: [Mon], [d], [date], [yyyy]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kashi–Ayodhya–Prayagraj · English'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hi": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 38/40 words (3 · 9 · 4 · 14 · 8)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 167/175 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "WARN",
+     "msg": "card source line 81/75 characters (may wrap, never trimmed: E5/E6)"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 461/480 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 156/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 619/640 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://ncr.indianrailways.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "13 Jan = 2027-01-13 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "13 Jan: nobody has read the tier-1 source yet (https://hindutone.com/news/magh-mela-2027-train-changes-prayagraj-express-subedarganj-vande-bharat-phaphamau-chunar/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Jan = 2027-01-14 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "7 Mar 2027 = 2027-03-07 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "4 Dec 2026 = 2026-12-04 (source_date)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "4 placeholder(s) to fill from tier 1: [तारीख], [दिन], [महीना], [वर्ष]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'काशी–अयोध्या–प्रयागराज · हिंदी'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hr": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 38/40 words (3 · 9 · 4 · 14 · 8)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 186/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "WARN",
+     "msg": "card source line 89/80 characters (may wrap, never trimmed: E5/E6)"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 503/510 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 166/170 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 671/680 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "caption",
+     "level": "WARN",
+     "msg": "line 1 is 58 characters (target about 42); place and date must lead if it wraps"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://ncr.indianrailways.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "13 Jan = 2027-01-13 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "13 Jan: nobody has read the tier-1 source yet (https://hindutone.com/news/magh-mela-2027-train-changes-prayagraj-express-subedarganj-vande-bharat-phaphamau-chunar/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Jan = 2027-01-14 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "7 Mar 2027 = 2027-03-07 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "4 Dec 2026 = 2026-12-04 (source_date)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "4 placeholder(s) to fill from tier 1: [din], [maheena], [tareekh], [varsh]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kashi–Ayodhya–Prayagraj · Hindi (Roman)'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Hindi (Roman script): needs the native reader's approval before posting (native-reader-hindi.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    },
+    {
+     "check": "voice",
+     "level": "WARN",
+     "msg": "no voice script (D9: voice note posted with the card)"
+    }
+   ]
+  },
+  "te": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 31/33 words (3 · 8 · 4 · 11 · 5)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 187/200 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "WARN",
+     "msg": "card source line 77/75 characters (may wrap, never trimmed: E5/E6)"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 548/550 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 159/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 709/710 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "caption",
+     "level": "WARN",
+     "msg": "line 1 is 67 characters (target about 45); place and date must lead if it wraps"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://ncr.indianrailways.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "13 Jan = 2027-01-13 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "13 Jan: nobody has read the tier-1 source yet (https://hindutone.com/news/magh-mela-2027-train-changes-prayagraj-express-subedarganj-vande-bharat-phaphamau-chunar/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Jan = 2027-01-14 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "7 Mar 2027 = 2027-03-07 (fact, tier 1: ncr, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "4 Dec 2026 = 2026-12-04 (source_date)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "3 placeholder(s) to fill from tier 1: [తేదీ], [నెల], [సంవత్సరం]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'కాశీ–అయోధ్య–ప్రయాగ్‌రాజ్ · తెలుగు'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Telugu: needs the native reader's approval before posting (native-reader-telugu.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  }
+ }
+}

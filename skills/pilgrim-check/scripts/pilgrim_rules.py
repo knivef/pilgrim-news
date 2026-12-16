@@ -88,7 +88,7 @@ LINK_LABELS = {
     "en": ["Official site:", "Read more:", "Full details:", "Official notice:"],
     "hi": ["आधिकारिक साइट:", "पूरी जानकारी:", "आधिकारिक सूचना:"],
     "hr": ["Aadhikarik site:", "Poori jankari:", "Aadhikarik soochna:"],
-    "te": ["అధికారిక సైట్:", "పూర్తి వివరాలు:", "అధికారిక ప్రకటన:"],
+    "te": ["అధికారిక సైట్:", "పూర్తి వివరాలు:", "పూర్తి సమాచారం:", "అధికారిక ప్రకటన:"],   # పూర్తి సమాచారం: pilgrim-compose's read-more label (PS4)
 }
 SHORTENERS = ["bit.ly", "tinyurl.com", "t.co", "goo.gl", "ow.ly", "is.gd", "cutt.ly", "rb.gy", "shorturl.at",
               "tiny.cc", "buff.ly", "rebrand.ly"]

@@ -82,15 +82,16 @@ def from_compose_out(src, path):
         g = groups.setdefault(key, {"schema": "pilgrim-post-bundle/1", "format": fmt, "channel": post.get("group"),
                                     "status": "sample" if src.get("sample", True) else src.get("status", "draft"),
                                     "approval": src.get("approval"), "editions": {}, "known_gaps": src.get("known_gaps") or []})
-        fs = post.get("fact_sheet")
-        if isinstance(fs, str) and not os.path.isabs(fs):
-            for base in (odir, os.path.dirname(odir)):
-                if os.path.exists(os.path.join(base, fs)):
-                    fs = os.path.join(base, fs)
-                    break
-        g["fact_sheet"] = fs
+        def find(ref):
+            # paths in a compose bundle are relative to its bundle.json, i.e. the out/ folder's parent
+            if isinstance(ref, str) and not os.path.isabs(ref):
+                for base in (odir, os.path.dirname(odir)):
+                    if os.path.exists(os.path.join(base, ref)):
+                        return os.path.join(base, ref)
+            return ref
+        g["fact_sheet"] = find(post.get("fact_sheet"))
         if post.get("correction_of_sheet"):
-            g["correction_of_sheet"] = post["correction_of_sheet"]
+            g["correction_of_sheet"] = find(post["correction_of_sheet"])
         pid, code = post["id"], post.get("edition", "").lower()
 
         def txt(name):
@@ -446,7 +447,11 @@ def check_edition(b, code, banned, warnlist):
         E.add("source-line", "HOLD", "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)")
     link = (fs.get("link") or {}).get("url")
     link_lines = [ln for ln in body_lines if any(ln.startswith(lb) for lb in R.LINK_LABELS[code])]
-    if link:
+    alm = fs.get("almanac") or {}
+    no_hook = fmt == "P1" and not alm.get("observance")   # weekday-line day: no temple-list hook (E7 4.5, 4.10)
+    if link and no_hook and not link_lines:
+        E.add("link", "PASS", "P1 weekday-line day, no hook: no link line (E7 4.10)")
+    elif link:
         if not link_lines:
             E.add("link", "FAIL", f"no link line ({R.LINK_LABELS[code][0]} {link}) in the caption")
         else:

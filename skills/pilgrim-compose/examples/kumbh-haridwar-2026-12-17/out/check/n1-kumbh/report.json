@@ -1,0 +1,524 @@
+{
+ "bundle": "N1-kumbh",
+ "format": "N1",
+ "channel": 1,
+ "status": "sample",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-ps4/sources/do-not-use.md",
+ "editions": {
+  "en": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 33/40 words (3 · 7 · 4 · 10 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 164/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 68/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 478/480 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 128/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 608/640 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://x.com/ukcmo/status/2133104344321102316"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "16 Dec = 2026-12-16 (fact, tier 1: uttarakhand_cmo, read-at-source)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "16 Dec: nobody has read the tier-1 source yet (https://x.com/ukcmo/status/2133104344321102316)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "4 placeholder(s) to fill from tier 1: [Mon], [d], [date], [yyyy]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kumbh 2027–28 · English'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hi": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 33/40 words (3 · 7 · 4 · 10 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 167/175 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 75/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 442/480 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 152/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 596/640 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://x.com/ukcmo/status/2133104344321102316"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "16 Dec = 2026-12-16 (fact, tier 1: uttarakhand_cmo, read-at-source)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "16 Dec: nobody has read the tier-1 source yet (https://x.com/ukcmo/status/2133104344321102316)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "4 placeholder(s) to fill from tier 1: [तारीख], [दिन], [महीना], [वर्ष]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'कुंभ 2027–28 · हिंदी'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hr": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 33/40 words (3 · 7 · 4 · 10 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 184/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "WARN",
+     "msg": "card source line 81/80 characters (may wrap, never trimmed: E5/E6)"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 478/510 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 163/170 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 643/680 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "caption",
+     "level": "WARN",
+     "msg": "line 1 is 53 characters (target about 42); place and date must lead if it wraps"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://x.com/ukcmo/status/2133104344321102316"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "16 Dec = 2026-12-16 (fact, tier 1: uttarakhand_cmo, read-at-source)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "16 Dec: nobody has read the tier-1 source yet (https://x.com/ukcmo/status/2133104344321102316)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "4 placeholder(s) to fill from tier 1: [din], [maheena], [tareekh], [varsh]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kumbh 2027–28 · Hindi (Roman)'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Hindi (Roman script): needs the native reader's approval before posting (native-reader-hindi.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    },
+    {
+     "check": "voice",
+     "level": "WARN",
+     "msg": "no voice script (D9: voice note posted with the card)"
+    }
+   ]
+  },
+  "te": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 27/33 words (3 · 7 · 4 · 8 · 5)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 185/200 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 72/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption body 508/550 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "reaction block 156/160 characters as typed"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "whole caption 666/710 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "caption",
+     "level": "WARN",
+     "msg": "line 1 is 56 characters (target about 45); place and date must lead if it wraps"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "HOLD",
+     "msg": "a source is press-only or signal-only: draft at most until tier 1 confirms (E7 5.4)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://x.com/ukcmo/status/2133104344321102316"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "16 Dec = 2026-12-16 (fact, tier 1: uttarakhand_cmo, read-at-source)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "16 Dec: nobody has read the tier-1 source yet (https://x.com/ukcmo/status/2133104344321102316)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "3 placeholder(s) to fill from tier 1: [తేదీ], [నెల], [సంవత్సరం]"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "fact sheet as_of is null: the as-of date prints as a placeholder"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "reaction block: 4 role lines, last in the caption"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'కుంభమేళా 2027–28 · తెలుగు'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Telugu: needs the native reader's approval before posting (native-reader-telugu.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  }
+ }
+}

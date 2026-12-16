@@ -5,9 +5,9 @@
 | Edition | Verdict | FAIL | HOLD | WARN |
 |---|---|---|---|---|
 | EN | **HOLD** | 0 | 8 | 2 |
-| HI | **HOLD** | 0 | 8 | 2 |
+| HI | **HOLD** | 0 | 8 | 1 |
 | HR | **HOLD** | 0 | 8 | 3 |
-| TE | **HOLD** | 0 | 8 | 3 |
+| TE | **HOLD** | 0 | 8 | 2 |
 
 READY = every check passed; a person still reads the source and presses publish. HOLD = known open items (sample, placeholders, fact gate, native reader). FAIL = a rule is broken: fix it.
 
@@ -22,13 +22,13 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `operator-approval` English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caps` card source line 81/80 characters (may wrap, never trimmed: E5/E6)
-- WARN `caption` line 1 carries no date (W5/W6: place + date + key fact)
-- PASS `caps` card 35/40 words (3 · 7 · 4 · 14 · 7)
-- PASS `caps` card 163/190 code points, no spaces
+- WARN `caption` line 1 is 55 characters (target about 40); place and date must lead if it wraps
+- PASS `caps` card 38/40 words (3 · 10 · 4 · 14 · 7)
+- PASS `caps` card 172/190 code points, no spaces
 - PASS `no-today` no today/आज on the card
-- PASS `caps` caption body 471/480 characters as typed
-- PASS `caps` reaction block 138/160 characters as typed
-- PASS `caps` whole caption 611/640 characters as typed
+- PASS `caps` caption body 476/480 characters as typed
+- PASS `caps` reaction block 126/160 characters as typed
+- PASS `caps` whole caption 604/640 characters as typed
 - PASS `caption` line 1 bold
 - PASS `source-line` card source line present
 - PASS `source-line` caption source line present ('> ...', E6 R2)
@@ -55,9 +55,8 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `operator-approval` Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caps` card source line 81/75 characters (may wrap, never trimmed: E5/E6)
-- WARN `caption` line 1 carries no date (W5/W6: place + date + key fact)
-- PASS `caps` card 35/40 words (3 · 6 · 4 · 14 · 8)
-- PASS `caps` card 158/175 code points, no spaces
+- PASS `caps` card 38/40 words (3 · 9 · 4 · 14 · 8)
+- PASS `caps` card 167/175 code points, no spaces
 - PASS `no-today` no today/आज on the card
 - PASS `caps` caption body 461/480 characters as typed
 - PASS `caps` reaction block 156/160 characters as typed
@@ -88,14 +87,14 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `native-reader` Hindi (Roman script): needs the native reader's approval before posting (native-reader-hindi.md)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caps` card source line 89/80 characters (may wrap, never trimmed: E5/E6)
-- WARN `caption` line 1 carries no date (W5/W6: place + date + key fact)
+- WARN `caption` line 1 is 58 characters (target about 42); place and date must lead if it wraps
 - WARN `voice` no voice script (D9: voice note posted with the card)
-- PASS `caps` card 35/40 words (3 · 6 · 4 · 14 · 8)
-- PASS `caps` card 174/190 code points, no spaces
+- PASS `caps` card 38/40 words (3 · 9 · 4 · 14 · 8)
+- PASS `caps` card 186/190 code points, no spaces
 - PASS `no-today` no today/आज on the card
-- PASS `caps` caption body 501/510 characters as typed
+- PASS `caps` caption body 503/510 characters as typed
 - PASS `caps` reaction block 166/170 characters as typed
-- PASS `caps` whole caption 669/680 characters as typed
+- PASS `caps` whole caption 671/680 characters as typed
 - PASS `caption` line 1 bold
 - PASS `source-line` card source line present
 - PASS `source-line` caption source line present ('> ...', E6 R2)
@@ -122,14 +121,13 @@ READY = every check passed; a person still reads the source and presses publish.
 - HOLD `native-reader` Telugu: needs the native reader's approval before posting (native-reader-telugu.md)
 - HOLD `card-image` card not rendered yet (Prismcast whatsapp-pilgrim style)
 - WARN `caps` card source line 77/75 characters (may wrap, never trimmed: E5/E6)
-- WARN `caption` line 1 is 55 characters (target about 45); place and date must lead if it wraps
-- WARN `caption` line 1 carries no date (W5/W6: place + date + key fact)
-- PASS `caps` card 29/33 words (3 · 6 · 4 · 11 · 5)
-- PASS `caps` card 177/200 code points, no spaces
+- WARN `caption` line 1 is 67 characters (target about 45); place and date must lead if it wraps
+- PASS `caps` card 31/33 words (3 · 8 · 4 · 11 · 5)
+- PASS `caps` card 187/200 code points, no spaces
 - PASS `no-today` no today/आज on the card
-- PASS `caps` caption body 536/550 characters as typed
+- PASS `caps` caption body 548/550 characters as typed
 - PASS `caps` reaction block 159/160 characters as typed
-- PASS `caps` whole caption 697/710 characters as typed
+- PASS `caps` whole caption 709/710 characters as typed
 - PASS `caption` line 1 bold
 - PASS `source-line` card source line present
 - PASS `source-line` caption source line present ('> ...', E6 R2)

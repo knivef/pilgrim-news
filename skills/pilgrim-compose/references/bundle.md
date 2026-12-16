@@ -14,6 +14,7 @@
    "group": "kumbh",                    // channel group (channels.md)
    "place": "हरिद्वार",                  // must appear in caption line 1
    "fact_sheet": "fact-sheet.P1.yaml",
+   "correction_of_sheet": null,          // FC only: the corrected post's sheet, so pilgrim-check accepts its dates ("the other two dates, 6 and 8 Mar, were right")
    "festival_or_snan_day": true,        // P1 only: voice note yes/no (D53-PIL)
    "card": {                            // Prismcast whatsapp-pilgrim keys (its STYLE.md)
      "greeting": "हर हर गंगे",

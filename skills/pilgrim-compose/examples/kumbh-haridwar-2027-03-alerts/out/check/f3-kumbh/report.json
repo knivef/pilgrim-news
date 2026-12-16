@@ -1,0 +1,439 @@
+{
+ "bundle": "F3-kumbh",
+ "format": "F3",
+ "channel": 1,
+ "status": "sample",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-ps4/sources/do-not-use.md",
+ "editions": {
+  "en": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 39/40 words (3 · 7 · 9 · 11 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 179/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 66/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 340/400 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (valid_until)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "5 Mar = 2027-03-05 (as_of)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday Sat matches"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "14 placeholder(s) to fill from tier 1: [6], [Haridwar mela administration], [Haridwar police], [ghat], [ghat name], [lot], [lot name], [mela administration] ..."
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (F3)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kumbh 2027–28 · English'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "English: the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hi": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 40/40 words (3 · 7 · 9 · 12 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 169/175 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 67/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 341/400 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (valid_until)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "5 Mar = 2027-03-05 (as_of)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "16 placeholder(s) to fill from tier 1: [6], [n], [कौन-सा मार्ग बंद या बदला], [घाट], [घाट नाम], [पार्किंग स्थल], [पुलिस], [मार्ग] ..."
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (F3)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'कुंभ 2027–28 · हिंदी'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "operator-approval",
+     "level": "HOLD",
+     "msg": "Hindi (Devanagari): the operator reads and approves this edition (operator_approval); no native reader needed (D23)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  },
+  "hr": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 40/40 words (3 · 7 · 9 · 12 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 188/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 73/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 363/420 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (valid_until)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "5 Mar = 2027-03-05 (as_of)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "14 placeholder(s) to fill from tier 1: [6], [Haridwar police], [ghat], [ghat naam], [kaun-sa marg band ya badla], [marg naam], [mela prashasan], [n] ..."
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (F3)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'Kumbh 2027–28 · Hindi (Roman)'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Hindi (Roman script): needs the native reader's approval before posting (native-reader-hindi.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    },
+    {
+     "check": "voice",
+     "level": "WARN",
+     "msg": "no voice script (D9: voice note posted with the card)"
+    }
+   ]
+  },
+  "te": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 33/33 words (3 · 6 · 9 · 10 · 5)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 197/200 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 71/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 380/450 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (valid_until)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "5 Mar = 2027-03-05 (as_of)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "placeholders",
+     "level": "HOLD",
+     "msg": "16 placeholder(s) to fill from tier 1: [6], [n], [ఉదయం], [ఘాట్], [ఘాట్ పేరు], [పార్కింగ్ స్థలం], [పోలీసులు], [మార్గం] ..."
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (F3)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "PASS",
+     "msg": "channel mark 'కుంభమేళా 2027–28 · తెలుగు'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Telugu: needs the native reader's approval before posting (native-reader-telugu.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "HOLD",
+     "msg": "card not rendered yet (Prismcast whatsapp-pilgrim style)"
+    }
+   ]
+  }
+ }
+}

@@ -3,7 +3,7 @@
  "format": "F1",
  "channel": 1,
  "status": "sample",
- "never_link_list": "/Users/kvn/Claude/pilgrim-news-skill-check/sources/do-not-use.md",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-ps4/sources/do-not-use.md",
  "editions": {
   "en": {
    "verdict": "HOLD",
