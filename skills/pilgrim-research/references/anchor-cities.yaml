@@ -1,0 +1,59 @@
+# Panchang anchor city per channel and date (D59-PIL: each channel follows its biggest event of the season,
+# with a default city in the gaps). pilgrim-research reads this file; no city is in code.
+# Seeded from E7 4.11 (E8, "E8 changes, machine-readable" block, anchor_cities), 16 Dec 2026.
+# Lookup (panchang_day.anchor_city): rows whose from <= date <= to (inclusive); a pending_official row is
+# skipped ("until notified, K2 holds"); on overlap the SHORTER row wins; no row = the channel default.
+# Marks: V official page, S press or calendar sites, I derived from the tithi. Every switch is confirmed
+# 14 days ahead against the event's owner (E7 4.11 rule 3). PM ruling: no Somnath row (Mahakal = Ujjain).
+# Cities: lat/lon to 4 decimals; drik_geoname_id only where verified (Haridwar), else null: look it up on Drik.
+schema: pilgrim-anchor-cities/2
+source: "E7 4.11 / E8 machine-readable block (hq/editorial/E7-formats-v2.md), 16 Dec 2026; D59-PIL"
+window: {from: "2027-01-01", to: "2028-03-31"}
+confirm_days_ahead: 14
+
+cities:
+  haridwar: {glossary_id: haridwar, lat: 29.9457, lon: 78.1642, tz: 5.5, drik_geoname_id: 1270351}
+  nashik: {glossary_id: nashik, lat: 19.9975, lon: 73.7898, tz: 5.5, drik_geoname_id: null}
+  ujjain: {glossary_id: ujjain, lat: 23.1765, lon: 75.7885, tz: 5.5, drik_geoname_id: null}
+  varanasi: {glossary_id: kashi, lat: 25.3176, lon: 83.0062, tz: 5.5, drik_geoname_id: null}
+  prayagraj: {glossary_id: prayagraj, lat: 25.4358, lon: 81.8463, tz: 5.5, drik_geoname_id: null}
+  ayodhya: {glossary_id: ayodhya, lat: 26.7922, lon: 82.1998, tz: 5.5, drik_geoname_id: null}
+  vrindavan: {glossary_id: vrindavan, lat: 27.565, lon: 77.6593, tz: 5.5, drik_geoname_id: null}
+  mathura: {glossary_id: mathura, lat: 27.4924, lon: 77.6737, tz: 5.5, drik_geoname_id: null}
+  barsana: {glossary_id: barsana, lat: 27.6483, lon: 77.378, tz: 5.5, drik_geoname_id: null}
+  govardhan: {glossary_id: govardhan, lat: 27.4967, lon: 77.4625, tz: 5.5, drik_geoname_id: null}
+  khatu: {glossary_id: khatu-shyam, lat: 27.3644, lon: 75.4017, tz: 5.5, drik_geoname_id: null}
+  shirdi: {glossary_id: shirdi, lat: 19.7645, lon: 74.4762, tz: 5.5, drik_geoname_id: null}
+
+channels:
+  kumbh:
+    default: haridwar
+    seasons:
+      - {id: K1, from: "2027-01-01", to: "2027-04-20", city: haridwar, mark: S, status: confirm_by_desk, event: "Haridwar Ardh Kumbh (14 Jan–20 Apr 2027; Amrit Snan 6 Mar, 8 Mar, 14 Apr)", source: "https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/"}
+      - {id: K2, from: "2027-04-21", to: "2028-03-31", city: nashik, mark: V, status: confirmed, event: "Nashik–Trimbakeshwar Simhastha (mela period from 15 Jun 2027; Amrut Snan 2 Aug, 31 Aug, 11 Sep Nashik, 12 Sep Trimbakeshwar; ends 24 Jul 2028)", source: "https://simhasthamahakumbh.maharashtra.gov.in/snan-calendar"}
+      - {id: K3, from: "2028-03-27", to: "2028-05-27", city: ujjain, mark: S, status: pending_official, event: "Ujjain Simhastha 2028 (press dates; core baths 9 Apr–8 May 2028)", source: "https://www.dailypioneer.com/2024/state-editions/chief-minister-reviews-proposed-action-plan-of-simhastha-2028.html", note: "PM call: switch date once MP notifies Simhastha 2028; until then K2 holds"}
+  kashi-ayodhya-prayagraj:
+    default: varanasi
+    seasons:
+      - {id: A1, from: "2027-01-14", to: "2027-03-06", city: prayagraj, mark: S, status: confirm_by_desk, event: "Magh Mela 2027 (Makar Sankranti 14/15 Jan to Mahashivratri 6 Mar)", source: "https://curlytales.com/india/travel/magh-mela-dates-significance-how-it-differs-from-maha-kumbh/"}
+      - {id: A2, from: "2027-04-07", to: "2027-04-15", city: ayodhya, mark: S, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Chaitra Navratri to Ram Navami (15 Apr 2027)", source: "https://www.officeholidays.com/countries/india/ram_navami.php"}
+      - {id: A3, from: "2027-10-27", to: "2027-10-29", city: ayodhya, mark: I, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Deepotsav (Diwali eve) and Diwali 29 Oct 2027", source: "https://www.astrosage.com/2027/hindu-holidays-2027.asp"}
+      - {id: A4, from: "2028-01-15", to: "2028-02-23", city: prayagraj, mark: I, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Magh Mela 2028 (Makar Sankranti to Mahashivratri, tithi-derived)", source: null}
+  braj-khatu-shyam:
+    default: vrindavan
+    seasons:
+      - {id: B1, from: "2027-03-09", to: "2027-03-15", city: khatu, mark: S, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Phalguni Lakkhi mela opens (Phalgun Shukla Pratipada)", source: "https://www.bhaktibharat.com/en/festival/falgun-mela"}
+      - {id: B2, from: "2027-03-16", to: "2027-03-17", city: barsana, mark: S, status: confirm_by_desk, event: "Lathmar Holi, Barsana (16 or 17 Mar; Nandgaon next day)", source: "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/rangotsav-2027"}
+      - {id: B3, from: "2027-03-18", to: "2027-03-19", city: khatu, mark: V, status: confirmed, event: "Lakkhi mela main days: Phalgun Shukla Ekadashi 18 Mar, Dwadashi 19 Mar", source: "https://www.shrishyammandir.com/wp-content/uploads/2026/05/IMG_0252.JPG.jpeg"}
+      - {id: B4, from: "2027-07-14", to: "2027-07-18", city: govardhan, mark: I, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Mudiya Purnima mela to Guru Purnima (about 18 Jul 2027)", source: null}
+      - {id: B5, from: "2027-08-24", to: "2027-08-25", city: mathura, mark: S, status: confirm_by_desk, event: "Janmashtami (Smarta 24 Aug, Vaishnava 25 Aug 2027)", source: "https://www.astrosage.com/2027/hindu-holidays-2027.asp"}
+      - {id: B6, from: "2027-09-08", to: "2027-09-08", city: barsana, mark: I, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Radha Ashtami (about 8 Sep 2027)", source: null}
+      - {id: B7, from: "2028-02-26", to: "2028-03-08", city: khatu, mark: I, status: confirm_by_desk, estimate: "estimate, desk confirms 14 days ahead", event: "Phalguni Lakkhi mela 2028 (about 26 Feb–8 Mar; split for Lathmar Holi 2028 once dates publish)", source: null}
+  mahakal-jyotirlingas:
+    default: ujjain
+    seasons:
+      - {id: M1, from: "2027-01-01", to: "2028-03-31", city: ujjain, mark: V, status: confirmed, event: "Default all through: Mahashivratri 6 Mar 2027, Shravan–Bhadrapad sawaris (about late Jul–early Sep 2027), Simhastha 2028 run-up", source: "https://prod-api.mahakal.brainabove.net/public/api/v1/panchang"}
+  shirdi-nashik:
+    default: shirdi
+    seasons:
+      - {id: S1, from: "2027-07-29", to: "2027-09-12", city: nashik, mark: V, status: confirmed, event: "Simhastha peak: Nagar Pradakshina 29 Jul, Amrut Snan 2 Aug, 31 Aug, 11 Sep (Nashik), 12 Sep (Trimbakeshwar)", source: "https://simhasthamahakumbh.maharashtra.gov.in/snan-calendar"}

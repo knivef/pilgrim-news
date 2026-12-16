@@ -1,0 +1,218 @@
+{
+ "_about": "Pilgrim channels for pilgrim-research: which temple lists set the vrat/festival line (D46-PIL, R6, D53 Q4), weekday deities (E7 4.5). Places match beatpack's pilgrim profile (tools/fixtures/pilgrim/.../channel.yaml almanac.places). Cities marked assumption are F6's, pending the PM. Anchor cities live in references/anchor-cities.yaml (D59-PIL).",
+ "groups": {
+  "kumbh": {
+   "code": "KUMBH",
+   "greeting_id": "har-har-gange",
+   "lists": [
+    "mahakaleshwar"
+   ],
+   "home_link": {
+    "url": "https://haridwarkumbh.uk.gov.in",
+    "registry_id": "PS-016",
+    "owner": "Haridwar Kumbh Mela"
+   }
+  },
+  "kashi-ayodhya-prayagraj": {
+   "code": "KASHI",
+   "greeting_id": "har-har-mahadev",
+   "lists": [
+    "khatu"
+   ]
+  },
+  "braj-khatu-shyam": {
+   "code": "BRAJ",
+   "greeting_id": "radhe-radhe",
+   "lists": [
+    "khatu",
+    "bihariji"
+   ]
+  },
+  "mahakal-jyotirlingas": {
+   "code": "MAHAKAL",
+   "greeting_id": "jai-mahakal",
+   "lists": [
+    "mahakaleshwar",
+    "khatu"
+   ]
+  },
+  "shirdi-nashik": {
+   "code": "SHIRDI",
+   "greeting_id": "om-sai-ram",
+   "lists": [
+    "khatu"
+   ],
+   "weekday_deity_override": {
+    "thursday": "sai_baba"
+   }
+  }
+ },
+ "lists": {
+  "mahakaleshwar": {
+   "file": "lists/ujjain-mahakal-2083.json",
+   "format": "mahakal-json",
+   "owner": "mahakaleshwar_calendar",
+   "owner_name": "Shri Mahakaleshwar Mandir Prabandh Samiti, Ujjain",
+   "link": "https://www.shrimahakaleshwar.mp.gov.in",
+   "api": "https://prod-api.mahakal.brainabove.net/public/api/v1/panchang",
+   "document": "Shri Mahakaleshwar temple panchang list, Samvat 2083 (records created 15 May 2026; copy read 16 Dec 2026)",
+   "covers": [
+    "2026-03-19",
+    "2027-04-05"
+   ],
+   "tier": 1,
+   "signal_only": false
+  },
+  "khatu": {
+   "file": "lists/khatu-shyam-2083.csv",
+   "format": "csv",
+   "owner": "shri_shyam_mandir_committee",
+   "owner_name": "Shri Shyam Mandir Committee, Khatu Shyam Ji",
+   "link": "https://www.shrishyammandir.com/",
+   "document": "Shri Shyam Mandir Committee vrat table, Vikram Samvat 2083 (image uploaded May 2026)",
+   "source_image": "https://www.shrishyammandir.com/wp-content/uploads/2026/05/IMG_0252.JPG.jpeg",
+   "transcribed": "by eye from the image, 16 Dec 2026; weekdays self-check in selftest; a person checks against the image before first use",
+   "covers": [
+    "2026-03-19",
+    "2027-04-06"
+   ],
+   "tier": 1,
+   "signal_only": false
+  },
+  "bihariji": {
+   "file": "lists/bihariji-festivals-2083.csv",
+   "format": "csv",
+   "owner": "bihariji_sewa_adhikari",
+   "owner_name": "Shri Banke Bihari Mandir sewa adhikari portal (bihariji.org)",
+   "link": "https://bihariji.org/public/festivals.aspx",
+   "document": "bihariji.org festival table, 19 Mar 2026 - 22 Mar 2027 (read 16 Dec 2026)",
+   "covers": [
+    "2026-03-19",
+    "2027-03-22"
+   ],
+   "tier": 2,
+   "signal_only": true,
+   "note": "D53 Q4: bihariji.org stays a signal. Logged in clashes, never prints the line."
+  }
+ },
+ "name_map": {
+  "प्रदोष व्रत": "pradosh_vrat",
+  "शनि प्रदोष व्रत": "shani_pradosh_vrat",
+  "सोम प्रदोष व्रत": "som_pradosh_vrat",
+  "मास शिवरात्रि": "masik_shivratri",
+  "प्रदोष व्रत/मास शिवरात्रि": "pradosh_vrat_masik_shivratri",
+  "महाशिवरात्रि": "mahashivratri",
+  "बसंत पंचमी": "basant_panchami",
+  "गुड़ी पड़वा पंचांग पूजन": "gudi_padwa",
+  "होलिका पूजन": "holika_dahan",
+  "धुल हुंडी": "dhulandi"
+ },
+ "deity_map": {
+  "pradosh_vrat": "shiva",
+  "shani_pradosh_vrat": "shiva",
+  "som_pradosh_vrat": "shiva",
+  "masik_shivratri": "shiva",
+  "pradosh_vrat_masik_shivratri": "shiva",
+  "mahashivratri": "shiva",
+  "ekadashi": "vishnu",
+  "kamda_ekadashi": "vishnu",
+  "aamla_ekadashi": "vishnu",
+  "dwadashi": "shyam",
+  "shyam_kartik_mela": "shyam",
+  "shyam_phalgun_mela": "shyam",
+  "basant_panchami": "saraswati",
+  "krishna_janmashtami": "krishna",
+  "ramnavami": "ram"
+ },
+ "tithi_rules": {
+  "_about": "Which tithi must hold, and when, for the list's date to agree with the computation (clash check, D53 Q3). Temple date wins either way.",
+  "pradosh_vrat": {
+   "tithi": [
+    13,
+    28
+   ],
+   "at": "pradosh"
+  },
+  "shani_pradosh_vrat": {
+   "tithi": [
+    13,
+    28
+   ],
+   "at": "pradosh"
+  },
+  "som_pradosh_vrat": {
+   "tithi": [
+    13,
+    28
+   ],
+   "at": "pradosh"
+  },
+  "pradosh_vrat_masik_shivratri": {
+   "tithi": [
+    13,
+    28,
+    29
+   ],
+   "at": "pradosh"
+  },
+  "masik_shivratri": {
+   "tithi": [
+    29
+   ],
+   "at": "nishita"
+  },
+  "mahashivratri": {
+   "tithi": [
+    29
+   ],
+   "at": "nishita"
+  },
+  "ekadashi": {
+   "tithi": [
+    11,
+    26
+   ],
+   "at": "sunrise"
+  },
+  "kamda_ekadashi": {
+   "tithi": [
+    11
+   ],
+   "at": "sunrise"
+  },
+  "aamla_ekadashi": {
+   "tithi": [
+    11
+   ],
+   "at": "sunrise"
+  },
+  "dwadashi": {
+   "tithi": [
+    12,
+    27
+   ],
+   "at": "sunrise"
+  },
+  "amavasya": {
+   "tithi": [
+    30
+   ],
+   "at": "daytime"
+  },
+  "purnima": {
+   "tithi": [
+    15
+   ],
+   "at": "daytime"
+  }
+ },
+ "weekday_deity": {
+  "monday": "shiva",
+  "tuesday": "hanuman",
+  "wednesday": "ganesha",
+  "thursday": "vishnu",
+  "friday": "devi_lakshmi",
+  "saturday": "shani_dev",
+  "sunday": "surya"
+ }
+}
