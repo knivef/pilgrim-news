@@ -13,6 +13,27 @@ Hindi and Telugu line is an AI draft and **needs native check** (D10, D12b, D12f
 
 ---
 
+## Changes in E6 (2026-12-16)
+
+The editor's rulings in `hq/editorial/E6-golden-rulings.md` (D31-BP) changed the caption samples in
+§5 and the phrase table in §2.2. The four cards and their JSON files are unchanged.
+
+1. **No "today" in the correction body, in any edition** (E6 ruling R1, cause K4). The English
+   sample now matches its own pack phrase `Our {time} post said {wrong}.`; the Hindi, Roman Hindi and
+   Telugu phrases drop `आज` / `aaj` / `ఈ రోజు`, which would be false when the correction goes out the
+   day after the wrong post. `{time}` is the wrong post's time; when the wrong post went out on an
+   earlier day than the correction, the slot carries that day's date too (`28 Feb, 6 am`).
+2. **The caption's source line uses the owner's long form, as the F1 alert caption does** (E6
+   ruling R2, cause K6): `मेला प्रशासन की घोषणा, PTI के अनुसार` / `mela prashasan ki ghoshna, PTI ke
+   anusar` / `మేళా యంత్రాంగం ప్రకటన, PTI ప్రకారం`. The card keeps the short form. EN was already the same.
+3. **Caption lengths are now exact**, counted as the engine counts them (as typed, line breaks
+   included): HI 451/480, HR 498/500, EN 479/480, TE 451/500. The old "about 479" for EN was 485 by
+   that count, over D19's 480; ruling R1 brings it back under.
+
+HI, HR and TE lines changed here still **need native check**.
+
+---
+
 ## Bottom line
 
 1. **The correction card keeps the launch card's five lines.** The greeting line becomes the
@@ -99,7 +120,7 @@ caption line.
 |---|---|---|---|---|
 | `correction_band` (card line 1) | Correction | सुधार | Sudhar | సవరణ |
 | `correction_head` (caption line 1) | Correction: {topic}, {date} | सुधार: {topic}, {date} | Sudhar: {topic}, {date} | సవరణ: {topic}, {date} |
-| `correction_body` ✱ | Our {time} post said {wrong}. That was wrong.⏎The correct {what} is {right}. | हमने आज {time} की पोस्ट में लिखा था कि {wrong}। यह गलत था।⏎सही है: {right}। | Humne aaj {time} ki post mein likha tha ki {wrong}. Yeh galat tha.⏎Sahi hai: {right}. | ఈ రోజు {time} పోస్టులో {wrong} అని రాశాం. అది తప్పు.⏎సరైన {what}: {right}. |
+| `correction_body` ✱ | Our {time} post said {wrong}. That was wrong.⏎The correct {what} is {right}. | हमने {time} की पोस्ट में लिखा था कि {wrong}। यह गलत था।⏎सही है: {right}। | Humne {time} ki post mein likha tha ki {wrong}. Yeh galat tha.⏎Sahi hai: {right}. | {time} పోస్టులో {wrong} అని రాశాం. అది తప్పు.⏎సరైన {what}: {right}. |
 | `correction_removed` ✱ | We are removing the earlier post so the wrong {what} goes no further. | हम पिछली पोस्ट हटा रहे हैं ताकि गलत {what} आगे न जाए। | Hum pichhli post hata rahe hain taki galat {what} aage na jaye. | తప్పు {what} వ్యాపించకుండా గత పోస్ట్ తొలగిస్తున్నాం. |
 | `correction_share` | If you forwarded the earlier post, please forward this too. | जिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें | Jinhein pichhli post bheji thi, unhein yeh bhi bhejein | గత పోస్ట్ అందిన వారికి ఇది కూడా పంపండి |
 | `{what}` = date | date | तारीख | tareekh | తేదీ |
@@ -107,6 +128,12 @@ caption line.
 | `{what}` = other | detail | जानकारी | jankari | సమాచారం |
 
 ⏎ = a new line in the caption.
+
+`{time}` in `correction_body` (E6 R1) is the **wrong post's** time, not the time of the re-check:
+on the hour without `:00` (`6 am`, `सुबह 6 बजे`, `subah 6 baje`, `ఉదయం 6 గంటల`), with no zone label
+(the caption's stamp carries IST). If the wrong post went out on an earlier day than the correction,
+the slot carries that date too (`28 Feb, 6 am`, `28 फ़रवरी, सुबह 6 बजे`). No edition writes
+"today": it is false the morning after, and a forwarded correction lives for weeks.
 
 Notes for the readers:
 - **Telugu band.** `సవరణ` is the plain word for a correction or amendment. The reader may prefer
@@ -182,7 +209,7 @@ notification.
 | 3 | `correction_body`, second half: the right fact, with weekday and festival | — |
 | 4 | Context, optional: what was right and has not changed | ≤ 60 |
 | 5 | `correction_removed`, only when the wrong post is deleted | — |
-| 6 | `> ` date, time and source (the same receipt as the alert) | ≤ 90 |
+| 6 | `> ` date, time and source: the same receipt as the alert caption, owner in its long form (`reported_by`, E6 R2) | about 90; may wrap, never trimmed |
 | 7 | `आधिकारिक साइट:` / `Official site:` / `Aadhikarik site:` / `అధికారిక సైట్:` + domain | domain |
 | 8 | `correction_share` | one line |
 
@@ -230,15 +257,15 @@ Count: **38 words** (1 · 11 · 3 · 14 · 9), 161 code points, source line 73 c
 Caption, as typed:
 ```
 ↩ *सुधार: हरिद्वार अमृत स्नान, 14 अप्रैल*
-हमने आज सुबह 6 बजे की पोस्ट में लिखा था कि तीसरा अमृत स्नान 14 मार्च को है। यह गलत था।
+हमने सुबह 6 बजे की पोस्ट में लिखा था कि तीसरा अमृत स्नान 14 मार्च को है। यह गलत था।
 सही है: 14 अप्रैल 2027, बुधवार (मेष संक्रांति)।
 बाकी दो तारीखें, 6 और 8 मार्च, सही थीं।
 हम पिछली पोस्ट हटा रहे हैं ताकि गलत तारीख आगे न जाए।
-> 1 मार्च 2027, सुबह 6:40 बजे तक की जानकारी · स्रोत: मेला प्रशासन, PTI के अनुसार
+> 1 मार्च 2027, सुबह 6:40 बजे तक की जानकारी · स्रोत: मेला प्रशासन की घोषणा, PTI के अनुसार
 आधिकारिक साइट: https://haridwarkumbh.uk.gov.in
 जिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें
 ```
-About 440 characters (budget 480). Line 1: 37.
+451 characters as typed, line breaks counted (budget 480). Line 1: 37.
 
 Voice (posted after the card; about 31 words, about 14 s):
 `हर हर गंगे। सुधार: हरिद्वार में तीसरा अमृत स्नान चौदह अप्रैल को है, चौदह मार्च को नहीं। चौदह अप्रैल,
@@ -258,15 +285,15 @@ Count: **38 words** (1 · 11 · 3 · 14 · 9), 173 code points, source line 77 c
 Caption, as typed:
 ```
 ↩ *Sudhar: Haridwar Amrit Snan, 14 April*
-Humne aaj subah 6 baje ki post mein likha tha ki teesra Amrit Snan 14 March ko hai. Yeh galat tha.
+Humne subah 6 baje ki post mein likha tha ki teesra Amrit Snan 14 March ko hai. Yeh galat tha.
 Sahi hai: 14 April 2027, Budhvar (Mesh Sankranti).
 Baki do tareekhein, 6 aur 8 March, sahi thin.
 Hum pichhli post hata rahe hain taki galat tareekh aage na jaye.
-> 1 March 2027, subah 6:40 baje tak ki jankari · Srot: mela prashasan, PTI ke anusar
+> 1 March 2027, subah 6:40 baje tak ki jankari · Srot: mela prashasan ki ghoshna, PTI ke anusar
 Aadhikarik site: https://haridwarkumbh.uk.gov.in
 Jinhein pichhli post bheji thi, unhein yeh bhi bhejein
 ```
-About 485 characters (budget 500). Line 1: 37.
+498 characters as typed, line breaks counted (budget 500). Line 1: 37.
 
 Voice: the HI recording, unchanged (same language; device test permitting, as E4).
 
@@ -284,7 +311,7 @@ Count: **38 words** (1 · 10 · 3 · 14 · 10), 167 code points, source line 74 
 Caption, as typed:
 ```
 ↩ *Correction: Haridwar Amrit Snan, 14 Apr*
-Our 6 am post today said the third Amrit Snan is on 14 Mar. That was wrong.
+Our 6 am post said the third Amrit Snan is on 14 Mar. That was wrong.
 The correct date is Wed 14 Apr 2027 (Mesh Sankranti).
 The other two dates, 6 and 8 Mar, were right.
 We are removing the earlier post so the wrong date goes no further.
@@ -292,7 +319,7 @@ We are removing the earlier post so the wrong date goes no further.
 Official site: https://haridwarkumbh.uk.gov.in
 If you forwarded the earlier post, please forward this too.
 ```
-About 479 characters (budget 480). Line 1: 39.
+479 characters as typed, line breaks counted (budget 480). Line 1: 39.
 
 Voice (about 38 words, about 16 s):
 `Har Har Gange. A correction: at Haridwar, the third Amrit Snan is on the fourteenth of April, not
@@ -315,15 +342,15 @@ headlines drop "Ardh Kumbh". The caption and voice carry it (D11b).
 Caption, as typed:
 ```
 ↩ *సవరణ: హరిద్వార్ అమృత స్నానం, ఏప్రిల్ 14*
-ఈ రోజు ఉదయం 6 గంటల పోస్టులో అర్ధ కుంభమేళా మూడో అమృత స్నానం మార్చి 14న అని రాశాం. అది తప్పు.
+ఉదయం 6 గంటల పోస్టులో అర్ధ కుంభమేళా మూడో అమృత స్నానం మార్చి 14న అని రాశాం. అది తప్పు.
 సరైన తేదీ: ఏప్రిల్ 14, 2027, బుధవారం (మేష సంక్రాంతి).
 మిగతా రెండు తేదీలు, మార్చి 6, 8, సరైనవే.
 తప్పు తేదీ వ్యాపించకుండా గత పోస్ట్ తొలగిస్తున్నాం.
-> మార్చి 1, 2027, ఉదయం 6:40 గంటల నాటికి సమాచారం · మూలం: మేళా యంత్రాంగం, PTI ప్రకారం
+> మార్చి 1, 2027, ఉదయం 6:40 గంటల నాటికి సమాచారం · మూలం: మేళా యంత్రాంగం ప్రకటన, PTI ప్రకారం
 అధికారిక సైట్: https://haridwarkumbh.uk.gov.in
 గత పోస్ట్ అందిన వారికి ఇది కూడా పంపండి
 ```
-About 445 characters (budget 500). Line 1: 39.
+451 characters as typed, line breaks counted (budget 500). Line 1: 39.
 
 Voice (about 30 words, about 15 s):
 `హర హర గంగే. సవరణ: హరిద్వార్ అర్ధ కుంభమేళాలో మూడో అమృత స్నానం ఏప్రిల్ పద్నాలుగో తేదీన, మార్చి

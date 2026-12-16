@@ -2,7 +2,7 @@
 
 Reference pack for the pilgrim WhatsApp channels: who to watch for news about each pilgrim site,
 and worked examples of the posts (bulletins) in four editions. Every file is plain Markdown, CSV
-or Excel, so you can paste or attach it in an LLM chat. Snapshot: 14 Dec 2026.
+or Excel, so you can paste or attach it in an LLM chat. Snapshot: 14 Dec 2026, updated 16 Dec 2026.
 
 ## Start here (for an LLM chat)
 - **Need sources for a site?** Attach `sources/md/<channel>.md` (readable tables), or
@@ -40,6 +40,9 @@ Hindi (Roman script: the same Hindi in Latin letters, not Hinglish) and Telugu.
 | `bulletins/card-data/*.json` | The text behind each card image |
 | `bulletins/formats-guide-four-languages.md` | The format rules for all four editions and 20 channels |
 | `bulletins/correction-cards-guide.md` | How to post a correction, in all four editions |
+| `bulletins/rulings-E6-sample-fixes.md` | Four rulings that settled where the samples disagreed (16 Dec): no "today" in corrections, place-first checklist headline |
+| `panchang/R6-temple-panchang.md` / `.csv` | Which temples publish a panchang or festival list (16 Dec). Daily Panchang posts use a hybrid: temple list for the vrat/festival line, times computed per city |
+| `images/pilgrim-image-references.xlsx` / `.csv` / `.md` | 145 photo references for the 16 sites (links, credits, licence route). Links only: no image files in this repo |
 | `bulletins/background-E3-format-proposal.md` | The original English/Hindi format proposal (background; superseded where the guides differ) |
 
 ## Rules that come with these files

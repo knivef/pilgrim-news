@@ -11,6 +11,22 @@ line is an AI draft and is marked **needs native check** (D10, D12f).
 
 ---
 
+## Changes in E6 (2026-12-16)
+
+The editor's rulings in `hq/editorial/E6-golden-rulings.md` (D31-BP) changed the F3 samples in §9.
+F1 is unchanged.
+
+1. **F3 card headline names the place, not "tomorrow"** (E6 ruling R4, cause K11). `Tomorrow, 6 Mar:
+   3 things to know` → `Haridwar, 6 Mar: 3 things to know`, and the same in HI, HR and TE. The voice
+   reads the new headline, so "कल / tomorrow / రేపు" leaves the voice too. Word counts are unchanged
+   (39 / 40 / 40 / 33); code points: HI 162 → 169, HR 182 → 188, TE 191 → 197, EN 179.
+2. **F3 EN caption ends with the group's share line** (E6 ruling R3, cause K10): `Going tomorrow, or
+   know someone who is? Send this to them.` → `Send this to anyone going for the holy dip.`
+
+HI, HR and TE lines changed here still **need native check**.
+
+---
+
 ## Changes in E4b
 
 What changed from E4, to match the user's answers in D12 (and D11):
@@ -700,18 +716,20 @@ Only the date (6 Mar) is confirmed. The three items and their sources are placeh
 needs its own tier-1 source on the day (E3 rule). If one item is not confirmed, post "2 बातें", never
 pad. Each item value on the card is 2 words at most (§8.3); the detail stays in the caption. The
 card's as-of stamp carries the date and time without the year: the checklist is true for one night,
-and the caption's stamp carries the year.
+and the caption's stamp carries the year. The card headline names the place and the date, never
+"tomorrow" (E6 R4): the Kumbh channel covers three cities, a forwarded card must say which, and the
+date already tells an evening reader that it is tomorrow.
 
 #### F3 · HI · SAMPLE — NOT FOR PUBLICATION · needs native check
 Card:
 ```
 हर हर गंगे
-कल 6 मार्च: 3 बातें जान लें
+हरिद्वार, 6 मार्च: 3 बातें जान लें
 स्नान: [घाट नाम] · रास्ता: [मार्ग नाम] · पार्किंग: [स्थल नाम]
 5 मार्च, शाम [6] बजे तक की जानकारी · स्रोत: [मेला प्रशासन], [पुलिस]
 जो स्नान को जा रहे हैं, उन तक पहुँचाएँ                    [QR]
 ```
-Count: **40 words** (3 · 7 · 9 · 12 · 9), 162 code points. Cap 40 / 175. ✓ (at the cap: a 3-word
+Count: **40 words** (3 · 7 · 9 · 12 · 9), 169 code points. Cap 40 / 175. ✓ (at the cap: a 3-word
 ghat name such as हर की पैड़ी must be written हरकी पैड़ी, as Hindi papers often do, or the card fails lint)
 
 Caption, as typed:
@@ -724,19 +742,19 @@ Caption, as typed:
 आधिकारिक साइट: https://haridwarkumbh.uk.gov.in
 जो स्नान को जा रहे हैं, उन तक पहुँचाएँ
 ```
-Voice: `हर हर गंगे। कल छह मार्च: तीन बातें जान लें। स्नान [घाट] पर; [मार्ग] बंद; पार्किंग [स्थल] पर। जो
+Voice: `हर हर गंगे। हरिद्वार, छह मार्च: तीन बातें जान लें। स्नान [घाट] पर; [मार्ग] बंद; पार्किंग [स्थल] पर। जो
 स्नान को जा रहे हैं, उन तक पहुँचाएँ।`
 
 #### F3 · HR · SAMPLE — NOT FOR PUBLICATION · needs native check
 Card:
 ```
 Har Har Gange
-Kal 6 March: 3 batein jaan lein
+Haridwar, 6 March: 3 batein jaan lein
 Snan: [ghat naam] · Rasta: [marg naam] · Parking: [sthal naam]
 5 March, shaam [6] baje tak ki jankari · Srot: [mela prashasan], [police]
 Jo snan ko ja rahe hain, un tak pahunchayein                [QR]
 ```
-Count: **40 words** (3 · 7 · 9 · 12 · 9), 182 code points. Cap 40 / 190. ✓ (at the cap, as HI)
+Count: **40 words** (3 · 7 · 9 · 12 · 9), 188 code points. Cap 40 / 190. ✓ (at the cap, as HI)
 
 Caption, as typed:
 ```
@@ -754,7 +772,7 @@ Voice: the HI recording.
 Card:
 ```
 Har Har Gange
-Tomorrow, 6 Mar: 3 things to know
+Haridwar, 6 Mar: 3 things to know
 Bathing: [ghat name] · Roads: [route name] · Parking: [lot name]
 As of 5 Mar, [6] pm IST · Sources: [mela administration], [police]
 Send this to anyone going for the holy dip.                 [QR]
@@ -769,21 +787,21 @@ Caption, as typed:
 3. Parking: [lot], then [n] km on foot
 > As of 5 Mar 2027, [time] IST · Sources: [Haridwar mela administration], [Haridwar police]
 Official site: https://haridwarkumbh.uk.gov.in
-Going tomorrow, or know someone who is? Send this to them.
+Send this to anyone going for the holy dip.
 ```
-Voice: `Har Har Gange. Tomorrow, the sixth of March: three things to know. Bathing at [ghat]; [route]
+Voice: `Har Har Gange. Haridwar, the sixth of March: three things to know. Bathing at [ghat]; [route]
 is closed; parking at [lot]. Send this to anyone going for the holy dip.`
 
 #### F3 · TE · SAMPLE — NOT FOR PUBLICATION · needs native check
 Card:
 ```
 హర హర గంగే
-రేపు మార్చి 6: 3 విషయాలు తెలుసుకోండి
+హరిద్వార్, మార్చి 6: 3 విషయాలు తెలుసుకోండి
 స్నానం: [ఘాట్ పేరు] · దారి: [మార్గం పేరు] · పార్కింగ్: [స్థలం పేరు]
 మార్చి 5, సాయంత్రం [6] గంటల నాటికి · మూలం: [మేళా యంత్రాంగం], [పోలీసులు]
 స్నానానికి వెళ్తున్న వారికి ఇది అందించండి                    [QR]
 ```
-Count: **33 words** (3 · 6 · 9 · 10 · 5), 191 code points. Cap 33 / 200. ✓ (at the word cap)
+Count: **33 words** (3 · 6 · 9 · 10 · 5), 197 code points. Cap 33 / 200. ✓ (at the word cap)
 
 Caption, as typed:
 ```
@@ -795,7 +813,7 @@ Caption, as typed:
 అధికారిక సైట్: https://haridwarkumbh.uk.gov.in
 స్నానానికి వెళ్తున్న వారికి ఇది అందించండి
 ```
-Voice: `హర హర గంగే. రేపు, మార్చి ఆరు: మూడు విషయాలు తెలుసుకోండి. స్నానం [ఘాట్] వద్ద; [మార్గం]
+Voice: `హర హర గంగే. హరిద్వార్, మార్చి ఆరు: మూడు విషయాలు తెలుసుకోండి. స్నానం [ఘాట్] వద్ద; [మార్గం]
 మూసివేశారు; పార్కింగ్ [స్థలం]లో. స్నానానికి వెళ్తున్న వారికి ఇది అందించండి.`
 
 **Count summary, all five lines:**
