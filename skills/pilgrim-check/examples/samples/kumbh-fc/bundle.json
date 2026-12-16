@@ -1,0 +1,49 @@
+{
+ "schema": "pilgrim-post-bundle/1",
+ "id": "KUMBH-2027-AMRIT-01-FIX",
+ "format": "FC",
+ "channel": 1,
+ "status": "sample",
+ "fact_sheet": "../../fact-sheets/KUMBH-2027-AMRIT-01-FIX.yaml",
+ "known_gaps": [
+  {
+   "check": "channel-mark",
+   "why": "card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim"
+  }
+ ],
+ "editions": {
+  "en": {
+   "card_data": "../../../../../bulletins/card-data/fc-en.json",
+   "card_image": "../../../../../bulletins/cards/fc-en.png",
+   "caption": "↩ *Correction: Haridwar Amrit Snan, 14 Apr*\nOur 6 am post said the third Amrit Snan is on 14 Mar. That was wrong.\nThe correct date is Wed 14 Apr 2027 (Mesh Sankranti).\nThe other two dates, 6 and 8 Mar, were right.\nWe are removing the earlier post so the wrong date goes no further.\n> As of 1 Mar 2027, 6:40 am IST · Source: Haridwar mela administration, as reported by PTI\nOfficial site: https://haridwarkumbh.uk.gov.in\nIf you forwarded the earlier post, please forward this too.",
+   "voice": "Har Har Gange. A correction: at Haridwar, the third Amrit Snan is on the fourteenth of April, not the fourteenth of March. The fourteenth of April, twenty twenty-seven. If you forwarded the earlier post, please forward this too.",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#fc-en"
+  },
+  "hi": {
+   "card_data": "../../../../../bulletins/card-data/fc-hi.json",
+   "card_image": "../../../../../bulletins/cards/fc-hi.png",
+   "caption": "↩ *सुधार: हरिद्वार अमृत स्नान, 14 अप्रैल*\nहमने सुबह 6 बजे की पोस्ट में लिखा था कि तीसरा अमृत स्नान 14 मार्च को है। यह गलत था।\nसही है: 14 अप्रैल 2027, बुधवार (मेष संक्रांति)।\nबाकी दो तारीखें, 6 और 8 मार्च, सही थीं।\nहम पिछली पोस्ट हटा रहे हैं ताकि गलत तारीख आगे न जाए।\n> 1 मार्च 2027, सुबह 6:40 बजे तक की जानकारी · स्रोत: मेला प्रशासन की घोषणा, PTI के अनुसार\nआधिकारिक साइट: https://haridwarkumbh.uk.gov.in\nजिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें",
+   "voice": "हर हर गंगे। सुधार: हरिद्वार में तीसरा अमृत स्नान चौदह अप्रैल को है, चौदह मार्च को नहीं। चौदह अप्रैल, दो हज़ार सत्ताईस। जिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें।",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#fc-hi"
+  },
+  "hr": {
+   "card_data": "../../../../../bulletins/card-data/fc-hr.json",
+   "card_image": "../../../../../bulletins/cards/fc-hr.png",
+   "caption": "↩ *Sudhar: Haridwar Amrit Snan, 14 April*\nHumne subah 6 baje ki post mein likha tha ki teesra Amrit Snan 14 March ko hai. Yeh galat tha.\nSahi hai: 14 April 2027, Budhvar (Mesh Sankranti).\nBaki do tareekhein, 6 aur 8 March, sahi thin.\nHum pichhli post hata rahe hain taki galat tareekh aage na jaye.\n> 1 March 2027, subah 6:40 baje tak ki jankari · Srot: mela prashasan ki ghoshna, PTI ke anusar\nAadhikarik site: https://haridwarkumbh.uk.gov.in\nJinhein pichhli post bheji thi, unhein yeh bhi bhejein",
+   "voice": "(the HI recording, unchanged (same language; device test permitting, as E4).)",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#fc-hr"
+  },
+  "te": {
+   "card_data": "../../../../../bulletins/card-data/fc-te.json",
+   "card_image": "../../../../../bulletins/cards/fc-te.png",
+   "caption": "↩ *సవరణ: హరిద్వార్ అమృత స్నానం, ఏప్రిల్ 14*\nఉదయం 6 గంటల పోస్టులో అర్ధ కుంభమేళా మూడో అమృత స్నానం మార్చి 14న అని రాశాం. అది తప్పు.\nసరైన తేదీ: ఏప్రిల్ 14, 2027, బుధవారం (మేష సంక్రాంతి).\nమిగతా రెండు తేదీలు, మార్చి 6, 8, సరైనవే.\nతప్పు తేదీ వ్యాపించకుండా గత పోస్ట్ తొలగిస్తున్నాం.\n> మార్చి 1, 2027, ఉదయం 6:40 గంటల నాటికి సమాచారం · మూలం: మేళా యంత్రాంగం ప్రకటన, PTI ప్రకారం\nఅధికారిక సైట్: https://haridwarkumbh.uk.gov.in\nగత పోస్ట్ అందిన వారికి ఇది కూడా పంపండి",
+   "voice": "హర హర గంగే. సవరణ: హరిద్వార్ అర్ధ కుంభమేళాలో మూడో అమృత స్నానం ఏప్రిల్ పద్నాలుగో తేదీన, మార్చి పద్నాలుగో తేదీన కాదు. ఏప్రిల్ పద్నాలుగు, రెండు వేల ఇరవై ఏడు. గత పోస్ట్ అందిన వారికి ఇది కూడా పంపండి.",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#fc-te"
+  }
+ },
+ "correction_of_sheet": "../../fact-sheets/KUMBH-2027-AMRIT-01.yaml"
+}

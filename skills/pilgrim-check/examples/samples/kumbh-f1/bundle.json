@@ -1,0 +1,48 @@
+{
+ "schema": "pilgrim-post-bundle/1",
+ "id": "KUMBH-2027-AMRIT-01",
+ "format": "F1",
+ "channel": 1,
+ "status": "sample",
+ "fact_sheet": "../../fact-sheets/KUMBH-2027-AMRIT-01.yaml",
+ "known_gaps": [
+  {
+   "check": "channel-mark",
+   "why": "card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim"
+  }
+ ],
+ "editions": {
+  "en": {
+   "card_data": "../../../../../bulletins/card-data/f1-en.json",
+   "card_image": "../../../../../bulletins/cards/f1-en.png",
+   "caption": "🗓️ *Haridwar Amrit Snan: 6 & 8 Mar, 14 Apr*\n- Sat 6 Mar 2027: Mahashivratri\n- Mon 8 Mar 2027: Phalgun Amavasya\n- Wed 14 Apr 2027: Mesh Sankranti\nThese are the main bathing days of the Ardh Kumbh at Haridwar, Uttarakhand.\n> As of [date] · Source: Haridwar mela administration, as reported by PTI\nOfficial site: https://haridwarkumbh.uk.gov.in\nSend this to anyone going for the holy dip.",
+   "voice": "Har Har Gange. Haridwar Ardh Kumbh twenty twenty-seven: note the three Amrit Snan days. The sixth and eighth of March, and the fourteenth of April. Send this to anyone going for the holy dip.",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f1-en"
+  },
+  "hi": {
+   "card_data": "../../../../../bulletins/card-data/f1-hi.json",
+   "card_image": "../../../../../bulletins/cards/f1-hi.png",
+   "caption": "🗓️ *हरिद्वार अमृत स्नान: 6 और 8 मार्च, 14 अप्रैल*\n- 6 मार्च 2027, शनिवार: महाशिवरात्रि\n- 8 मार्च 2027, सोमवार: फाल्गुन अमावस्या\n- 14 अप्रैल 2027, बुधवार: मेष संक्रांति\n> [तारीख] तक की जानकारी · स्रोत: मेला प्रशासन की घोषणा, PTI के अनुसार\nआधिकारिक साइट: https://haridwarkumbh.uk.gov.in\nजो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "voice": "हर हर गंगे। हरिद्वार अर्धकुंभ दो हज़ार सत्ताईस: तीन अमृत स्नान नोट कर लें। छह और आठ मार्च, और चौदह अप्रैल। जो स्नान को जा रहे हैं, उन तक पहुँचाएँ।",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f1-hi"
+  },
+  "hr": {
+   "card_data": "../../../../../bulletins/card-data/f1-hr.json",
+   "card_image": "../../../../../bulletins/cards/f1-hr.png",
+   "caption": "🗓️ *Haridwar Amrit Snan: 6 aur 8 March, 14 April*\n- 6 March 2027, Shanivar: Mahashivratri\n- 8 March 2027, Somvar: Phalgun Amavasya\n- 14 April 2027, Budhvar: Mesh Sankranti\n> [tareekh] tak ki jankari · Srot: mela prashasan ki ghoshna, PTI ke anusar\nAadhikarik site: https://haridwarkumbh.uk.gov.in\nJo snan ko ja rahe hain, un tak pahunchayein",
+   "voice": "(the HI recording, unchanged (same language). If the app won't take a recorded file (device test), record the HI script again in this channel.)",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f1-hr"
+  },
+  "te": {
+   "card_data": "../../../../../bulletins/card-data/f1-te.json",
+   "card_image": "../../../../../bulletins/cards/f1-te.png",
+   "caption": "🗓️ *హరిద్వార్ అమృత స్నానం: మార్చి 6, 8, ఏప్రిల్ 14*\n- మార్చి 6, 2027, శనివారం: మహాశివరాత్రి\n- మార్చి 8, 2027, సోమవారం: ఫాల్గుణ అమావాస్య\n- ఏప్రిల్ 14, 2027, బుధవారం: మేష సంక్రాంతి\nహరిద్వార్ (ఉత్తరాఖండ్) అర్ధ కుంభమేళాలో ఇవి ప్రధాన స్నాన దినాలు.\n> [తేదీ] నాటికి సమాచారం · మూలం: మేళా యంత్రాంగం ప్రకటన, PTI ప్రకారం\nఅధికారిక సైట్: https://haridwarkumbh.uk.gov.in\nస్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "voice": "హర హర గంగే. హరిద్వార్ అర్ధ కుంభమేళా రెండు వేల ఇరవై ఏడు: అమృత స్నానం మూడు తేదీలు నోట్ చేసుకోండి. మార్చి ఆరు, ఎనిమిది; ఏప్రిల్ పద్నాలుగు. స్నానానికి వెళ్తున్న వారికి ఇది అందించండి.",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f1-te"
+  }
+ }
+}

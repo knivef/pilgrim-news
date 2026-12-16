@@ -1,0 +1,48 @@
+{
+ "schema": "pilgrim-post-bundle/1",
+ "id": "KUMBH-2027-AMRIT-01-EVE",
+ "format": "F3",
+ "channel": 1,
+ "status": "sample",
+ "fact_sheet": "../../fact-sheets/KUMBH-2027-AMRIT-01-EVE.yaml",
+ "known_gaps": [
+  {
+   "check": "channel-mark",
+   "why": "card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim"
+  }
+ ],
+ "editions": {
+  "en": {
+   "card_data": "../../../../../bulletins/card-data/f3-en.json",
+   "card_image": "../../../../../bulletins/cards/f3-en.png",
+   "caption": "🗓️ *Haridwar Amrit Snan, Sat 6 Mar: 3 things*\n1. Bathing: [ghat], from [time] IST\n2. Roads: [route closed or diverted]\n3. Parking: [lot], then [n] km on foot\n> As of 5 Mar 2027, [time] IST · Sources: [Haridwar mela administration], [Haridwar police]\nOfficial site: https://haridwarkumbh.uk.gov.in\nSend this to anyone going for the holy dip.",
+   "voice": "Har Har Gange. Haridwar, the sixth of March: three things to know. Bathing at [ghat]; [route] is closed; parking at [lot]. Send this to anyone going for the holy dip.",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f3-en"
+  },
+  "hi": {
+   "card_data": "../../../../../bulletins/card-data/f3-hi.json",
+   "card_image": "../../../../../bulletins/cards/f3-hi.png",
+   "caption": "🗓️ *हरिद्वार, 6 मार्च अमृत स्नान: 3 बातें*\n1. स्नान: [घाट], [सुबह] [समय] बजे से\n2. रास्ता: [कौन-सा मार्ग बंद या बदला]\n3. पार्किंग: [पार्किंग स्थल], वहाँ से [n] किमी पैदल\n> 5 मार्च 2027, [शाम समय] बजे तक की जानकारी · स्रोत: [मेला प्रशासन], [हरिद्वार पुलिस]\nआधिकारिक साइट: https://haridwarkumbh.uk.gov.in\nजो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "voice": "हर हर गंगे। हरिद्वार, छह मार्च: तीन बातें जान लें। स्नान [घाट] पर; [मार्ग] बंद; पार्किंग [स्थल] पर। जो स्नान को जा रहे हैं, उन तक पहुँचाएँ।",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f3-hi"
+  },
+  "hr": {
+   "card_data": "../../../../../bulletins/card-data/f3-hr.json",
+   "card_image": "../../../../../bulletins/cards/f3-hr.png",
+   "caption": "🗓️ *Haridwar, 6 March Amrit Snan: 3 batein*\n1. Snan: [ghat], [subah] [samay] baje se\n2. Rasta: [kaun-sa marg band ya badla]\n3. Parking: [parking sthal], vahan se [n] km paidal\n> 5 March 2027, [shaam samay] baje tak ki jankari · Srot: [mela prashasan], [Haridwar police]\nAadhikarik site: https://haridwarkumbh.uk.gov.in\nJo snan ko ja rahe hain, un tak pahunchayein",
+   "voice": "(the HI recording.)",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f3-hr"
+  },
+  "te": {
+   "card_data": "../../../../../bulletins/card-data/f3-te.json",
+   "card_image": "../../../../../bulletins/cards/f3-te.png",
+   "caption": "🗓️ *హరిద్వార్, మార్చి 6 అమృత స్నానం: 3 విషయాలు*\n1. స్నానం: [ఘాట్], [ఉదయం] [సమయం] గంటల నుంచి\n2. దారి: [మూసివేసిన లేదా మళ్లించిన మార్గం]\n3. పార్కింగ్: [పార్కింగ్ స్థలం], అక్కడి నుంచి [n] కి.మీ. నడక\n> మార్చి 5, 2027, [సాయంత్రం సమయం] నాటికి సమాచారం · మూలం: [మేళా యంత్రాంగం], [హరిద్వార్ పోలీసులు]\nఅధికారిక సైట్: https://haridwarkumbh.uk.gov.in\nస్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "voice": "హర హర గంగే. హరిద్వార్, మార్చి ఆరు: మూడు విషయాలు తెలుసుకోండి. స్నానం [ఘాట్] వద్ద; [మార్గం] మూసివేశారు; పార్కింగ్ [స్థలం]లో. స్నానానికి వెళ్తున్న వారికి ఇది అందించండి.",
+   "native_reader": null,
+   "source_row": "bulletins/examples.csv#f3-te"
+  }
+ }
+}

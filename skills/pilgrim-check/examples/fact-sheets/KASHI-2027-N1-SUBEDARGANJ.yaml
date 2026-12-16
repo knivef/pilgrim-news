@@ -1,0 +1,80 @@
+# Copied from beatpack tools/fixtures/pilgrim/posts/KASHI-2027-N1-SUBEDARGANJ/fact-sheet.yaml (beatpack 3a2c2ea) for the pilgrim-check examples.
+# E7 7.2 sample (N1 Informative news): the Prayagraj Express starts and ends at Subedarganj for the Magh Mela.
+# SAMPLE - NOT FOR PUBLICATION. Press-only: the NCR notice has not been read (E7 5.4, Escalation 3), so the post is
+# held: check.status unchecked, as_of null, evidence press-reporting-official.
+schema: "fact-sheet/1"
+schema_version: "1.1"
+id: KASHI-2027-N1-SUBEDARGANJ
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kashi-ayodhya-prayagraj
+entities: [prayagraj]
+kind: station-change
+format: news
+slot: midday
+greeting_id: har-har-mahadev
+
+brief:
+  action: "Plan the Magh Mela trip: the Prayagraj Express uses Subedarganj, 13 Jan-8 Mar 2027."
+  terms: [magh_mela, prayagraj, subedarganj, ncr, amar_ujala]
+  context: "Subedarganj is in Prayagraj city."
+  not_known: "The 72 mela specials' numbers and times."
+
+facts:
+  - {id: dates, type: date-range, value: "2027-01-13", value_to: "2027-03-08", source: s1, confirmed: false}
+  - {id: up-train, type: number, value: 12417, source: s1, confirmed: false}
+  - {id: down-train, type: number, value: 12418, source: s1, confirmed: false}
+  - {id: up-from, type: date, value: "2027-01-14", source: s1, confirmed: false}
+  - {id: down-until, type: date, value: "2027-03-07", source: s1, confirmed: false}
+  - {id: up-departs, type: time, value: "22:15", source: s1, confirmed: false}
+  - {id: down-arrives, type: time, value: "06:55", source: s1, confirmed: false}
+  - {id: specials, type: number, value: 72, source: s2, confirmed: false}
+
+sources:
+  - id: s1
+    owner: ncr
+    registry_id: PS-342
+    tier: 1
+    url: "https://hindutone.com/news/magh-mela-2027-train-changes-prayagraj-express-subedarganj-vande-bharat-phaphamau-chunar/"
+    document: "HinduTone, 7 Dec 2026, citing Amar Ujala of 4 Dec 2026 and NCR's chief PRO"
+    evidence: press-reporting-official
+    via: amar_ujala
+    read_on: null
+  - id: s2
+    owner: ncr
+    tier: 1
+    url: "https://curlytales.com/india/trending/magh-mela-special-trains-pontoon-bridges-planned-in-prayagraj/"
+    document: "Curly Tales, 26 Nov 2026"
+    evidence: press-only
+    read_on: null
+
+attribution:
+  owners: [ncr]
+  via: amar_ujala
+  via_date: "2026-12-04"
+
+link:
+  url: "https://ncr.indianrailways.gov.in"
+  kind: home-page
+  owner_named_beside: false
+  registry_id: PS-342
+
+as_of: null
+valid_until: null
+disputes: []
+
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  gate_points: [false, false, false, false, false, false]
+  note: "Held until a person reads the NCR notice (E7 5.4)."
+
+origin: person
+correction_of: null
+sample: true
+notes: null
+
+reaction:
+  question: {draft: true}      # E7 7.2 writes this question for the post (an oblique case, "the"): not a stem
+  actions: [{id: s-act-board, name: subedarganj}, {id: s-dev-sangam}, {id: s-care-elders}, {id: cant-1}]

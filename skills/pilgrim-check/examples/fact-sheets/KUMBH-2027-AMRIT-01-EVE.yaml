@@ -1,0 +1,57 @@
+# Copied from beatpack tools/fixtures/pilgrim/posts/KUMBH-2027-AMRIT-01-EVE/fact-sheet.yaml (beatpack 3a2c2ea) for the pilgrim-check examples.
+# Template fact sheet for the E4b F3 sample: the evening checklist before the first Amrit Snan (5 Mar 2027).
+# Only the date (6 Mar) is confirmed; the three items, the hour of the stamp and the sources are slots a
+# person fills on the day (E4b section 9). SAMPLE - NOT FOR PUBLICATION.
+schema: "fact-sheet/1"
+schema_version: "1.0"
+id: KUMBH-2027-AMRIT-01-EVE
+topic: pilgrim
+network: pilgrim-whatsapp
+group: kumbh
+entities: [haridwar]
+kind: digest
+format: checklist
+slot: evening
+variant: evening-digest
+greeting_id: har-har-gange
+
+brief:
+  action: "Haridwar, 6 March: three things to know before the first Amrit Snan."
+  terms: [haridwar, amrit_snan, snan, parking, mela_administration, haridwar_police]
+  context: null
+  not_known: "The ghat, the road closure and the parking lot are not confirmed yet."
+
+facts:
+  - {id: bathing, type: place, value: null, label: snan, slot_hint: "ghat name", source: s1, confirmed: false}
+  - {id: roads, type: text, value: null, label: null, slot_hint: "route name", source: s2, confirmed: false}
+  - {id: parking, type: place, value: null, label: parking, slot_hint: "lot name", source: s2, confirmed: false}
+
+sources:
+  - {id: s1, owner: mela_administration, registry_id: PS-016, tier: 1, url: null, document: null, evidence: read-at-source, via: null, read_on: null}
+  - {id: s2, owner: haridwar_police, registry_id: null, tier: 1, url: null, document: null, evidence: read-at-source, via: null, read_on: null}
+
+attribution:
+  owners: [mela_administration, haridwar_police]
+  via: null
+
+link:
+  url: "https://haridwarkumbh.uk.gov.in"
+  kind: home-page
+  owner_named_beside: false
+  registry_id: PS-016
+
+as_of: "2027-03-05"
+valid_until: "2027-03-06"
+disputes: []
+
+check:
+  status: unchecked
+  checked_by_role: null
+  checked_at: null
+  gate_points: [false, false, false, false, false, false]
+  note: "E4b sample: every item is a placeholder until a tier-1 source confirms it on the day."
+
+origin: template
+correction_of: null
+sample: true
+notes: "E4b section 9, F3. The date of the snan (6 Mar) is the only confirmed fact."

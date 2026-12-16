@@ -1,0 +1,544 @@
+{
+ "bundle": "KUMBH-2027-AMRIT-01-FIX",
+ "format": "FC",
+ "channel": 1,
+ "status": "sample",
+ "never_link_list": "/Users/kvn/Claude/pilgrim-news-skill-check/sources/do-not-use.md",
+ "editions": {
+  "en": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 38/40 words (1 · 10 · 3 · 14 · 10)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 167/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 74/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 479/480 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Apr = 2027-04-14 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "card: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "1 Mar = 2027-03-01 (as_of)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "caption: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday Wed matches"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "6 Mar: nobody has read the tier-1 source yet (https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (FC)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "HOLD",
+     "msg": "no channel mark on the card; it must read 'Kumbh 2027–28 · English' (E7 4.4, D53-PIL)  [known gap: card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim]"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "card-image",
+     "level": "PASS",
+     "msg": "card image ../../../../../bulletins/cards/fc-en.png"
+    }
+   ]
+  },
+  "hi": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 38/40 words (1 · 11 · 3 · 14 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 161/175 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 73/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 451/480 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Apr = 2027-04-14 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "card: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "1 Mar = 2027-03-01 (as_of)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "caption: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday बुधवार matches"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "6 Mar: nobody has read the tier-1 source yet (https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (FC)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "HOLD",
+     "msg": "no channel mark on the card; it must read 'कुंभ 2027–28 · हिंदी' (E7 4.4, D53-PIL)  [known gap: card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim]"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Hindi (Devanagari): needs the native reader's approval before posting (native-reader-hindi.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "PASS",
+     "msg": "card image ../../../../../bulletins/cards/fc-hi.png"
+    }
+   ]
+  },
+  "hr": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 38/40 words (1 · 11 · 3 · 14 · 9)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 173/190 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 77/80 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 498/500 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Apr = 2027-04-14 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "card: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "1 Mar = 2027-03-01 (as_of)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "caption: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday Budhvar matches"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "6 Mar: nobody has read the tier-1 source yet (https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (FC)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "HOLD",
+     "msg": "no channel mark on the card; it must read 'Kumbh 2027–28 · Hindi (Roman)' (E7 4.4, D53-PIL)  [known gap: card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim]"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Hindi (Roman script): needs the native reader's approval before posting (native-reader-hindi.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "PASS",
+     "msg": "card image ../../../../../bulletins/cards/fc-hr.png"
+    }
+   ]
+  },
+  "te": {
+   "verdict": "HOLD",
+   "results": [
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 31/33 words (1 · 9 · 3 · 11 · 7)"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card 153/200 code points, no spaces"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "card source line 67/75 characters"
+    },
+    {
+     "check": "no-today",
+     "level": "PASS",
+     "msg": "no today/आज on the card"
+    },
+    {
+     "check": "caps",
+     "level": "PASS",
+     "msg": "caption 451/500 characters as typed"
+    },
+    {
+     "check": "caption",
+     "level": "PASS",
+     "msg": "line 1 bold"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "card source line present"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "caption source line present ('> ...', E6 R2)"
+    },
+    {
+     "check": "source-line",
+     "level": "PASS",
+     "msg": "press marker on card and caption (date rests on press reporting an official)"
+    },
+    {
+     "check": "link",
+     "level": "PASS",
+     "msg": "link https://haridwarkumbh.uk.gov.in"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "14 Apr = 2027-04-14 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "card: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "1 Mar = 2027-03-01 (as_of)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "caption: wrong date 14 Mar named as the error"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "weekday బుధవారం matches"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "6 Mar = 2027-03-06 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "6 Mar: nobody has read the tier-1 source yet (https://theprint.in/india/dates-announced-for-bathing-festivals-during-ardh-kumbh-mela-in-haridwar/2905092/)"
+    },
+    {
+     "check": "dates",
+     "level": "PASS",
+     "msg": "8 Mar = 2027-03-08 (fact, tier 1: mela_administration, press-reporting-official)"
+    },
+    {
+     "check": "fact-gate",
+     "level": "HOLD",
+     "msg": "fact sheet check.status is 'unchecked': a person reads every tier-1 source and sets it to checked"
+    },
+    {
+     "check": "never-link",
+     "level": "PASS",
+     "msg": "no never-link domain (48 listed, incl. shrigangasabha.org)"
+    },
+    {
+     "check": "reaction-block",
+     "level": "PASS",
+     "msg": "no reaction block (FC)"
+    },
+    {
+     "check": "channel-mark",
+     "level": "HOLD",
+     "msg": "no channel mark on the card; it must read 'కుంభమేళా 2027–28 · తెలుగు' (E7 4.4, D53-PIL)  [known gap: card rendered 14-16 Dec, before D53-PIL added the channel mark; re-render with Prismcast whatsapp-pilgrim]"
+    },
+    {
+     "check": "sample-mark",
+     "level": "PASS",
+     "msg": "card watermark 'SAMPLE — NOT FOR PUBLICATION'"
+    },
+    {
+     "check": "sample-mark",
+     "level": "HOLD",
+     "msg": "status sample: SAMPLE, not for publication until the channel is approved"
+    },
+    {
+     "check": "native-reader",
+     "level": "HOLD",
+     "msg": "Telugu: needs the native reader's approval before posting (native-reader-telugu.md)"
+    },
+    {
+     "check": "card-image",
+     "level": "PASS",
+     "msg": "card image ../../../../../bulletins/cards/fc-te.png"
+    }
+   ]
+  }
+ }
+}

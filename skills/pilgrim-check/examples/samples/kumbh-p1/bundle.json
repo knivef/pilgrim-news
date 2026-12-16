@@ -1,0 +1,47 @@
+{
+ "schema": "pilgrim-post-bundle/1",
+ "id": "KUMBH-2027-P1-0306",
+ "format": "P1",
+ "channel": 1,
+ "status": "sample",
+ "fact_sheet": "../../fact-sheets/KUMBH-2027-P1-0306.yaml",
+ "known_gaps": [],
+ "editions": {
+  "en": {
+   "card_text": "Har Har Gange\nPanchang · Haridwar · Sat 6 Mar 2027\nMahashivratri · Lord Shiva\nTithi: Trayodashi till 12:03 pm\nNakshatra: Dhanishtha, all night\nSunrise 6:38 am · Sunset 6:19 pm\nRahu Kaal: 9:34–11:01 am\nNishita Kaal: 12:04–12:53 am\nFestival: Mahakaleshwar list · Times: computed, Haridwar\nSend this to anyone going for the holy dip.                    [QR]",
+   "channel_mark": "Kumbh 2027–28 · English",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🪔 *Haridwar, Sat 6 Mar: Mahashivratri and Amrit Snan*\nTrayodashi till 12:03 pm IST. Rahu Kaal (no new auspicious work, by custom): 9:34–11:01 am. Midnight puja window: 12:04–12:53 am, night of 6-7 Mar. Also the Ardh Kumbh's first main bathing day (mela administration, as reported by PTI).\n> Festival: Shri Mahakaleshwar temple calendar · Times: computed for Haridwar, IST\nOfficial site: https://haridwarkumbh.uk.gov.in\nSend this to anyone going for the holy dip.\n\n*What will you do on Mahashivratri?* React 👇\n🙏 Take the Ganga dip, do Shiva puja\n👍 Leave early for the dip\n❤️ Give daan (charity)\n😢 Can't this time",
+   "voice": "Har Har Gange. Haridwar panchang, Saturday the sixth of March: Mahashivratri. Rahu Kaal from nine thirty-four to eleven oh-one in the morning. The midnight puja window, twelve oh-four to twelve fifty-three. Send this to anyone going for the holy dip.",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (P1 EN)"
+  },
+  "hi": {
+   "card_text": "हर हर गंगे\nपंचांग · हरिद्वार · 6 मार्च 2027, शनिवार\nमहाशिवरात्रि · भगवान शिव\nतिथि: त्रयोदशी, दोपहर 12:03 तक\nनक्षत्र: धनिष्ठा, पूरी रात\nसूर्योदय: सुबह 6:38 · सूर्यास्त: शाम 6:19\nराहुकाल: सुबह 9:34–11:01\nनिशीथ काल: रात 12:04–12:53\nव्रत: महाकालेश्वर पंचांग · समय: गणना (हरिद्वार)\nजो स्नान को जा रहे हैं, उन तक पहुँचाएँ                    [QR]",
+   "channel_mark": "कुंभ 2027–28 · हिंदी",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🪔 *हरिद्वार, 6 मार्च: महाशिवरात्रि और अमृत स्नान*\nफाल्गुन कृष्ण त्रयोदशी दोपहर 12:03 तक। राहुकाल सुबह 9:34–11:01। निशीथ काल पूजा 6-7 मार्च की रात 12:04–12:53। इसी दिन अर्धकुंभ का पहला अमृत स्नान है (मेला प्रशासन, PTI के अनुसार)।\n> व्रत: श्री महाकालेश्वर मंदिर का पंचांग · समय: हरिद्वार के लिए गणना\nआधिकारिक साइट: https://haridwarkumbh.uk.gov.in\nजो स्नान को जा रहे हैं, उन तक पहुँचाएँ\n\n*महाशिवरात्रि पर आप क्या करेंगे?* रिएक्ट करें 👇\n🙏 गंगा स्नान और शिव पूजा करेंगे\n👍 स्नान के लिए सुबह जल्दी निकलेंगे\n❤️ दान करेंगे\n😢 इस बार नहीं कर पाएँगे",
+   "voice": "हर हर गंगे। हरिद्वार पंचांग, छह मार्च, शनिवार: महाशिवरात्रि। राहुकाल सुबह नौ बजकर चौंतीस मिनट से ग्यारह बजकर एक मिनट तक। निशीथ काल रात बारह बजकर चार मिनट से बारह बजकर तिरपन मिनट तक। जो स्नान को जा रहे हैं, उन तक पहुँचाएँ।",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (P1 HI)"
+  },
+  "hr": {
+   "card_text": "Har Har Gange\nPanchang · Haridwar · 6 March 2027, Shanivar\nMahashivratri · Bhagwan Shiv\nTithi: Trayodashi, dopahar 12:03 tak\nNakshatra: Dhanishtha, poori raat\nSuryoday: subah 6:38 · Suryast: shaam 6:19\nRahukaal: subah 9:34–11:01\nNisheeth kaal: raat 12:04–12:53\nVrat: Mahakaleshwar Panchang · Samay: ganana (Haridwar)\nJo snan ko ja rahe hain, un tak pahunchayein                    [QR]",
+   "channel_mark": "Kumbh 2027–28 · Hindi (Roman)",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🪔 *Haridwar, 6 March: Mahashivratri aur Amrit Snan*\nPhalgun Krishna Trayodashi dopahar 12:03 tak. Rahukaal subah 9:34–11:01. Nisheeth kaal pooja 6-7 March ki raat 12:04–12:53. Isi din Ardh Kumbh ka pahla Amrit Snan hai (mela prashasan, PTI ke anusar).\n> Vrat: Shri Mahakaleshwar mandir ka panchang · Samay: Haridwar ke liye ganana\nAadhikarik site: https://haridwarkumbh.uk.gov.in\nJo snan ko ja rahe hain, un tak pahunchayein\n\n*Mahashivratri par aap kya karenge?* React karein 👇\n🙏 Ganga snan aur Shiv pooja karenge\n👍 Snan ke liye subah jaldi niklenge\n❤️ Daan karenge\n😢 Is baar nahin kar payenge",
+   "voice": "",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (P1 HR)"
+  },
+  "te": {
+   "card_text": "హర హర గంగే\nపంచాంగం · హరిద్వార్ · మార్చి 6, 2027, శనివారం\nమహాశివరాత్రి · పరమశివుడు\nతిథి: త్రయోదశి, మధ్యాహ్నం 12:03 వరకు\nనక్షత్రం: ధనిష్ఠ, రాత్రంతా\nసూర్యోదయం 6:38 · సూర్యాస్తమయం 6:19\nరాహుకాలం: ఉదయం 9:34–11:01\nనిశీథ కాలం: రాత్రి 12:04–12:53\nవ్రతం: మహాకాళేశ్వర పంచాంగం · సమయాలు: గణన (హరిద్వార్)\nస్నానానికి వెళ్తున్న వారికి ఇది అందించండి                    [QR]",
+   "channel_mark": "కుంభమేళా 2027–28 · తెలుగు",
+   "watermark": "SAMPLE — NOT FOR PUBLICATION",
+   "caption": "🪔 *హరిద్వార్, మార్చి 6: మహాశివరాత్రి, అమృత స్నానం*\nమాఘ బహుళ త్రయోదశి మధ్యాహ్నం 12:03 వరకు. రాహుకాలం ఉదయం 9:34–11:01. నిశీథ కాలం మార్చి 6-7 రాత్రి 12:04–12:53. అదే రోజు హరిద్వార్ (ఉత్తరాఖండ్) అర్ధ కుంభమేళాలో తొలి అమృత స్నానం (మేళా యంత్రాంగం ప్రకటన, PTI ప్రకారం).\n> వ్రతం: శ్రీ మహాకాళేశ్వర ఆలయ పంచాంగం · సమయాలు: హరిద్వార్‌కు గణన\nఅధికారిక సైట్: https://haridwarkumbh.uk.gov.in\nస్నానానికి వెళ్తున్న వారికి ఇది అందించండి\n\n*మహాశివరాత్రి నాడు మీరు ఏం చేస్తారు?* రియాక్ట్ చేయండి 👇\n🙏 గంగా స్నానం, శివపూజ చేస్తాం\n👍 స్నానానికి ఉదయాన్నే బయలుదేరుతాం\n❤️ దానం చేస్తాం\n😢 ఈసారి కుదరదు",
+   "voice": "హర హర గంగే. హరిద్వార్ పంచాంగం, మార్చి ఆరు, శనివారం: మహాశివరాత్రి. రాహుకాలం ఉదయం తొమ్మిది గంటల ముప్పై నాలుగు నిమిషాల నుంచి పదకొండు గంటల ఒక నిమిషం వరకు. నిశీథ కాలం రాత్రి పన్నెండు గంటల నాలుగు నిమిషాల నుంచి పన్నెండు గంటల యాభై మూడు నిమిషాల వరకు. స్నానానికి వెళ్తున్న వారికి ఇది అందించండి.",
+   "native_reader": null,
+   "source_row": "bulletins/formats-v2-panchang-news-reactions.md 7 (P1 TE)"
+  }
+ }
+}
