@@ -1,0 +1,73 @@
+{
+  "_source": "E4 section 3 (names, greetings, share lines), E7 sections 4.5, 8.1 and 8.2, D53-PIL. HI, HR and TE strings need a native check. Edit here, never in a post.",
+  "editions": {
+    "EN": {"lang": "en", "pack": "en", "script": "Latin"},
+    "HI": {"lang": "hi", "pack": "hi-Deva", "script": "Devanagari"},
+    "HR": {"lang": "hr", "pack": "hi-Latn", "script": "Latin (Roman Hindi, derived from HI)"},
+    "TE": {"lang": "te", "pack": "te", "script": "Telugu"}
+  },
+  "groups": {
+    "kumbh": {
+      "n": 1,
+      "tone": "calm",
+      "panchang_city": {"EN": "Haridwar", "HI": "हरिद्वार", "HR": "Haridwar", "TE": "హరిద్వార్", "season": "Haridwar to 20 Apr 2027, then Nashik/Ujjain (D53-PIL)"},
+      "channel": {"EN": "Kumbh 2027–28 · English", "HI": "कुंभ 2027–28 · हिंदी", "HR": "Kumbh 2027–28 · Hindi (Roman)", "TE": "కుంభమేళా 2027–28 · తెలుగు"},
+      "greetings": [{"id": "har-har-gange", "EN": "Har Har Gange", "HI": "हर हर गंगे", "HR": "Har Har Gange", "TE": "హర హర గంగే"}],
+      "share": {"EN": "Send this to anyone going for the holy dip.", "HI": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ", "HR": "Jo snan ko ja rahe hain, un tak pahunchayein", "TE": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి"}
+    },
+    "kashi-ayodhya-prayagraj": {
+      "n": 2,
+      "tone": "proud, practical",
+      "panchang_city": null,
+      "channel": {"EN": "Kashi–Ayodhya–Prayagraj · English", "HI": "काशी–अयोध्या–प्रयागराज · हिंदी", "HR": "Kashi–Ayodhya–Prayagraj · Hindi (Roman)", "TE": "కాశీ–అయోధ్య–ప్రయాగ్‌రాజ్ · తెలుగు"},
+      "greetings": [
+        {"id": "jai-shri-ram", "use_for": "Ayodhya", "EN": "Jai Shri Ram", "HI": "जय श्री राम", "HR": "Jai Shri Ram", "TE": "జై శ్రీరామ్"},
+        {"id": "har-har-mahadev", "use_for": "Kashi, Prayagraj", "EN": "Har Har Mahadev", "HI": "हर हर महादेव", "HR": "Har Har Mahadev", "TE": "హర హర మహాదేవ"}
+      ],
+      "share": {"EN": "Send this to family planning the trip.", "HI": "यात्रा की योजना बना रहे अपनों को भेजें", "HR": "Yatra ki yojna bana rahe apnon ko bhejein", "TE": "యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి"}
+    },
+    "braj-khatu-shyam": {
+      "n": 3,
+      "tone": "warm (English loanwords in Devanagari are fine inside HI; HR still transliterates)",
+      "panchang_city": null,
+      "channel": {"EN": "Braj and Khatu Shyam · English", "HI": "ब्रज और खाटू श्याम · हिंदी", "HR": "Braj aur Khatu Shyam · Hindi (Roman)", "TE": "బ్రజ్–ఖాటూ శ్యామ్ · తెలుగు"},
+      "greetings": [
+        {"id": "radhe-radhe", "use_for": "Braj", "EN": "Radhe Radhe", "HI": "राधे राधे", "HR": "Radhe Radhe", "TE": "రాధే రాధే"},
+        {"id": "jai-shri-shyam", "use_for": "Khatu", "EN": "Jai Shri Shyam", "HI": "जय श्री श्याम", "HR": "Jai Shri Shyam", "TE": "జై శ్రీ శ్యామ్"}
+      ],
+      "share": {"EN": "Send this to friends who love Shyam.", "HI": "अपने श्याम प्रेमी दोस्तों को भेजें", "HR": "Apne Shyam premi doston ko bhejein", "TE": "శ్యామ్ భక్తులైన మీ స్నేహితులకు పంపండి"}
+    },
+    "mahakal-jyotirlingas": {
+      "n": 4,
+      "tone": "short, intense (energy from the act, not adjectives)",
+      "panchang_city": {"EN": "Ujjain", "HI": "उज्जैन", "HR": "Ujjain", "TE": "ఉజ్జయిని", "season": "Ujjain (D53-PIL)"},
+      "channel": {"EN": "Mahakal and the Jyotirlingas · English", "HI": "महाकाल और ज्योतिर्लिंग · हिंदी", "HR": "Mahakal aur Jyotirling · Hindi (Roman)", "TE": "మహాకాల్–జ్యోతిర్లింగాలు · తెలుగు"},
+      "greetings": [{"id": "jai-mahakal", "EN": "Jai Mahakal", "HI": "जय महाकाल", "HR": "Jai Mahakal", "TE": "జై మహాకాల్"}],
+      "share": {"EN": "Pass this on to Mahakal's devotees.", "HI": "महाकाल के भक्तों तक पहुँचाएँ", "HR": "Mahakal ke bhakton tak pahunchayein", "TE": "మహాకాల్ భక్తులకు ఇది చేరవేయండి"}
+    },
+    "shirdi-nashik": {
+      "n": 5,
+      "tone": "gentle",
+      "panchang_city": null,
+      "weekday_deity_override": {"Thu": "Sai Baba"},
+      "channel": {"EN": "Shirdi–Nashik circuit · English", "HI": "शिरडी–नासिक सर्किट · हिंदी", "HR": "Shirdi–Nashik circuit · Hindi (Roman)", "TE": "షిర్డీ–నాసిక్ · తెలుగు"},
+      "greetings": [{"id": "om-sai-ram", "EN": "Om Sai Ram", "HI": "ॐ साईं राम", "HR": "Om Sai Ram", "TE": "ఓం సాయిరాం"}],
+      "share": {"EN": "Send this to your parents and family.", "HI": "माता-पिता और परिवार को भेजें", "HR": "Mata-pita aur parivar ko bhejein", "TE": "అమ్మానాన్నలకు, కుటుంబ సభ్యులకు పంపండి"}
+    }
+  },
+  "fc_share": {"EN": "If you forwarded the earlier post, please forward this too.", "HI": "जिन्हें पिछली पोस्ट भेजी थी, उन्हें यह भी भेजें", "HR": "Jinhein pichhli post bheji thi, unhein yeh bhi bhejein", "TE": "గత పోస్ట్ అందిన వారికి ఇది కూడా పంపండి"},
+  "fc_band": {"EN": "Correction", "HI": "सुधार", "HR": "Sudhar", "TE": "సవరణ"},
+  "reaction_prompt": {"EN": "React 👇", "HI": "रिएक्ट करें 👇", "HR": "React karein 👇", "TE": "రియాక్ట్ చేయండి 👇"},
+  "ai_label": {"EN": "AI image", "HI": "AI चित्र", "HR": "AI chitra", "TE": "AI చిత్రం"},
+  "link_label": {
+    "home-page": {"EN": "Official site:", "HI": "आधिकारिक साइट:", "HR": "Aadhikarik site:", "TE": "అధికారిక సైట్:"},
+    "fact-page": {"EN": "Read more:", "HI": "पूरी जानकारी:", "HR": "Poori jankari:", "TE": "పూర్తి సమాచారం:"}
+  },
+  "markers": {
+    "panchang": "🪔", "bathing-date": "🗓️", "digest": "🗓️", "darshan-arrangement": "🛕", "travel-time": "🚌",
+    "road-works": "🚧", "station-change": "🚆", "special-train": "🚆", "crowd-outlook": "👥", "weather-outlook": "🌧️",
+    "timing-change": "🕐", "daily-programme": "🕐", "booking-window": "🎫", "bus": "🚌", "crowd-status": "👥",
+    "weather": "🌧️", "closure": "🚧", "correction": "↩"
+  },
+  "banned_emoji": ["🚨", "⚠️", "‼️", "🔥", "✅", "❌", "👇", "➡️", "💯", "😱", "📅", "1️⃣", "😂", "😮"]
+}

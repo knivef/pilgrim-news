@@ -1,0 +1,189 @@
+{
+ "shared": {
+  "style": "whatsapp-pilgrim",
+  "watermark": "SAMPLE — NOT FOR PUBLICATION",
+  "qr_stamp": "SAMPLE"
+ },
+ "slides": [
+  {
+   "channel": "कुंभ 2027–28 · हिंदी",
+   "art_note": "AI चित्र",
+   "greeting": "हर हर गंगे",
+   "headline": "पंचांग · हरिद्वार · ((6 मार्च 2027)), शनिवार",
+   "occasion": "[[महाशिवरात्रि]] · भगवान शिव",
+   "table": [
+    [
+     "तिथि",
+     "त्रयोदशी, दोपहर 12:03 तक"
+    ],
+    [
+     "नक्षत्र",
+     "धनिष्ठा, पूरी रात"
+    ],
+    [
+     "सूर्योदय · सूर्यास्त",
+     "सुबह 6:38 · शाम 6:19"
+    ],
+    [
+     "राहुकाल",
+     "सुबह 9:34–11:01"
+    ],
+    [
+     "निशीथ काल",
+     "रात 12:04–12:53"
+    ]
+   ],
+   "source": "व्रत: महाकालेश्वर पंचांग · समय: गणना (हरिद्वार)",
+   "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ",
+   "id": "p1-hi",
+   "format": "P1",
+   "lang": "hi"
+  },
+  {
+   "channel": "Kumbh 2027–28 · Hindi (Roman)",
+   "art_note": "AI chitra",
+   "greeting": "Har Har Gange",
+   "headline": "Panchang · Haridwar · ((6 March 2027)), Shanivar",
+   "occasion": "[[Mahashivratri]] · Bhagwan Shiv",
+   "table": [
+    [
+     "Tithi",
+     "Trayodashi, dopahar 12:03 tak"
+    ],
+    [
+     "Nakshatra",
+     "Dhanishtha, poori raat"
+    ],
+    [
+     "Suryoday · Suryast",
+     "subah 6:38 · shaam 6:19"
+    ],
+    [
+     "Rahukaal",
+     "subah 9:34–11:01"
+    ],
+    [
+     "Nisheeth kaal",
+     "raat 12:04–12:53"
+    ]
+   ],
+   "source": "Vrat: Mahakaleshwar Panchang · Samay: ganana (Haridwar)",
+   "share": "Jo snan ko ja rahe hain, un tak pahunchayein",
+   "id": "p1-hr",
+   "format": "P1",
+   "lang": "hr"
+  },
+  {
+   "channel": "Kumbh 2027–28 · English",
+   "art_note": "AI image",
+   "greeting": "Har Har Gange",
+   "headline": "Panchang · Haridwar · Sat ((6 Mar 2027))",
+   "occasion": "[[Mahashivratri]] · Lord Shiva",
+   "table": [
+    [
+     "Tithi",
+     "Trayodashi till 12:03 pm"
+    ],
+    [
+     "Nakshatra",
+     "Dhanishtha, all night"
+    ],
+    [
+     "Sunrise · Sunset",
+     "6:38 am · 6:19 pm"
+    ],
+    [
+     "Rahu Kaal",
+     "9:34–11:01 am"
+    ],
+    [
+     "Nishita Kaal",
+     "12:04–12:53 am"
+    ]
+   ],
+   "source": "Festival: Mahakaleshwar list · Times: computed, Haridwar",
+   "share": "Send this to anyone going for the holy dip.",
+   "id": "p1-en",
+   "format": "P1",
+   "lang": "en"
+  },
+  {
+   "channel": "కుంభమేళా 2027–28 · తెలుగు",
+   "art_note": "AI చిత్రం",
+   "greeting": "హర హర గంగే",
+   "headline": "పంచాంగం · హరిద్వార్ · ((మార్చి 6, 2027)), శనివారం",
+   "occasion": "[[మహాశివరాత్రి]] · పరమశివుడు",
+   "table": [
+    [
+     "తిథి",
+     "త్రయోదశి, మధ్యాహ్నం 12:03 వరకు"
+    ],
+    [
+     "నక్షత్రం",
+     "ధనిష్ఠ, రాత్రంతా"
+    ],
+    [
+     "సూర్యోదయం · సూర్యాస్తమయం",
+     "6:38 · 6:19"
+    ],
+    [
+     "రాహుకాలం",
+     "ఉదయం 9:34–11:01"
+    ],
+    [
+     "నిశీథ కాలం",
+     "రాత్రి 12:04–12:53"
+    ]
+   ],
+   "source": "వ్రతం: మహాకాళేశ్వర పంచాంగం · సమయాలు: గణన (హరిద్వార్)",
+   "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి",
+   "id": "p1-te",
+   "format": "P1",
+   "lang": "te"
+  },
+  {
+   "channel": "काशी–अयोध्या–प्रयागराज · हिंदी",
+   "greeting": "हर हर महादेव",
+   "headline": "माघ मेला: [[प्रयागराज एक्सप्रेस]] [[सूबेदारगंज]] से",
+   "fact": "13 जनवरी – 8 मार्च",
+   "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला के अनुसार",
+   "share": "यात्रा की योजना बना रहे अपनों को भेजें",
+   "id": "n1-hi",
+   "format": "N1",
+   "lang": "hi"
+  },
+  {
+   "channel": "Kashi–Ayodhya–Prayagraj · Hindi (Roman)",
+   "greeting": "Har Har Mahadev",
+   "headline": "Magh Mela: [[Prayagraj Express]] [[Subedarganj]] se",
+   "fact": "13 January – 8 March",
+   "source": "[din] [maheena] [varsh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala ke anusar",
+   "share": "Yatra ki yojna bana rahe apnon ko bhejein",
+   "id": "n1-hr",
+   "format": "N1",
+   "lang": "hr"
+  },
+  {
+   "channel": "Kashi–Ayodhya–Prayagraj · English",
+   "greeting": "Har Har Mahadev",
+   "headline": "Magh Mela: [[Prayagraj Express]] moves to [[Subedarganj]]",
+   "fact": "13 Jan – 8 Mar",
+   "source": "As of [d] [Mon] [yyyy] · Source: North Central Railway, as reported by Amar Ujala",
+   "share": "Send this to family planning the trip.",
+   "id": "n1-en",
+   "format": "N1",
+   "lang": "en"
+  },
+  {
+   "channel": "కాశీ–అయోధ్య–ప్రయాగ్‌రాజ్ · తెలుగు",
+   "greeting": "హర హర మహాదేవ",
+   "headline": "మాఘ మేళా: [[ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్]] [[సూబేదార్‌గంజ్]] నుంచి",
+   "fact": "జనవరి 13 – మార్చి 8",
+   "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా ప్రకారం",
+   "share": "యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి",
+   "id": "n1-te",
+   "format": "N1",
+   "lang": "te"
+  }
+ ]
+}

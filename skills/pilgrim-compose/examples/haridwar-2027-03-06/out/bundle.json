@@ -1,0 +1,551 @@
+{
+ "bundle_id": "KUMBH-P1-2027-03-06 + KASHI-N1-SUBEDARGANJ",
+ "sample": true,
+ "about": "pilgrim-compose worked example: the Haridwar P1 (Kumbh channel) and one N1 (Kashi–Ayodhya–Prayagraj channel), 4 editions each, from the sample fact sheets beside this file. AI drafts; HI, HR and TE need native check.",
+ "posts": [
+  {
+   "id": "p1-hi",
+   "format": "P1",
+   "edition": "HI",
+   "group": "kumbh",
+   "place": "हरिद्वार",
+   "fact_sheet": "fact-sheet.P1.yaml",
+   "festival_or_snan_day": true,
+   "card": {
+    "channel": "कुंभ 2027–28 · हिंदी",
+    "art_note": "AI चित्र",
+    "greeting": "हर हर गंगे",
+    "headline": "पंचांग · हरिद्वार · ((6 मार्च 2027)), शनिवार",
+    "occasion": "[[महाशिवरात्रि]] · भगवान शिव",
+    "table": [
+     [
+      "तिथि",
+      "त्रयोदशी, दोपहर 12:03 तक"
+     ],
+     [
+      "नक्षत्र",
+      "धनिष्ठा, पूरी रात"
+     ],
+     [
+      "सूर्योदय · सूर्यास्त",
+      "सुबह 6:38 · शाम 6:19"
+     ],
+     [
+      "राहुकाल",
+      "सुबह 9:34–11:01"
+     ],
+     [
+      "निशीथ काल",
+      "रात 12:04–12:53"
+     ]
+    ],
+    "source": "व्रत: महाकालेश्वर पंचांग · समय: गणना (हरिद्वार)",
+    "share": "जो स्नान को जा रहे हैं, उन तक पहुँचाएँ"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "हरिद्वार, 6 मार्च: महाशिवरात्रि और अमृत स्नान",
+    "body": [
+     "फाल्गुन कृष्ण त्रयोदशी दोपहर 12:03 तक। राहुकाल सुबह 9:34–11:01। निशीथ काल पूजा 6-7 मार्च की रात 12:04–12:53। इसी दिन अर्धकुंभ का पहला अमृत स्नान है (मेला प्रशासन, PTI के अनुसार)।"
+    ],
+    "source": "व्रत: श्री महाकालेश्वर मंदिर का पंचांग · समय: हरिद्वार के लिए गणना",
+    "link": {
+     "kind": "home-page",
+     "url": "https://haridwarkumbh.uk.gov.in"
+    },
+    "reaction": {
+     "question": "महाशिवरात्रि पर आप क्या करेंगे?",
+     "lines": [
+      [
+       "🙏",
+       "गंगा स्नान और शिव पूजा करेंगे"
+      ],
+      [
+       "👍",
+       "स्नान के लिए सुबह जल्दी निकलेंगे"
+      ],
+      [
+       "❤️",
+       "दान करेंगे"
+      ],
+      [
+       "😢",
+       "इस बार नहीं कर पाएँगे"
+      ]
+     ]
+    }
+   },
+   "voice": "हर हर गंगे। हरिद्वार पंचांग, छह मार्च, शनिवार: महाशिवरात्रि। राहुकाल सुबह नौ बजकर चौंतीस मिनट से ग्यारह बजकर एक मिनट तक। निशीथ काल रात बारह बजकर चार मिनट से बारह बजकर तिरपन मिनट तक। जो स्नान को जा रहे हैं, उन तक पहुँचाएँ।",
+   "notes": [
+    "Vrat line from the Shri Mahakaleshwar list (same channel, universal tithi: D53-PIL Q4); times as printed by Drik Panchang for Haridwar, to be replaced by the city-aware computation and cross-checked ±2 min (D46-PIL).",
+    "Amrit Snan hook rests on PTI (press marker kept); official snan page unread.",
+    "Art: AI devotional art allowed on P1 with the on-card AI label; samples render a neutral lotus pattern."
+   ]
+  },
+  {
+   "id": "p1-hr",
+   "format": "P1",
+   "edition": "HR",
+   "group": "kumbh",
+   "place": "Haridwar",
+   "fact_sheet": "fact-sheet.P1.yaml",
+   "festival_or_snan_day": true,
+   "card": {
+    "channel": "Kumbh 2027–28 · Hindi (Roman)",
+    "art_note": "AI chitra",
+    "greeting": "Har Har Gange",
+    "headline": "Panchang · Haridwar · ((6 March 2027)), Shanivar",
+    "occasion": "[[Mahashivratri]] · Bhagwan Shiv",
+    "table": [
+     [
+      "Tithi",
+      "Trayodashi, dopahar 12:03 tak"
+     ],
+     [
+      "Nakshatra",
+      "Dhanishtha, poori raat"
+     ],
+     [
+      "Suryoday · Suryast",
+      "subah 6:38 · shaam 6:19"
+     ],
+     [
+      "Rahukaal",
+      "subah 9:34–11:01"
+     ],
+     [
+      "Nisheeth kaal",
+      "raat 12:04–12:53"
+     ]
+    ],
+    "source": "Vrat: Mahakaleshwar Panchang · Samay: ganana (Haridwar)",
+    "share": "Jo snan ko ja rahe hain, un tak pahunchayein"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "Haridwar, 6 March: Mahashivratri aur Amrit Snan",
+    "body": [
+     "Phalgun Krishna Trayodashi dopahar 12:03 tak. Rahukaal subah 9:34–11:01. Nisheeth kaal pooja 6-7 March ki raat 12:04–12:53. Isi din Ardh Kumbh ka pahla Amrit Snan hai (mela prashasan, PTI ke anusar)."
+    ],
+    "source": "Vrat: Shri Mahakaleshwar mandir ka panchang · Samay: Haridwar ke liye ganana",
+    "link": {
+     "kind": "home-page",
+     "url": "https://haridwarkumbh.uk.gov.in"
+    },
+    "reaction": {
+     "question": "Mahashivratri par aap kya karenge?",
+     "lines": [
+      [
+       "🙏",
+       "Ganga snan aur Shiv pooja karenge"
+      ],
+      [
+       "👍",
+       "Snan ke liye subah jaldi niklenge"
+      ],
+      [
+       "❤️",
+       "Daan karenge"
+      ],
+      [
+       "😢",
+       "Is baar nahin kar payenge"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "Vrat line from the Shri Mahakaleshwar list (same channel, universal tithi: D53-PIL Q4); times as printed by Drik Panchang for Haridwar, to be replaced by the city-aware computation and cross-checked ±2 min (D46-PIL).",
+    "Amrit Snan hook rests on PTI (press marker kept); official snan page unread.",
+    "Art: AI devotional art allowed on P1 with the on-card AI label; samples render a neutral lotus pattern."
+   ]
+  },
+  {
+   "id": "p1-en",
+   "format": "P1",
+   "edition": "EN",
+   "group": "kumbh",
+   "place": "Haridwar",
+   "fact_sheet": "fact-sheet.P1.yaml",
+   "festival_or_snan_day": true,
+   "card": {
+    "channel": "Kumbh 2027–28 · English",
+    "art_note": "AI image",
+    "greeting": "Har Har Gange",
+    "headline": "Panchang · Haridwar · Sat ((6 Mar 2027))",
+    "occasion": "[[Mahashivratri]] · Lord Shiva",
+    "table": [
+     [
+      "Tithi",
+      "Trayodashi till 12:03 pm"
+     ],
+     [
+      "Nakshatra",
+      "Dhanishtha, all night"
+     ],
+     [
+      "Sunrise · Sunset",
+      "6:38 am · 6:19 pm"
+     ],
+     [
+      "Rahu Kaal",
+      "9:34–11:01 am"
+     ],
+     [
+      "Nishita Kaal",
+      "12:04–12:53 am"
+     ]
+    ],
+    "source": "Festival: Mahakaleshwar list · Times: computed, Haridwar",
+    "share": "Send this to anyone going for the holy dip."
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "Haridwar, Sat 6 Mar: Mahashivratri and Amrit Snan",
+    "body": [
+     "Trayodashi till 12:03 pm IST. Rahu Kaal (no new auspicious work, by custom): 9:34–11:01 am. Midnight puja window: 12:04–12:53 am, night of 6-7 Mar. Also the Ardh Kumbh's first main bathing day (mela administration, as reported by PTI)."
+    ],
+    "source": "Festival: Shri Mahakaleshwar temple calendar · Times: computed for Haridwar, IST",
+    "link": {
+     "kind": "home-page",
+     "url": "https://haridwarkumbh.uk.gov.in"
+    },
+    "reaction": {
+     "question": "What will you do on Mahashivratri?",
+     "lines": [
+      [
+       "🙏",
+       "Take the Ganga dip, do Shiva puja"
+      ],
+      [
+       "👍",
+       "Leave early for the dip"
+      ],
+      [
+       "❤️",
+       "Give daan (charity)"
+      ],
+      [
+       "😢",
+       "Can't this time"
+      ]
+     ]
+    }
+   },
+   "voice": "Har Har Gange. Haridwar panchang, Saturday the sixth of March: Mahashivratri. Rahu Kaal from nine thirty-four to eleven oh-one in the morning. The midnight puja window, twelve oh-four to twelve fifty-three. Send this to anyone going for the holy dip.",
+   "notes": [
+    "Vrat line from the Shri Mahakaleshwar list (same channel, universal tithi: D53-PIL Q4); times as printed by Drik Panchang for Haridwar, to be replaced by the city-aware computation and cross-checked ±2 min (D46-PIL).",
+    "Amrit Snan hook rests on PTI (press marker kept); official snan page unread.",
+    "Art: AI devotional art allowed on P1 with the on-card AI label; samples render a neutral lotus pattern."
+   ]
+  },
+  {
+   "id": "p1-te",
+   "format": "P1",
+   "edition": "TE",
+   "group": "kumbh",
+   "place": "హరిద్వార్",
+   "fact_sheet": "fact-sheet.P1.yaml",
+   "festival_or_snan_day": true,
+   "card": {
+    "channel": "కుంభమేళా 2027–28 · తెలుగు",
+    "art_note": "AI చిత్రం",
+    "greeting": "హర హర గంగే",
+    "headline": "పంచాంగం · హరిద్వార్ · ((మార్చి 6, 2027)), శనివారం",
+    "occasion": "[[మహాశివరాత్రి]] · పరమశివుడు",
+    "table": [
+     [
+      "తిథి",
+      "త్రయోదశి, మధ్యాహ్నం 12:03 వరకు"
+     ],
+     [
+      "నక్షత్రం",
+      "ధనిష్ఠ, రాత్రంతా"
+     ],
+     [
+      "సూర్యోదయం · సూర్యాస్తమయం",
+      "6:38 · 6:19"
+     ],
+     [
+      "రాహుకాలం",
+      "ఉదయం 9:34–11:01"
+     ],
+     [
+      "నిశీథ కాలం",
+      "రాత్రి 12:04–12:53"
+     ]
+    ],
+    "source": "వ్రతం: మహాకాళేశ్వర పంచాంగం · సమయాలు: గణన (హరిద్వార్)",
+    "share": "స్నానానికి వెళ్తున్న వారికి ఇది అందించండి"
+   },
+   "caption": {
+    "marker": "🪔",
+    "line1": "హరిద్వార్, మార్చి 6: మహాశివరాత్రి, అమృత స్నానం",
+    "body": [
+     "మాఘ బహుళ త్రయోదశి మధ్యాహ్నం 12:03 వరకు. రాహుకాలం ఉదయం 9:34–11:01. నిశీథ కాలం మార్చి 6-7 రాత్రి 12:04–12:53. అదే రోజు హరిద్వార్ (ఉత్తరాఖండ్) అర్ధ కుంభమేళాలో తొలి అమృత స్నానం (మేళా యంత్రాంగం ప్రకటన, PTI ప్రకారం)."
+    ],
+    "source": "వ్రతం: శ్రీ మహాకాళేశ్వర ఆలయ పంచాంగం · సమయాలు: హరిద్వార్‌కు గణన",
+    "link": {
+     "kind": "home-page",
+     "url": "https://haridwarkumbh.uk.gov.in"
+    },
+    "reaction": {
+     "question": "మహాశివరాత్రి నాడు మీరు ఏం చేస్తారు?",
+     "lines": [
+      [
+       "🙏",
+       "గంగా స్నానం, శివపూజ చేస్తాం"
+      ],
+      [
+       "👍",
+       "స్నానానికి ఉదయాన్నే బయలుదేరుతాం"
+      ],
+      [
+       "❤️",
+       "దానం చేస్తాం"
+      ],
+      [
+       "😢",
+       "ఈసారి కుదరదు"
+      ]
+     ]
+    }
+   },
+   "voice": "హర హర గంగే. హరిద్వార్ పంచాంగం, మార్చి ఆరు, శనివారం: మహాశివరాత్రి. రాహుకాలం ఉదయం తొమ్మిది గంటల ముప్పై నాలుగు నిమిషాల నుంచి పదకొండు గంటల ఒక నిమిషం వరకు. నిశీథ కాలం రాత్రి పన్నెండు గంటల నాలుగు నిమిషాల నుంచి పన్నెండు గంటల యాభై మూడు నిమిషాల వరకు. స్నానానికి వెళ్తున్న వారికి ఇది అందించండి.",
+   "notes": [
+    "Vrat line from the Shri Mahakaleshwar list (same channel, universal tithi: D53-PIL Q4); times as printed by Drik Panchang for Haridwar, to be replaced by the city-aware computation and cross-checked ±2 min (D46-PIL).",
+    "Amrit Snan hook rests on PTI (press marker kept); official snan page unread.",
+    "Art: AI devotional art allowed on P1 with the on-card AI label; samples render a neutral lotus pattern."
+   ]
+  },
+  {
+   "id": "n1-hi",
+   "format": "N1",
+   "edition": "HI",
+   "group": "kashi-ayodhya-prayagraj",
+   "place": "सूबेदारगंज",
+   "fact_sheet": "fact-sheet.N1.yaml",
+   "card": {
+    "channel": "काशी–अयोध्या–प्रयागराज · हिंदी",
+    "greeting": "हर हर महादेव",
+    "headline": "माघ मेला: [[प्रयागराज एक्सप्रेस]] [[सूबेदारगंज]] से",
+    "fact": "13 जनवरी – 8 मार्च",
+    "source": "[दिन] [महीना] [वर्ष] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला के अनुसार",
+    "share": "यात्रा की योजना बना रहे अपनों को भेजें"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "सूबेदारगंज से प्रयागराज एक्सप्रेस, 13 जनवरी–8 मार्च",
+    "body": [
+     "- 12417 प्रयागराज–नई दिल्ली: 14 जनवरी–8 मार्च 2027, सूबेदारगंज से रात 10:15 बजे",
+     "- 12418 नई दिल्ली–प्रयागराज: 13 जनवरी–7 मार्च 2027, सूबेदारगंज तक सुबह 6:55 बजे",
+     "मेले के लिए 72 मेला स्पेशल ट्रेनें भी चलेंगी; उनके नंबर और समय अभी घोषित नहीं।"
+    ],
+    "source": "[तारीख] तक की जानकारी · स्रोत: उत्तर मध्य रेलवे, अमर उजाला (4 दिसंबर 2026) के अनुसार",
+    "link": {
+     "kind": "home-page",
+     "url": "https://ncr.indianrailways.gov.in"
+    },
+    "reaction": {
+     "question": "माघ मेले की यात्रा पर आप क्या करेंगे?",
+     "lines": [
+      [
+       "👍",
+       "सूबेदारगंज से ट्रेन लेंगे"
+      ],
+      [
+       "🙏",
+       "संगम स्नान करेंगे"
+      ],
+      [
+       "❤️",
+       "बुज़ुर्गों को साथ ले जाएँगे"
+      ],
+      [
+       "😢",
+       "इस बार नहीं जा पाएँगे"
+      ]
+     ]
+    }
+   },
+   "voice": "हर हर महादेव। माघ मेला: प्रयागराज एक्सप्रेस सूबेदारगंज से। तेरह जनवरी से आठ मार्च तक। यात्रा की योजना बना रहे अपनों को भेजें।",
+   "notes": [
+    "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
+    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+   ]
+  },
+  {
+   "id": "n1-hr",
+   "format": "N1",
+   "edition": "HR",
+   "group": "kashi-ayodhya-prayagraj",
+   "place": "Subedarganj",
+   "fact_sheet": "fact-sheet.N1.yaml",
+   "card": {
+    "channel": "Kashi–Ayodhya–Prayagraj · Hindi (Roman)",
+    "greeting": "Har Har Mahadev",
+    "headline": "Magh Mela: [[Prayagraj Express]] [[Subedarganj]] se",
+    "fact": "13 January – 8 March",
+    "source": "[din] [maheena] [varsh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala ke anusar",
+    "share": "Yatra ki yojna bana rahe apnon ko bhejein"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "Subedarganj se Prayagraj Express, 13 January–8 March",
+    "body": [
+     "- 12417 Prayagraj–Nai Dilli: 14 January–8 March 2027, Subedarganj se raat 10:15 baje",
+     "- 12418 Nai Dilli–Prayagraj: 13 January–7 March 2027, Subedarganj tak subah 6:55 baje",
+     "Mele ke liye 72 mela special trainein bhi chalengi; unke number aur samay abhi ghoshit nahin."
+    ],
+    "source": "[tareekh] tak ki jankari · Srot: Uttar Madhya Railway, Amar Ujala (4 December 2026) ke anusar",
+    "link": {
+     "kind": "home-page",
+     "url": "https://ncr.indianrailways.gov.in"
+    },
+    "reaction": {
+     "question": "Magh Mele ki yatra par aap kya karenge?",
+     "lines": [
+      [
+       "👍",
+       "Subedarganj se train lenge"
+      ],
+      [
+       "🙏",
+       "Sangam snan karenge"
+      ],
+      [
+       "❤️",
+       "Buzurgon ko saath le jayenge"
+      ],
+      [
+       "😢",
+       "Is baar nahin ja payenge"
+      ]
+     ]
+    }
+   },
+   "voice": null,
+   "notes": [
+    "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
+    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+   ]
+  },
+  {
+   "id": "n1-en",
+   "format": "N1",
+   "edition": "EN",
+   "group": "kashi-ayodhya-prayagraj",
+   "place": "Subedarganj",
+   "fact_sheet": "fact-sheet.N1.yaml",
+   "card": {
+    "channel": "Kashi–Ayodhya–Prayagraj · English",
+    "greeting": "Har Har Mahadev",
+    "headline": "Magh Mela: [[Prayagraj Express]] moves to [[Subedarganj]]",
+    "fact": "13 Jan – 8 Mar",
+    "source": "As of [d] [Mon] [yyyy] · Source: North Central Railway, as reported by Amar Ujala",
+    "share": "Send this to family planning the trip."
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "Prayagraj Express at Subedarganj, 13 Jan–8 Mar",
+    "body": [
+     "- 12417 to New Delhi: leaves Subedarganj 10:15 pm IST, 14 Jan–8 Mar 2027",
+     "- 12418 from New Delhi: ends at Subedarganj 6:55 am IST, 13 Jan–7 Mar 2027",
+     "Subedarganj is in Prayagraj city. 72 mela specials will also run; numbers and times are not out yet."
+    ],
+    "source": "As of [date] · Source: North Central Railway, as reported by Amar Ujala (4 Dec 2026)",
+    "link": {
+     "kind": "home-page",
+     "url": "https://ncr.indianrailways.gov.in"
+    },
+    "reaction": {
+     "question": "Travelling for the Magh Mela?",
+     "lines": [
+      [
+       "👍",
+       "I'll board at Subedarganj"
+      ],
+      [
+       "🙏",
+       "Going for the Sangam dip"
+      ],
+      [
+       "❤️",
+       "Taking elders along"
+      ],
+      [
+       "😢",
+       "Can't go this time"
+      ]
+     ]
+    }
+   },
+   "voice": "Har Har Mahadev. Magh Mela: the Prayagraj Express moves to Subedarganj, from the thirteenth of January to the eighth of March. Send this to family planning the trip.",
+   "notes": [
+    "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
+    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+   ]
+  },
+  {
+   "id": "n1-te",
+   "format": "N1",
+   "edition": "TE",
+   "group": "kashi-ayodhya-prayagraj",
+   "place": "సూబేదార్‌గంజ్",
+   "fact_sheet": "fact-sheet.N1.yaml",
+   "card": {
+    "channel": "కాశీ–అయోధ్య–ప్రయాగ్‌రాజ్ · తెలుగు",
+    "greeting": "హర హర మహాదేవ",
+    "headline": "మాఘ మేళా: [[ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్]] [[సూబేదార్‌గంజ్]] నుంచి",
+    "fact": "జనవరి 13 – మార్చి 8",
+    "source": "[నెల] [తేదీ], [సంవత్సరం] నాటికి · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా ప్రకారం",
+    "share": "యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి"
+   },
+   "caption": {
+    "marker": "🚆",
+    "line1": "సూబేదార్‌గంజ్ నుంచి ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్, జనవరి 13–మార్చి 8",
+    "body": [
+     "- 12417 ప్రయాగ్‌రాజ్–న్యూఢిల్లీ: జనవరి 14–మార్చి 8, 2027, సూబేదార్‌గంజ్ నుంచి రాత్రి 10:15కు",
+     "- 12418 న్యూఢిల్లీ–ప్రయాగ్‌రాజ్: జనవరి 13–మార్చి 7, 2027, సూబేదార్‌గంజ్‌కు ఉదయం 6:55కు",
+     "సూబేదార్‌గంజ్ ప్రయాగ్‌రాజ్ నగరంలోనే ఉంది. 72 మేళా స్పెషల్ రైళ్లు కూడా నడుస్తాయి; నంబర్లు, సమయాలు ఇంకా ప్రకటించలేదు."
+    ],
+    "source": "[తేదీ] నాటికి సమాచారం · మూలం: ఉత్తర మధ్య రైల్వే, అమర్ ఉజాలా (డిసెంబర్ 4, 2026) ప్రకారం",
+    "link": {
+     "kind": "home-page",
+     "url": "https://ncr.indianrailways.gov.in"
+    },
+    "reaction": {
+     "question": "మాఘ మేళా యాత్రలో మీరు ఏం చేస్తారు?",
+     "lines": [
+      [
+       "👍",
+       "సూబేదార్‌గంజ్‌లో రైలు ఎక్కుతాం"
+      ],
+      [
+       "🙏",
+       "సంగమ స్నానం చేస్తాం"
+      ],
+      [
+       "❤️",
+       "పెద్దవాళ్లను వెంట తీసుకెళ్తాం"
+      ],
+      [
+       "😢",
+       "ఈసారి వెళ్లలేం"
+      ]
+     ]
+    }
+   },
+   "voice": "హర హర మహాదేవ. మాఘ మేళా: ప్రయాగ్‌రాజ్ ఎక్స్‌ప్రెస్ సూబేదార్‌గంజ్ నుంచి. జనవరి పదమూడు నుంచి మార్చి ఎనిమిది వరకు. యాత్రకు సిద్ధమవుతున్న మీ ఆత్మీయులకు పంపండి.",
+   "notes": [
+    "HOLD: press-only (Amar Ujala via HinduTone; 72 specials via Curly Tales). Posts only after a person reads the NCR notice (E7 5.4).",
+    "Caption line 1 now carries the date range (W5: place + date + key fact); E7 7.2 line 1 had no date.",
+    "Photo: needs a licensed photo from the I1 library (never AI); the example renders without one."
+   ]
+  }
+ ]
+}

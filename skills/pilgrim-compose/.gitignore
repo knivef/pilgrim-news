@@ -1,0 +1,6 @@
+examples/*/out/cards/build/
+examples/*/out/cards/out/
+examples/*/out/cards/checks/
+examples/*/out/cards/manifest.json
+examples/*/out/cards/prismcast-contact-sheet.png
+__pycache__/
